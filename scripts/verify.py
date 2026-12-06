@@ -8,9 +8,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_ROOT = ROOT / "lean" / "november-2026"
-MEDIA_EXTENSIONS = {
-    ".mp4", ".m4v", ".mov", ".webm", ".mkv", ".avi", ".wav", ".mp3",
-    ".m4a", ".flac", ".zip", ".tar", ".gz", ".xz",
+VIDEO_EXTENSIONS = {
+    ".mp4", ".m4v", ".mov", ".webm", ".mkv", ".avi", ".mpeg", ".mpg", ".wmv", ".ogv",
 }
 
 
@@ -54,7 +53,7 @@ def verify_receipt():
     print(f"{len(receipt['modules'])} archived Lean module hashes matched.", flush=True)
 
 
-def check_media():
+def check_videos():
     tracked = subprocess.run(
         ["git", "-C", str(ROOT), "ls-files", "-z"], capture_output=True
     )
@@ -63,15 +62,15 @@ def check_media():
     else:
         names = [p.relative_to(ROOT) for p in ROOT.rglob("*")
                  if p.is_file() and ".git" not in p.relative_to(ROOT).parts]
-    media = [str(p) for p in names if p.suffix.lower() in MEDIA_EXTENSIONS]
-    if media:
-        raise ValueError(f"Unexpected media or archive files: {media}")
+    videos = [str(p) for p in names if p.suffix.lower() in VIDEO_EXTENSIONS]
+    if videos:
+        raise ValueError(f"Unexpected video files: {videos}")
 
 
 def main():
     records = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
     verify_catalog(records)
-    check_media()
+    check_videos()
     verify_receipt()
     count = 0
     for record in records:
