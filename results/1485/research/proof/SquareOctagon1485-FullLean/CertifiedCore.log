@@ -1,0 +1,3 @@
+'Broadcast1485.empty_covered_needs_two_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Broadcast1485.mark_supply' does not depend on any axioms
+'Broadcast1485.region_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

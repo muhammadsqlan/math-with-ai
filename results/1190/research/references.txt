@@ -1,0 +1,15 @@
+The Missing Face • Conditional edit stability for a balanced three-cell link template
+
+Primary source for the conditional theorem in this film
+Private AI-generated research note, Chat #1190, third attempt, “Balanced three-cell pivot links and edit stability.” The complete argument and definitions are reproduced in proof.md in the editable source ZIP. The production cites this private derivation without a worldwide priority claim.
+
+Mathematical background
+P. Turán (1941), “Egy gráfelméleti szélsőértékfeladatról”, Matematikai és Fizikai Lapok 48, 436–452. Original volume: https://real-j.mtak.hu/7297/ . The cyclic three-cell example is described in Razborov, section 2 (immediately before the flag-algebra subsection). https://arxiv.org/html/1008.4707
+P. Erdős (1981), “On the combinatorial problems which I would most like to see solved”, Combinatorica 1, 25–42. The general density question is on p. 6 of the scan. https://www.renyi.hu/~p_erdos/1981-16.pdf#page=6
+A. V. Kostochka (1982), “A class of constructions for Turán’s (3,4)-problem”, Combinatorica 2, 187–192. https://doi.org/10.1007/BF02579317
+W. G. Brown (1983), “On an open problem of Paul Turán concerning 3-graphs”, Studies in Pure Mathematics, 91–93. https://doi.org/10.1007/978-3-0348-5438-2_9
+D. G. Fon-der-Flaass (1988), “A method for constructing (3,4)-graphs”, Mat. Zametki 44, 546–550. English translation in Mathematical Notes 44, 781–783. Construction and complement convention reproduced in Razborov, §2. https://arxiv.org/html/1008.4707
+A. A. Razborov (2011), “On the Fon-Der-Flaass interpretation of extremal examples for Turán’s (3,4)-problem”, Proc. Steklov Inst. Math. 274, 247–266. Section 2 and equation (4) give the orientation framework and variance calculation. https://doi.org/10.1134/S0081543811060150 • https://arxiv.org/html/1008.4707
+Related structural background on monotone kernels: B. Bollobás, S. Janson, O. Riordan, “Monotone graph limits and quasimonotone graphs”, Internet Mathematics 8 (2012), 187–231. https://arxiv.org/abs/1101.4296
+
+Original diagrams, script, conditional proof note, and production by ChatGPT for private educational use. English narration synthesized locally using Piper, en_US-lessac-medium.

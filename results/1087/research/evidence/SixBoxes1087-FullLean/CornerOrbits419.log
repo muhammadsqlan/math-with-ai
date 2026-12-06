@@ -1,0 +1,3 @@
+'CubeCorners.twelveEdges' depends on axioms: [propext]
+'CubeCorners.eightyFourOrderedDisjointPairs' depends on axioms: [propext]
+'CubeCorners.allDisjointPairsNormalize' depends on axioms: [propext]

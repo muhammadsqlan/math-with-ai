@@ -1,0 +1,4 @@
+PeriodCount.lean:26:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Broadcast1485.row_count_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Broadcast1485.period_box_error' depends on axioms: [propext, Classical.choice, Quot.sound]

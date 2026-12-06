@@ -1,0 +1,17 @@
+Filippo Disanto and Noah A. Rosenberg, “Enumeration of compact coalescent histories for matching gene trees and species trees,” Journal of Mathematical Biology 78 (2019), 155–188. Section 3.3, equation (5), Figure 5 and section 6 give the candidate shape, the evidence through 15 leaves and the question. Corollary 7 gives the subtree constraints. Theorem 8 counts the labelings recursively.
+https://doi.org/10.1007/s00285-018-1271-5
+https://rosenberglab.stanford.edu/papers/DisantoRosenberg2019-JMathBiol.pdf#page=11
+
+Filippo Disanto and Noah A. Rosenberg, “Enumeration of Ancestral Configurations for Matching Gene Trees and Species Trees,” Journal of Computational Biology 24 (2017), Proposition 4. The same shape maximizes root ancestral configurations. This is a distinct counting problem.
+https://rosenberglab.stanford.edu/papers/DisantoRosenberg2017-JCompBiol.pdf#page=10
+
+Frédéric Chapoton, “On posets and polytopes attached to arbors,” Mathematica Scandinavica 131 (2025), Proposition 2.1. The coefficients of the height polynomial on the corresponding tree recover the profile in reverse order.
+https://doi.org/10.7146/math.scand.a-159563
+https://arxiv.org/html/2503.04247v2
+
+Open Math 1056, private independent audit, “Compact coalescent history minimizers for Open Math Chat 1056.” See the sections “The interval comparison,” “Global reduction” and “Strictness and uniqueness” in Audit.md. The all-size comparison and its equality cases are written results. The audit archive SHA-256 is d33ab610dcf7ba2af0e162f5b5617b271084c75e76b18cd40695badb929d7a37.
+https://github.com/muhammadsqlan/math-with-ai/blob/main/results/1056/audit/report.md
+
+During production, a fresh replay of the archived Lean 4.36.0 file checked exact counting, interval-layer and reduction lemmas, and every profile inequality through 16 leaves. The production replay also reproduced 48 direct tree profiles through eight leaves and 3,035,751 finite prefix comparisons. The project's later reviewed shortlist, entry 1056, records a further Lean verification of uniqueness through 16 leaves and additional all-size comparison lemmas. The all-size identification of the grouped counts with actual labelings and their assembly across tree shapes remain part of the written proof. The published sources and the project audit were checked for the exact theorem described in the film.
+
+Original diagrams and animation for Saqlain. Offline English narration used Piper and the installed en_US-lessac-medium voice. The spoken track is included losslessly in the editable source.

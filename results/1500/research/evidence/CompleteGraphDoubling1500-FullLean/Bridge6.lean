@@ -1,0 +1,1097 @@
+import Graph
+import SAT6
+set_option maxHeartbeats 0
+open scoped BigOperators
+namespace Doubled1500
+theorem bridge6none (g : Graph 6) (h : NoDoubling g) (hs : StrictMono (deg g.r)) : False := by
+  let e : BitVec 15 := BitVec.ofBoolListLE [decide (0 < g.r 0 1), decide (0 < g.r 0 2), decide (0 < g.r 0 3), decide (0 < g.r 0 4), decide (0 < g.r 0 5), decide (0 < g.r 1 2), decide (0 < g.r 1 3), decide (0 < g.r 1 4), decide (0 < g.r 1 5), decide (0 < g.r 2 3), decide (0 < g.r 2 4), decide (0 < g.r 2 5), decide (0 < g.r 3 4), decide (0 < g.r 3 5), decide (0 < g.r 4 5)]
+  have be0_1 : (e.getLsbD 0) = decide (0 < g.r 0 1) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_1 : g.r 0 1 + g.b 0 1 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 1
+  have red0_1 : g.r 0 1 = (if (e.getLsbD 0) then 1 else 0) := by
+    rw [be0_1]
+    by_cases hp : 0 < g.r 0 1 <;> simp [hp] <;> omega
+  have be0_2 : (e.getLsbD 1) = decide (0 < g.r 0 2) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_2 : g.r 0 2 + g.b 0 2 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 2
+  have red0_2 : g.r 0 2 = (if (e.getLsbD 1) then 1 else 0) := by
+    rw [be0_2]
+    by_cases hp : 0 < g.r 0 2 <;> simp [hp] <;> omega
+  have be0_3 : (e.getLsbD 2) = decide (0 < g.r 0 3) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_3 : g.r 0 3 + g.b 0 3 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 3
+  have red0_3 : g.r 0 3 = (if (e.getLsbD 2) then 1 else 0) := by
+    rw [be0_3]
+    by_cases hp : 0 < g.r 0 3 <;> simp [hp] <;> omega
+  have be0_4 : (e.getLsbD 3) = decide (0 < g.r 0 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_4 : g.r 0 4 + g.b 0 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 4
+  have red0_4 : g.r 0 4 = (if (e.getLsbD 3) then 1 else 0) := by
+    rw [be0_4]
+    by_cases hp : 0 < g.r 0 4 <;> simp [hp] <;> omega
+  have be0_5 : (e.getLsbD 4) = decide (0 < g.r 0 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_5 : g.r 0 5 + g.b 0 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 5
+  have red0_5 : g.r 0 5 = (if (e.getLsbD 4) then 1 else 0) := by
+    rw [be0_5]
+    by_cases hp : 0 < g.r 0 5 <;> simp [hp] <;> omega
+  have be1_2 : (e.getLsbD 5) = decide (0 < g.r 1 2) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_2 : g.r 1 2 + g.b 1 2 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 2
+  have red1_2 : g.r 1 2 = (if (e.getLsbD 5) then 1 else 0) := by
+    rw [be1_2]
+    by_cases hp : 0 < g.r 1 2 <;> simp [hp] <;> omega
+  have be1_3 : (e.getLsbD 6) = decide (0 < g.r 1 3) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_3 : g.r 1 3 + g.b 1 3 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 3
+  have red1_3 : g.r 1 3 = (if (e.getLsbD 6) then 1 else 0) := by
+    rw [be1_3]
+    by_cases hp : 0 < g.r 1 3 <;> simp [hp] <;> omega
+  have be1_4 : (e.getLsbD 7) = decide (0 < g.r 1 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_4 : g.r 1 4 + g.b 1 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 4
+  have red1_4 : g.r 1 4 = (if (e.getLsbD 7) then 1 else 0) := by
+    rw [be1_4]
+    by_cases hp : 0 < g.r 1 4 <;> simp [hp] <;> omega
+  have be1_5 : (e.getLsbD 8) = decide (0 < g.r 1 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_5 : g.r 1 5 + g.b 1 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 5
+  have red1_5 : g.r 1 5 = (if (e.getLsbD 8) then 1 else 0) := by
+    rw [be1_5]
+    by_cases hp : 0 < g.r 1 5 <;> simp [hp] <;> omega
+  have be2_3 : (e.getLsbD 9) = decide (0 < g.r 2 3) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot2_3 : g.r 2 3 + g.b 2 3 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (2 : Fin 6) 3
+  have red2_3 : g.r 2 3 = (if (e.getLsbD 9) then 1 else 0) := by
+    rw [be2_3]
+    by_cases hp : 0 < g.r 2 3 <;> simp [hp] <;> omega
+  have be2_4 : (e.getLsbD 10) = decide (0 < g.r 2 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot2_4 : g.r 2 4 + g.b 2 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (2 : Fin 6) 4
+  have red2_4 : g.r 2 4 = (if (e.getLsbD 10) then 1 else 0) := by
+    rw [be2_4]
+    by_cases hp : 0 < g.r 2 4 <;> simp [hp] <;> omega
+  have be2_5 : (e.getLsbD 11) = decide (0 < g.r 2 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot2_5 : g.r 2 5 + g.b 2 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (2 : Fin 6) 5
+  have red2_5 : g.r 2 5 = (if (e.getLsbD 11) then 1 else 0) := by
+    rw [be2_5]
+    by_cases hp : 0 < g.r 2 5 <;> simp [hp] <;> omega
+  have be3_4 : (e.getLsbD 12) = decide (0 < g.r 3 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot3_4 : g.r 3 4 + g.b 3 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (3 : Fin 6) 4
+  have red3_4 : g.r 3 4 = (if (e.getLsbD 12) then 1 else 0) := by
+    rw [be3_4]
+    by_cases hp : 0 < g.r 3 4 <;> simp [hp] <;> omega
+  have be3_5 : (e.getLsbD 13) = decide (0 < g.r 3 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot3_5 : g.r 3 5 + g.b 3 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (3 : Fin 6) 5
+  have red3_5 : g.r 3 5 = (if (e.getLsbD 13) then 1 else 0) := by
+    rw [be3_5]
+    by_cases hp : 0 < g.r 3 5 <;> simp [hp] <;> omega
+  have be4_5 : (e.getLsbD 14) = decide (0 < g.r 4 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot4_5 : g.r 4 5 + g.b 4 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (4 : Fin 6) 5
+  have red4_5 : g.r 4 5 = (if (e.getLsbD 14) then 1 else 0) := by
+    rw [be4_5]
+    by_cases hp : 0 < g.r 4 5 <;> simp [hp] <;> omega
+  let d0 : BitVec 4 := (if (e.getLsbD 0) then 1 else 0) + (if (e.getLsbD 1) then 1 else 0) + (if (e.getLsbD 2) then 1 else 0) + (if (e.getLsbD 3) then 1 else 0) + (if (e.getLsbD 4) then 1 else 0)
+  have rd0 : BitVec.ofNat 4 (deg g.r 0) = d0 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 0 0 + (g.r 0 1 + (g.r 0 2 + (g.r 0 3 + (g.r 0 4 + (g.r 0 5 + (0))))))) = _
+    simp only [g.rdiag, red0_1, red0_2, red0_3, red0_4, red0_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d0]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum0 : deg g.r 0 + deg g.b 0 = 5 := by
+    exact degree_total_none g h 0
+  have rh0 : deg g.r 0 < 16 := by omega
+  have bh0 : deg g.b 0 < 16 := by omega
+  have bd0 : (5 : BitVec 4) - d0 = BitVec.ofNat 4 (deg g.b 0) := by
+    rw [← rd0]
+    exact total_blue_bitvec sum0
+  let d1 : BitVec 4 := (if (e.getLsbD 0) then 1 else 0) + (if (e.getLsbD 5) then 1 else 0) + (if (e.getLsbD 6) then 1 else 0) + (if (e.getLsbD 7) then 1 else 0) + (if (e.getLsbD 8) then 1 else 0)
+  have rd1 : BitVec.ofNat 4 (deg g.r 1) = d1 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 1 0 + (g.r 1 1 + (g.r 1 2 + (g.r 1 3 + (g.r 1 4 + (g.r 1 5 + (0))))))) = _
+    simp only [g.rsym 1 0, red0_1, g.rdiag, red1_2, red1_3, red1_4, red1_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d1]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum1 : deg g.r 1 + deg g.b 1 = 5 := by
+    exact degree_total_none g h 1
+  have rh1 : deg g.r 1 < 16 := by omega
+  have bh1 : deg g.b 1 < 16 := by omega
+  have bd1 : (5 : BitVec 4) - d1 = BitVec.ofNat 4 (deg g.b 1) := by
+    rw [← rd1]
+    exact total_blue_bitvec sum1
+  let d2 : BitVec 4 := (if (e.getLsbD 1) then 1 else 0) + (if (e.getLsbD 5) then 1 else 0) + (if (e.getLsbD 9) then 1 else 0) + (if (e.getLsbD 10) then 1 else 0) + (if (e.getLsbD 11) then 1 else 0)
+  have rd2 : BitVec.ofNat 4 (deg g.r 2) = d2 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 2 0 + (g.r 2 1 + (g.r 2 2 + (g.r 2 3 + (g.r 2 4 + (g.r 2 5 + (0))))))) = _
+    simp only [g.rsym 2 0, red0_2, g.rsym 2 1, red1_2, g.rdiag, red2_3, red2_4, red2_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d2]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum2 : deg g.r 2 + deg g.b 2 = 5 := by
+    exact degree_total_none g h 2
+  have rh2 : deg g.r 2 < 16 := by omega
+  have bh2 : deg g.b 2 < 16 := by omega
+  have bd2 : (5 : BitVec 4) - d2 = BitVec.ofNat 4 (deg g.b 2) := by
+    rw [← rd2]
+    exact total_blue_bitvec sum2
+  let d3 : BitVec 4 := (if (e.getLsbD 2) then 1 else 0) + (if (e.getLsbD 6) then 1 else 0) + (if (e.getLsbD 9) then 1 else 0) + (if (e.getLsbD 12) then 1 else 0) + (if (e.getLsbD 13) then 1 else 0)
+  have rd3 : BitVec.ofNat 4 (deg g.r 3) = d3 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 3 0 + (g.r 3 1 + (g.r 3 2 + (g.r 3 3 + (g.r 3 4 + (g.r 3 5 + (0))))))) = _
+    simp only [g.rsym 3 0, red0_3, g.rsym 3 1, red1_3, g.rsym 3 2, red2_3, g.rdiag, red3_4, red3_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d3]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum3 : deg g.r 3 + deg g.b 3 = 5 := by
+    exact degree_total_none g h 3
+  have rh3 : deg g.r 3 < 16 := by omega
+  have bh3 : deg g.b 3 < 16 := by omega
+  have bd3 : (5 : BitVec 4) - d3 = BitVec.ofNat 4 (deg g.b 3) := by
+    rw [← rd3]
+    exact total_blue_bitvec sum3
+  let d4 : BitVec 4 := (if (e.getLsbD 3) then 1 else 0) + (if (e.getLsbD 7) then 1 else 0) + (if (e.getLsbD 10) then 1 else 0) + (if (e.getLsbD 12) then 1 else 0) + (if (e.getLsbD 14) then 1 else 0)
+  have rd4 : BitVec.ofNat 4 (deg g.r 4) = d4 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 4 0 + (g.r 4 1 + (g.r 4 2 + (g.r 4 3 + (g.r 4 4 + (g.r 4 5 + (0))))))) = _
+    simp only [g.rsym 4 0, red0_4, g.rsym 4 1, red1_4, g.rsym 4 2, red2_4, g.rsym 4 3, red3_4, g.rdiag, red4_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d4]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum4 : deg g.r 4 + deg g.b 4 = 5 := by
+    exact degree_total_none g h 4
+  have rh4 : deg g.r 4 < 16 := by omega
+  have bh4 : deg g.b 4 < 16 := by omega
+  have bd4 : (5 : BitVec 4) - d4 = BitVec.ofNat 4 (deg g.b 4) := by
+    rw [← rd4]
+    exact total_blue_bitvec sum4
+  let d5 : BitVec 4 := (if (e.getLsbD 4) then 1 else 0) + (if (e.getLsbD 8) then 1 else 0) + (if (e.getLsbD 11) then 1 else 0) + (if (e.getLsbD 13) then 1 else 0) + (if (e.getLsbD 14) then 1 else 0)
+  have rd5 : BitVec.ofNat 4 (deg g.r 5) = d5 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 5 0 + (g.r 5 1 + (g.r 5 2 + (g.r 5 3 + (g.r 5 4 + (g.r 5 5 + (0))))))) = _
+    simp only [g.rsym 5 0, red0_5, g.rsym 5 1, red1_5, g.rsym 5 2, red2_5, g.rsym 5 3, red3_5, g.rsym 5 4, red4_5, g.rdiag, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d5]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum5 : deg g.r 5 + deg g.b 5 = 5 := by
+    exact degree_total_none g h 5
+  have rh5 : deg g.r 5 < 16 := by omega
+  have bh5 : deg g.b 5 < 16 := by omega
+  have bd5 : (5 : BitVec 4) - d5 = BitVec.ofNat 4 (deg g.b 5) := by
+    rw [← rd5]
+    exact total_blue_bitvec sum5
+  have atom0_1 : (if (e.getLsbD 0) then d0 != d1 else ((5 : BitVec 4) - d0) != ((5 : BitVec 4) - d1)) = true := by
+    rw [be0_1]
+    by_cases hp : 0 < g.r 0 1
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd1]
+      exact ofNat4_ne rh0 rh1 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd1]
+      exact ofNat4_ne bh0 bh1 (g.blocal _ _ (by omega))
+  have atom0_2 : (if (e.getLsbD 1) then d0 != d2 else ((5 : BitVec 4) - d0) != ((5 : BitVec 4) - d2)) = true := by
+    rw [be0_2]
+    by_cases hp : 0 < g.r 0 2
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd2]
+      exact ofNat4_ne rh0 rh2 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd2]
+      exact ofNat4_ne bh0 bh2 (g.blocal _ _ (by omega))
+  have atom0_3 : (if (e.getLsbD 2) then d0 != d3 else ((5 : BitVec 4) - d0) != ((5 : BitVec 4) - d3)) = true := by
+    rw [be0_3]
+    by_cases hp : 0 < g.r 0 3
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd3]
+      exact ofNat4_ne rh0 rh3 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd3]
+      exact ofNat4_ne bh0 bh3 (g.blocal _ _ (by omega))
+  have atom0_4 : (if (e.getLsbD 3) then d0 != d4 else ((5 : BitVec 4) - d0) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be0_4]
+    by_cases hp : 0 < g.r 0 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd4]
+      exact ofNat4_ne rh0 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd4]
+      exact ofNat4_ne bh0 bh4 (g.blocal _ _ (by omega))
+  have atom0_5 : (if (e.getLsbD 4) then d0 != d5 else ((5 : BitVec 4) - d0) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be0_5]
+    by_cases hp : 0 < g.r 0 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd5]
+      exact ofNat4_ne rh0 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd5]
+      exact ofNat4_ne bh0 bh5 (g.blocal _ _ (by omega))
+  have atom1_2 : (if (e.getLsbD 5) then d1 != d2 else ((5 : BitVec 4) - d1) != ((5 : BitVec 4) - d2)) = true := by
+    rw [be1_2]
+    by_cases hp : 0 < g.r 1 2
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd2]
+      exact ofNat4_ne rh1 rh2 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd2]
+      exact ofNat4_ne bh1 bh2 (g.blocal _ _ (by omega))
+  have atom1_3 : (if (e.getLsbD 6) then d1 != d3 else ((5 : BitVec 4) - d1) != ((5 : BitVec 4) - d3)) = true := by
+    rw [be1_3]
+    by_cases hp : 0 < g.r 1 3
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd3]
+      exact ofNat4_ne rh1 rh3 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd3]
+      exact ofNat4_ne bh1 bh3 (g.blocal _ _ (by omega))
+  have atom1_4 : (if (e.getLsbD 7) then d1 != d4 else ((5 : BitVec 4) - d1) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be1_4]
+    by_cases hp : 0 < g.r 1 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd4]
+      exact ofNat4_ne rh1 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd4]
+      exact ofNat4_ne bh1 bh4 (g.blocal _ _ (by omega))
+  have atom1_5 : (if (e.getLsbD 8) then d1 != d5 else ((5 : BitVec 4) - d1) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be1_5]
+    by_cases hp : 0 < g.r 1 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd5]
+      exact ofNat4_ne rh1 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd5]
+      exact ofNat4_ne bh1 bh5 (g.blocal _ _ (by omega))
+  have atom2_3 : (if (e.getLsbD 9) then d2 != d3 else ((5 : BitVec 4) - d2) != ((5 : BitVec 4) - d3)) = true := by
+    rw [be2_3]
+    by_cases hp : 0 < g.r 2 3
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd2, ← rd3]
+      exact ofNat4_ne rh2 rh3 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd2, bd3]
+      exact ofNat4_ne bh2 bh3 (g.blocal _ _ (by omega))
+  have atom2_4 : (if (e.getLsbD 10) then d2 != d4 else ((5 : BitVec 4) - d2) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be2_4]
+    by_cases hp : 0 < g.r 2 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd2, ← rd4]
+      exact ofNat4_ne rh2 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd2, bd4]
+      exact ofNat4_ne bh2 bh4 (g.blocal _ _ (by omega))
+  have atom2_5 : (if (e.getLsbD 11) then d2 != d5 else ((5 : BitVec 4) - d2) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be2_5]
+    by_cases hp : 0 < g.r 2 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd2, ← rd5]
+      exact ofNat4_ne rh2 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd2, bd5]
+      exact ofNat4_ne bh2 bh5 (g.blocal _ _ (by omega))
+  have atom3_4 : (if (e.getLsbD 12) then d3 != d4 else ((5 : BitVec 4) - d3) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be3_4]
+    by_cases hp : 0 < g.r 3 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd3, ← rd4]
+      exact ofNat4_ne rh3 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd3, bd4]
+      exact ofNat4_ne bh3 bh4 (g.blocal _ _ (by omega))
+  have atom3_5 : (if (e.getLsbD 13) then d3 != d5 else ((5 : BitVec 4) - d3) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be3_5]
+    by_cases hp : 0 < g.r 3 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd3, ← rd5]
+      exact ofNat4_ne rh3 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd3, bd5]
+      exact ofNat4_ne bh3 bh5 (g.blocal _ _ (by omega))
+  have atom4_5 : (if (e.getLsbD 14) then d4 != d5 else ((5 : BitVec 4) - d4) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be4_5]
+    by_cases hp : 0 < g.r 4 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd4, ← rd5]
+      exact ofNat4_ne rh4 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd4, bd5]
+      exact ofNat4_ne bh4 bh5 (g.blocal _ _ (by omega))
+  have order0 : decide (d0 < d1) = true := by
+    rw [decide_eq_true_eq, ← rd0, ← rd1]
+    exact deg_lt_bv g rh0 rh1 (hs (a := 0) (b := 1) (by decide))
+  have order1 : decide (d1 < d2) = true := by
+    rw [decide_eq_true_eq, ← rd1, ← rd2]
+    exact deg_lt_bv g rh1 rh2 (hs (a := 1) (b := 2) (by decide))
+  have order2 : decide (d2 < d3) = true := by
+    rw [decide_eq_true_eq, ← rd2, ← rd3]
+    exact deg_lt_bv g rh2 rh3 (hs (a := 2) (b := 3) (by decide))
+  have order3 : decide (d3 < d4) = true := by
+    rw [decide_eq_true_eq, ← rd3, ← rd4]
+    exact deg_lt_bv g rh3 rh4 (hs (a := 3) (b := 4) (by decide))
+  have order4 : decide (d4 < d5) = true := by
+    rw [decide_eq_true_eq, ← rd4, ← rd5]
+    exact deg_lt_bv g rh4 rh5 (hs (a := 4) (b := 5) (by decide))
+  have ok : DoubledSAT.ok6none e = true := by
+    unfold DoubledSAT.ok6none
+    simp only [Bool.and_eq_true_iff]
+    exact ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨atom0_1,atom0_2⟩,atom0_3⟩,atom0_4⟩,atom0_5⟩,atom1_2⟩,atom1_3⟩,atom1_4⟩,atom1_5⟩,atom2_3⟩,atom2_4⟩,atom2_5⟩,atom3_4⟩,atom3_5⟩,atom4_5⟩,order0⟩,order1⟩,order2⟩,order3⟩,order4⟩
+  rw [DoubledSAT.no6none e] at ok
+  contradiction
+
+theorem bridge6mono (g : Graph 6) (h : (∀ i j, g.r i j + g.b i j = totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) i j)) (hs : (∀ i j, i < j → (j.val < 2 ∨ 2 ≤ i.val) → deg g.r i < deg g.r j))
+    (hmode : g.r 0 1 = 2) : False := by
+  let e : BitVec 15 := BitVec.ofBoolListLE [decide (0 < g.r 0 1), decide (0 < g.r 0 2), decide (0 < g.r 0 3), decide (0 < g.r 0 4), decide (0 < g.r 0 5), decide (0 < g.r 1 2), decide (0 < g.r 1 3), decide (0 < g.r 1 4), decide (0 < g.r 1 5), decide (0 < g.r 2 3), decide (0 < g.r 2 4), decide (0 < g.r 2 5), decide (0 < g.r 3 4), decide (0 < g.r 3 5), decide (0 < g.r 4 5)]
+  have be0_1 : (e.getLsbD 0) = decide (0 < g.r 0 1) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_1 : g.r 0 1 + g.b 0 1 = 2 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 1
+  have edge01 : e.getLsbD 0 = true := by simp [be0_1, hmode]
+  have be0_2 : (e.getLsbD 1) = decide (0 < g.r 0 2) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_2 : g.r 0 2 + g.b 0 2 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 2
+  have red0_2 : g.r 0 2 = (if (e.getLsbD 1) then 1 else 0) := by
+    rw [be0_2]
+    by_cases hp : 0 < g.r 0 2 <;> simp [hp] <;> omega
+  have be0_3 : (e.getLsbD 2) = decide (0 < g.r 0 3) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_3 : g.r 0 3 + g.b 0 3 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 3
+  have red0_3 : g.r 0 3 = (if (e.getLsbD 2) then 1 else 0) := by
+    rw [be0_3]
+    by_cases hp : 0 < g.r 0 3 <;> simp [hp] <;> omega
+  have be0_4 : (e.getLsbD 3) = decide (0 < g.r 0 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_4 : g.r 0 4 + g.b 0 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 4
+  have red0_4 : g.r 0 4 = (if (e.getLsbD 3) then 1 else 0) := by
+    rw [be0_4]
+    by_cases hp : 0 < g.r 0 4 <;> simp [hp] <;> omega
+  have be0_5 : (e.getLsbD 4) = decide (0 < g.r 0 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_5 : g.r 0 5 + g.b 0 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 5
+  have red0_5 : g.r 0 5 = (if (e.getLsbD 4) then 1 else 0) := by
+    rw [be0_5]
+    by_cases hp : 0 < g.r 0 5 <;> simp [hp] <;> omega
+  have be1_2 : (e.getLsbD 5) = decide (0 < g.r 1 2) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_2 : g.r 1 2 + g.b 1 2 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 2
+  have red1_2 : g.r 1 2 = (if (e.getLsbD 5) then 1 else 0) := by
+    rw [be1_2]
+    by_cases hp : 0 < g.r 1 2 <;> simp [hp] <;> omega
+  have be1_3 : (e.getLsbD 6) = decide (0 < g.r 1 3) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_3 : g.r 1 3 + g.b 1 3 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 3
+  have red1_3 : g.r 1 3 = (if (e.getLsbD 6) then 1 else 0) := by
+    rw [be1_3]
+    by_cases hp : 0 < g.r 1 3 <;> simp [hp] <;> omega
+  have be1_4 : (e.getLsbD 7) = decide (0 < g.r 1 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_4 : g.r 1 4 + g.b 1 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 4
+  have red1_4 : g.r 1 4 = (if (e.getLsbD 7) then 1 else 0) := by
+    rw [be1_4]
+    by_cases hp : 0 < g.r 1 4 <;> simp [hp] <;> omega
+  have be1_5 : (e.getLsbD 8) = decide (0 < g.r 1 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_5 : g.r 1 5 + g.b 1 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 5
+  have red1_5 : g.r 1 5 = (if (e.getLsbD 8) then 1 else 0) := by
+    rw [be1_5]
+    by_cases hp : 0 < g.r 1 5 <;> simp [hp] <;> omega
+  have be2_3 : (e.getLsbD 9) = decide (0 < g.r 2 3) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot2_3 : g.r 2 3 + g.b 2 3 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (2 : Fin 6) 3
+  have red2_3 : g.r 2 3 = (if (e.getLsbD 9) then 1 else 0) := by
+    rw [be2_3]
+    by_cases hp : 0 < g.r 2 3 <;> simp [hp] <;> omega
+  have be2_4 : (e.getLsbD 10) = decide (0 < g.r 2 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot2_4 : g.r 2 4 + g.b 2 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (2 : Fin 6) 4
+  have red2_4 : g.r 2 4 = (if (e.getLsbD 10) then 1 else 0) := by
+    rw [be2_4]
+    by_cases hp : 0 < g.r 2 4 <;> simp [hp] <;> omega
+  have be2_5 : (e.getLsbD 11) = decide (0 < g.r 2 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot2_5 : g.r 2 5 + g.b 2 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (2 : Fin 6) 5
+  have red2_5 : g.r 2 5 = (if (e.getLsbD 11) then 1 else 0) := by
+    rw [be2_5]
+    by_cases hp : 0 < g.r 2 5 <;> simp [hp] <;> omega
+  have be3_4 : (e.getLsbD 12) = decide (0 < g.r 3 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot3_4 : g.r 3 4 + g.b 3 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (3 : Fin 6) 4
+  have red3_4 : g.r 3 4 = (if (e.getLsbD 12) then 1 else 0) := by
+    rw [be3_4]
+    by_cases hp : 0 < g.r 3 4 <;> simp [hp] <;> omega
+  have be3_5 : (e.getLsbD 13) = decide (0 < g.r 3 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot3_5 : g.r 3 5 + g.b 3 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (3 : Fin 6) 5
+  have red3_5 : g.r 3 5 = (if (e.getLsbD 13) then 1 else 0) := by
+    rw [be3_5]
+    by_cases hp : 0 < g.r 3 5 <;> simp [hp] <;> omega
+  have be4_5 : (e.getLsbD 14) = decide (0 < g.r 4 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot4_5 : g.r 4 5 + g.b 4 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (4 : Fin 6) 5
+  have red4_5 : g.r 4 5 = (if (e.getLsbD 14) then 1 else 0) := by
+    rw [be4_5]
+    by_cases hp : 0 < g.r 4 5 <;> simp [hp] <;> omega
+  let d0 : BitVec 4 := (if (e.getLsbD 0) then 1 else 0) + (if (e.getLsbD 1) then 1 else 0) + (if (e.getLsbD 2) then 1 else 0) + (if (e.getLsbD 3) then 1 else 0) + (if (e.getLsbD 4) then 1 else 0) + 1
+  have rd0 : BitVec.ofNat 4 (deg g.r 0) = d0 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 0 0 + (g.r 0 1 + (g.r 0 2 + (g.r 0 3 + (g.r 0 4 + (g.r 0 5 + (0))))))) = _
+    simp only [g.rdiag, hmode, red0_2, red0_3, red0_4, red0_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d0]
+    rw [edge01]
+    simp only [ite_true, if_pos rfl]
+    rw [show BitVec.ofNat 4 2 = (1 : BitVec 4) + 1 by rfl]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum0 : deg g.r 0 + deg g.b 0 = 6 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 0
+    exact ht
+  have rh0 : deg g.r 0 < 16 := by omega
+  have bh0 : deg g.b 0 < 16 := by omega
+  have bd0 : (6 : BitVec 4) - d0 = BitVec.ofNat 4 (deg g.b 0) := by
+    rw [← rd0]
+    exact total_blue_bitvec sum0
+  let d1 : BitVec 4 := (if (e.getLsbD 0) then 1 else 0) + (if (e.getLsbD 5) then 1 else 0) + (if (e.getLsbD 6) then 1 else 0) + (if (e.getLsbD 7) then 1 else 0) + (if (e.getLsbD 8) then 1 else 0) + 1
+  have rd1 : BitVec.ofNat 4 (deg g.r 1) = d1 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 1 0 + (g.r 1 1 + (g.r 1 2 + (g.r 1 3 + (g.r 1 4 + (g.r 1 5 + (0))))))) = _
+    simp only [g.rsym 1 0, hmode, g.rdiag, red1_2, red1_3, red1_4, red1_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d1]
+    rw [edge01]
+    simp only [ite_true, if_pos rfl]
+    rw [show BitVec.ofNat 4 2 = (1 : BitVec 4) + 1 by rfl]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum1 : deg g.r 1 + deg g.b 1 = 6 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 1
+    exact ht
+  have rh1 : deg g.r 1 < 16 := by omega
+  have bh1 : deg g.b 1 < 16 := by omega
+  have bd1 : (6 : BitVec 4) - d1 = BitVec.ofNat 4 (deg g.b 1) := by
+    rw [← rd1]
+    exact total_blue_bitvec sum1
+  let d2 : BitVec 4 := (if (e.getLsbD 1) then 1 else 0) + (if (e.getLsbD 5) then 1 else 0) + (if (e.getLsbD 9) then 1 else 0) + (if (e.getLsbD 10) then 1 else 0) + (if (e.getLsbD 11) then 1 else 0)
+  have rd2 : BitVec.ofNat 4 (deg g.r 2) = d2 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 2 0 + (g.r 2 1 + (g.r 2 2 + (g.r 2 3 + (g.r 2 4 + (g.r 2 5 + (0))))))) = _
+    simp only [g.rsym 2 0, red0_2, g.rsym 2 1, red1_2, g.rdiag, red2_3, red2_4, red2_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d2]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum2 : deg g.r 2 + deg g.b 2 = 5 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 2
+    exact ht
+  have rh2 : deg g.r 2 < 16 := by omega
+  have bh2 : deg g.b 2 < 16 := by omega
+  have bd2 : (5 : BitVec 4) - d2 = BitVec.ofNat 4 (deg g.b 2) := by
+    rw [← rd2]
+    exact total_blue_bitvec sum2
+  let d3 : BitVec 4 := (if (e.getLsbD 2) then 1 else 0) + (if (e.getLsbD 6) then 1 else 0) + (if (e.getLsbD 9) then 1 else 0) + (if (e.getLsbD 12) then 1 else 0) + (if (e.getLsbD 13) then 1 else 0)
+  have rd3 : BitVec.ofNat 4 (deg g.r 3) = d3 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 3 0 + (g.r 3 1 + (g.r 3 2 + (g.r 3 3 + (g.r 3 4 + (g.r 3 5 + (0))))))) = _
+    simp only [g.rsym 3 0, red0_3, g.rsym 3 1, red1_3, g.rsym 3 2, red2_3, g.rdiag, red3_4, red3_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d3]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum3 : deg g.r 3 + deg g.b 3 = 5 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 3
+    exact ht
+  have rh3 : deg g.r 3 < 16 := by omega
+  have bh3 : deg g.b 3 < 16 := by omega
+  have bd3 : (5 : BitVec 4) - d3 = BitVec.ofNat 4 (deg g.b 3) := by
+    rw [← rd3]
+    exact total_blue_bitvec sum3
+  let d4 : BitVec 4 := (if (e.getLsbD 3) then 1 else 0) + (if (e.getLsbD 7) then 1 else 0) + (if (e.getLsbD 10) then 1 else 0) + (if (e.getLsbD 12) then 1 else 0) + (if (e.getLsbD 14) then 1 else 0)
+  have rd4 : BitVec.ofNat 4 (deg g.r 4) = d4 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 4 0 + (g.r 4 1 + (g.r 4 2 + (g.r 4 3 + (g.r 4 4 + (g.r 4 5 + (0))))))) = _
+    simp only [g.rsym 4 0, red0_4, g.rsym 4 1, red1_4, g.rsym 4 2, red2_4, g.rsym 4 3, red3_4, g.rdiag, red4_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d4]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum4 : deg g.r 4 + deg g.b 4 = 5 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 4
+    exact ht
+  have rh4 : deg g.r 4 < 16 := by omega
+  have bh4 : deg g.b 4 < 16 := by omega
+  have bd4 : (5 : BitVec 4) - d4 = BitVec.ofNat 4 (deg g.b 4) := by
+    rw [← rd4]
+    exact total_blue_bitvec sum4
+  let d5 : BitVec 4 := (if (e.getLsbD 4) then 1 else 0) + (if (e.getLsbD 8) then 1 else 0) + (if (e.getLsbD 11) then 1 else 0) + (if (e.getLsbD 13) then 1 else 0) + (if (e.getLsbD 14) then 1 else 0)
+  have rd5 : BitVec.ofNat 4 (deg g.r 5) = d5 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 5 0 + (g.r 5 1 + (g.r 5 2 + (g.r 5 3 + (g.r 5 4 + (g.r 5 5 + (0))))))) = _
+    simp only [g.rsym 5 0, red0_5, g.rsym 5 1, red1_5, g.rsym 5 2, red2_5, g.rsym 5 3, red3_5, g.rsym 5 4, red4_5, g.rdiag, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d5]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum5 : deg g.r 5 + deg g.b 5 = 5 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 5
+    exact ht
+  have rh5 : deg g.r 5 < 16 := by omega
+  have bh5 : deg g.b 5 < 16 := by omega
+  have bd5 : (5 : BitVec 4) - d5 = BitVec.ofNat 4 (deg g.b 5) := by
+    rw [← rd5]
+    exact total_blue_bitvec sum5
+  have atom0_1 : (if (e.getLsbD 0) then d0 != d1 else ((6 : BitVec 4) - d0) != ((6 : BitVec 4) - d1)) = true := by
+    rw [be0_1]
+    by_cases hp : 0 < g.r 0 1
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd1]
+      exact ofNat4_ne rh0 rh1 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd1]
+      exact ofNat4_ne bh0 bh1 (g.blocal _ _ (by omega))
+  have atom0_2 : (if (e.getLsbD 1) then d0 != d2 else ((6 : BitVec 4) - d0) != ((5 : BitVec 4) - d2)) = true := by
+    rw [be0_2]
+    by_cases hp : 0 < g.r 0 2
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd2]
+      exact ofNat4_ne rh0 rh2 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd2]
+      exact ofNat4_ne bh0 bh2 (g.blocal _ _ (by omega))
+  have atom0_3 : (if (e.getLsbD 2) then d0 != d3 else ((6 : BitVec 4) - d0) != ((5 : BitVec 4) - d3)) = true := by
+    rw [be0_3]
+    by_cases hp : 0 < g.r 0 3
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd3]
+      exact ofNat4_ne rh0 rh3 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd3]
+      exact ofNat4_ne bh0 bh3 (g.blocal _ _ (by omega))
+  have atom0_4 : (if (e.getLsbD 3) then d0 != d4 else ((6 : BitVec 4) - d0) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be0_4]
+    by_cases hp : 0 < g.r 0 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd4]
+      exact ofNat4_ne rh0 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd4]
+      exact ofNat4_ne bh0 bh4 (g.blocal _ _ (by omega))
+  have atom0_5 : (if (e.getLsbD 4) then d0 != d5 else ((6 : BitVec 4) - d0) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be0_5]
+    by_cases hp : 0 < g.r 0 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd5]
+      exact ofNat4_ne rh0 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd5]
+      exact ofNat4_ne bh0 bh5 (g.blocal _ _ (by omega))
+  have atom1_2 : (if (e.getLsbD 5) then d1 != d2 else ((6 : BitVec 4) - d1) != ((5 : BitVec 4) - d2)) = true := by
+    rw [be1_2]
+    by_cases hp : 0 < g.r 1 2
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd2]
+      exact ofNat4_ne rh1 rh2 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd2]
+      exact ofNat4_ne bh1 bh2 (g.blocal _ _ (by omega))
+  have atom1_3 : (if (e.getLsbD 6) then d1 != d3 else ((6 : BitVec 4) - d1) != ((5 : BitVec 4) - d3)) = true := by
+    rw [be1_3]
+    by_cases hp : 0 < g.r 1 3
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd3]
+      exact ofNat4_ne rh1 rh3 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd3]
+      exact ofNat4_ne bh1 bh3 (g.blocal _ _ (by omega))
+  have atom1_4 : (if (e.getLsbD 7) then d1 != d4 else ((6 : BitVec 4) - d1) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be1_4]
+    by_cases hp : 0 < g.r 1 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd4]
+      exact ofNat4_ne rh1 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd4]
+      exact ofNat4_ne bh1 bh4 (g.blocal _ _ (by omega))
+  have atom1_5 : (if (e.getLsbD 8) then d1 != d5 else ((6 : BitVec 4) - d1) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be1_5]
+    by_cases hp : 0 < g.r 1 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd5]
+      exact ofNat4_ne rh1 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd5]
+      exact ofNat4_ne bh1 bh5 (g.blocal _ _ (by omega))
+  have atom2_3 : (if (e.getLsbD 9) then d2 != d3 else ((5 : BitVec 4) - d2) != ((5 : BitVec 4) - d3)) = true := by
+    rw [be2_3]
+    by_cases hp : 0 < g.r 2 3
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd2, ← rd3]
+      exact ofNat4_ne rh2 rh3 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd2, bd3]
+      exact ofNat4_ne bh2 bh3 (g.blocal _ _ (by omega))
+  have atom2_4 : (if (e.getLsbD 10) then d2 != d4 else ((5 : BitVec 4) - d2) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be2_4]
+    by_cases hp : 0 < g.r 2 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd2, ← rd4]
+      exact ofNat4_ne rh2 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd2, bd4]
+      exact ofNat4_ne bh2 bh4 (g.blocal _ _ (by omega))
+  have atom2_5 : (if (e.getLsbD 11) then d2 != d5 else ((5 : BitVec 4) - d2) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be2_5]
+    by_cases hp : 0 < g.r 2 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd2, ← rd5]
+      exact ofNat4_ne rh2 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd2, bd5]
+      exact ofNat4_ne bh2 bh5 (g.blocal _ _ (by omega))
+  have atom3_4 : (if (e.getLsbD 12) then d3 != d4 else ((5 : BitVec 4) - d3) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be3_4]
+    by_cases hp : 0 < g.r 3 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd3, ← rd4]
+      exact ofNat4_ne rh3 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd3, bd4]
+      exact ofNat4_ne bh3 bh4 (g.blocal _ _ (by omega))
+  have atom3_5 : (if (e.getLsbD 13) then d3 != d5 else ((5 : BitVec 4) - d3) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be3_5]
+    by_cases hp : 0 < g.r 3 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd3, ← rd5]
+      exact ofNat4_ne rh3 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd3, bd5]
+      exact ofNat4_ne bh3 bh5 (g.blocal _ _ (by omega))
+  have atom4_5 : (if (e.getLsbD 14) then d4 != d5 else ((5 : BitVec 4) - d4) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be4_5]
+    by_cases hp : 0 < g.r 4 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd4, ← rd5]
+      exact ofNat4_ne rh4 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd4, bd5]
+      exact ofNat4_ne bh4 bh5 (g.blocal _ _ (by omega))
+  have order0 : decide (d0 < d1) = true := by
+    rw [decide_eq_true_eq, ← rd0, ← rd1]
+    exact deg_lt_bv g rh0 rh1 (hs 0 1 (by decide) (by decide))
+  have order2 : decide (d2 < d3) = true := by
+    rw [decide_eq_true_eq, ← rd2, ← rd3]
+    exact deg_lt_bv g rh2 rh3 (hs 2 3 (by decide) (by decide))
+  have order3 : decide (d3 < d4) = true := by
+    rw [decide_eq_true_eq, ← rd3, ← rd4]
+    exact deg_lt_bv g rh3 rh4 (hs 3 4 (by decide) (by decide))
+  have order4 : decide (d4 < d5) = true := by
+    rw [decide_eq_true_eq, ← rd4, ← rd5]
+    exact deg_lt_bv g rh4 rh5 (hs 4 5 (by decide) (by decide))
+  have ok : DoubledSAT.ok6mono e = true := by
+    unfold DoubledSAT.ok6mono
+    simp only [Bool.and_eq_true_iff]
+    exact ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨atom0_1,edge01⟩,atom0_2⟩,atom0_3⟩,atom0_4⟩,atom0_5⟩,atom1_2⟩,atom1_3⟩,atom1_4⟩,atom1_5⟩,atom2_3⟩,atom2_4⟩,atom2_5⟩,atom3_4⟩,atom3_5⟩,atom4_5⟩,order0⟩,order2⟩,order3⟩,order4⟩
+  rw [DoubledSAT.no6mono e] at ok
+  contradiction
+
+theorem bridge6mixed (g : Graph 6) (h : (∀ i j, g.r i j + g.b i j = totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) i j)) (hs : (∀ i j, i < j → (j.val < 2 ∨ 2 ≤ i.val) → deg g.r i < deg g.r j))
+    (hmode : g.r 0 1 = 1) : False := by
+  let e : BitVec 15 := BitVec.ofBoolListLE [decide (0 < g.r 0 1), decide (0 < g.r 0 2), decide (0 < g.r 0 3), decide (0 < g.r 0 4), decide (0 < g.r 0 5), decide (0 < g.r 1 2), decide (0 < g.r 1 3), decide (0 < g.r 1 4), decide (0 < g.r 1 5), decide (0 < g.r 2 3), decide (0 < g.r 2 4), decide (0 < g.r 2 5), decide (0 < g.r 3 4), decide (0 < g.r 3 5), decide (0 < g.r 4 5)]
+  have be0_1 : (e.getLsbD 0) = decide (0 < g.r 0 1) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_1 : g.r 0 1 + g.b 0 1 = 2 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 1
+  have edge01 : e.getLsbD 0 = true := by simp [be0_1, hmode]
+  have be0_2 : (e.getLsbD 1) = decide (0 < g.r 0 2) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_2 : g.r 0 2 + g.b 0 2 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 2
+  have red0_2 : g.r 0 2 = (if (e.getLsbD 1) then 1 else 0) := by
+    rw [be0_2]
+    by_cases hp : 0 < g.r 0 2 <;> simp [hp] <;> omega
+  have be0_3 : (e.getLsbD 2) = decide (0 < g.r 0 3) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_3 : g.r 0 3 + g.b 0 3 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 3
+  have red0_3 : g.r 0 3 = (if (e.getLsbD 2) then 1 else 0) := by
+    rw [be0_3]
+    by_cases hp : 0 < g.r 0 3 <;> simp [hp] <;> omega
+  have be0_4 : (e.getLsbD 3) = decide (0 < g.r 0 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_4 : g.r 0 4 + g.b 0 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 4
+  have red0_4 : g.r 0 4 = (if (e.getLsbD 3) then 1 else 0) := by
+    rw [be0_4]
+    by_cases hp : 0 < g.r 0 4 <;> simp [hp] <;> omega
+  have be0_5 : (e.getLsbD 4) = decide (0 < g.r 0 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot0_5 : g.r 0 5 + g.b 0 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (0 : Fin 6) 5
+  have red0_5 : g.r 0 5 = (if (e.getLsbD 4) then 1 else 0) := by
+    rw [be0_5]
+    by_cases hp : 0 < g.r 0 5 <;> simp [hp] <;> omega
+  have be1_2 : (e.getLsbD 5) = decide (0 < g.r 1 2) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_2 : g.r 1 2 + g.b 1 2 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 2
+  have red1_2 : g.r 1 2 = (if (e.getLsbD 5) then 1 else 0) := by
+    rw [be1_2]
+    by_cases hp : 0 < g.r 1 2 <;> simp [hp] <;> omega
+  have be1_3 : (e.getLsbD 6) = decide (0 < g.r 1 3) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_3 : g.r 1 3 + g.b 1 3 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 3
+  have red1_3 : g.r 1 3 = (if (e.getLsbD 6) then 1 else 0) := by
+    rw [be1_3]
+    by_cases hp : 0 < g.r 1 3 <;> simp [hp] <;> omega
+  have be1_4 : (e.getLsbD 7) = decide (0 < g.r 1 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_4 : g.r 1 4 + g.b 1 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 4
+  have red1_4 : g.r 1 4 = (if (e.getLsbD 7) then 1 else 0) := by
+    rw [be1_4]
+    by_cases hp : 0 < g.r 1 4 <;> simp [hp] <;> omega
+  have be1_5 : (e.getLsbD 8) = decide (0 < g.r 1 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot1_5 : g.r 1 5 + g.b 1 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (1 : Fin 6) 5
+  have red1_5 : g.r 1 5 = (if (e.getLsbD 8) then 1 else 0) := by
+    rw [be1_5]
+    by_cases hp : 0 < g.r 1 5 <;> simp [hp] <;> omega
+  have be2_3 : (e.getLsbD 9) = decide (0 < g.r 2 3) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot2_3 : g.r 2 3 + g.b 2 3 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (2 : Fin 6) 3
+  have red2_3 : g.r 2 3 = (if (e.getLsbD 9) then 1 else 0) := by
+    rw [be2_3]
+    by_cases hp : 0 < g.r 2 3 <;> simp [hp] <;> omega
+  have be2_4 : (e.getLsbD 10) = decide (0 < g.r 2 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot2_4 : g.r 2 4 + g.b 2 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (2 : Fin 6) 4
+  have red2_4 : g.r 2 4 = (if (e.getLsbD 10) then 1 else 0) := by
+    rw [be2_4]
+    by_cases hp : 0 < g.r 2 4 <;> simp [hp] <;> omega
+  have be2_5 : (e.getLsbD 11) = decide (0 < g.r 2 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot2_5 : g.r 2 5 + g.b 2 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (2 : Fin 6) 5
+  have red2_5 : g.r 2 5 = (if (e.getLsbD 11) then 1 else 0) := by
+    rw [be2_5]
+    by_cases hp : 0 < g.r 2 5 <;> simp [hp] <;> omega
+  have be3_4 : (e.getLsbD 12) = decide (0 < g.r 3 4) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot3_4 : g.r 3 4 + g.b 3 4 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (3 : Fin 6) 4
+  have red3_4 : g.r 3 4 = (if (e.getLsbD 12) then 1 else 0) := by
+    rw [be3_4]
+    by_cases hp : 0 < g.r 3 4 <;> simp [hp] <;> omega
+  have be3_5 : (e.getLsbD 13) = decide (0 < g.r 3 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot3_5 : g.r 3 5 + g.b 3 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (3 : Fin 6) 5
+  have red3_5 : g.r 3 5 = (if (e.getLsbD 13) then 1 else 0) := by
+    rw [be3_5]
+    by_cases hp : 0 < g.r 3 5 <;> simp [hp] <;> omega
+  have be4_5 : (e.getLsbD 14) = decide (0 < g.r 4 5) := by
+    rw [BitVec.getLsb_ofBoolListLE]; rfl
+  have htot4_5 : g.r 4 5 + g.b 4 5 = 1 := by
+    simpa [totalBound, Fin.ext_iff] using h (4 : Fin 6) 5
+  have red4_5 : g.r 4 5 = (if (e.getLsbD 14) then 1 else 0) := by
+    rw [be4_5]
+    by_cases hp : 0 < g.r 4 5 <;> simp [hp] <;> omega
+  let d0 : BitVec 4 := (if (e.getLsbD 0) then 1 else 0) + (if (e.getLsbD 1) then 1 else 0) + (if (e.getLsbD 2) then 1 else 0) + (if (e.getLsbD 3) then 1 else 0) + (if (e.getLsbD 4) then 1 else 0)
+  have rd0 : BitVec.ofNat 4 (deg g.r 0) = d0 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 0 0 + (g.r 0 1 + (g.r 0 2 + (g.r 0 3 + (g.r 0 4 + (g.r 0 5 + (0))))))) = _
+    simp only [g.rdiag, hmode, red0_2, red0_3, red0_4, red0_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d0]
+    rw [edge01]
+    simp only [ite_true, if_pos rfl]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum0 : deg g.r 0 + deg g.b 0 = 6 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 0
+    exact ht
+  have rh0 : deg g.r 0 < 16 := by omega
+  have bh0 : deg g.b 0 < 16 := by omega
+  have bd0 : (6 : BitVec 4) - d0 = BitVec.ofNat 4 (deg g.b 0) := by
+    rw [← rd0]
+    exact total_blue_bitvec sum0
+  let d1 : BitVec 4 := (if (e.getLsbD 0) then 1 else 0) + (if (e.getLsbD 5) then 1 else 0) + (if (e.getLsbD 6) then 1 else 0) + (if (e.getLsbD 7) then 1 else 0) + (if (e.getLsbD 8) then 1 else 0)
+  have rd1 : BitVec.ofNat 4 (deg g.r 1) = d1 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 1 0 + (g.r 1 1 + (g.r 1 2 + (g.r 1 3 + (g.r 1 4 + (g.r 1 5 + (0))))))) = _
+    simp only [g.rsym 1 0, hmode, g.rdiag, red1_2, red1_3, red1_4, red1_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d1]
+    rw [edge01]
+    simp only [ite_true, if_pos rfl]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum1 : deg g.r 1 + deg g.b 1 = 6 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 1
+    exact ht
+  have rh1 : deg g.r 1 < 16 := by omega
+  have bh1 : deg g.b 1 < 16 := by omega
+  have bd1 : (6 : BitVec 4) - d1 = BitVec.ofNat 4 (deg g.b 1) := by
+    rw [← rd1]
+    exact total_blue_bitvec sum1
+  let d2 : BitVec 4 := (if (e.getLsbD 1) then 1 else 0) + (if (e.getLsbD 5) then 1 else 0) + (if (e.getLsbD 9) then 1 else 0) + (if (e.getLsbD 10) then 1 else 0) + (if (e.getLsbD 11) then 1 else 0)
+  have rd2 : BitVec.ofNat 4 (deg g.r 2) = d2 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 2 0 + (g.r 2 1 + (g.r 2 2 + (g.r 2 3 + (g.r 2 4 + (g.r 2 5 + (0))))))) = _
+    simp only [g.rsym 2 0, red0_2, g.rsym 2 1, red1_2, g.rdiag, red2_3, red2_4, red2_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d2]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum2 : deg g.r 2 + deg g.b 2 = 5 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 2
+    exact ht
+  have rh2 : deg g.r 2 < 16 := by omega
+  have bh2 : deg g.b 2 < 16 := by omega
+  have bd2 : (5 : BitVec 4) - d2 = BitVec.ofNat 4 (deg g.b 2) := by
+    rw [← rd2]
+    exact total_blue_bitvec sum2
+  let d3 : BitVec 4 := (if (e.getLsbD 2) then 1 else 0) + (if (e.getLsbD 6) then 1 else 0) + (if (e.getLsbD 9) then 1 else 0) + (if (e.getLsbD 12) then 1 else 0) + (if (e.getLsbD 13) then 1 else 0)
+  have rd3 : BitVec.ofNat 4 (deg g.r 3) = d3 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 3 0 + (g.r 3 1 + (g.r 3 2 + (g.r 3 3 + (g.r 3 4 + (g.r 3 5 + (0))))))) = _
+    simp only [g.rsym 3 0, red0_3, g.rsym 3 1, red1_3, g.rsym 3 2, red2_3, g.rdiag, red3_4, red3_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d3]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum3 : deg g.r 3 + deg g.b 3 = 5 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 3
+    exact ht
+  have rh3 : deg g.r 3 < 16 := by omega
+  have bh3 : deg g.b 3 < 16 := by omega
+  have bd3 : (5 : BitVec 4) - d3 = BitVec.ofNat 4 (deg g.b 3) := by
+    rw [← rd3]
+    exact total_blue_bitvec sum3
+  let d4 : BitVec 4 := (if (e.getLsbD 3) then 1 else 0) + (if (e.getLsbD 7) then 1 else 0) + (if (e.getLsbD 10) then 1 else 0) + (if (e.getLsbD 12) then 1 else 0) + (if (e.getLsbD 14) then 1 else 0)
+  have rd4 : BitVec.ofNat 4 (deg g.r 4) = d4 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 4 0 + (g.r 4 1 + (g.r 4 2 + (g.r 4 3 + (g.r 4 4 + (g.r 4 5 + (0))))))) = _
+    simp only [g.rsym 4 0, red0_4, g.rsym 4 1, red1_4, g.rsym 4 2, red2_4, g.rsym 4 3, red3_4, g.rdiag, red4_5, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d4]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum4 : deg g.r 4 + deg g.b 4 = 5 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 4
+    exact ht
+  have rh4 : deg g.r 4 < 16 := by omega
+  have bh4 : deg g.b 4 < 16 := by omega
+  have bd4 : (5 : BitVec 4) - d4 = BitVec.ofNat 4 (deg g.b 4) := by
+    rw [← rd4]
+    exact total_blue_bitvec sum4
+  let d5 : BitVec 4 := (if (e.getLsbD 4) then 1 else 0) + (if (e.getLsbD 8) then 1 else 0) + (if (e.getLsbD 11) then 1 else 0) + (if (e.getLsbD 13) then 1 else 0) + (if (e.getLsbD 14) then 1 else 0)
+  have rd5 : BitVec.ofNat 4 (deg g.r 5) = d5 := by
+    unfold deg
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero]
+    change BitVec.ofNat 4 (g.r 5 0 + (g.r 5 1 + (g.r 5 2 + (g.r 5 3 + (g.r 5 4 + (g.r 5 5 + (0))))))) = _
+    simp only [g.rsym 5 0, red0_5, g.rsym 5 1, red1_5, g.rsym 5 2, red2_5, g.rsym 5 3, red3_5, g.rsym 5 4, red4_5, g.rdiag, Nat.zero_add, Nat.add_zero, BitVec.ofNat_add]
+    dsimp only [d5]
+    simp only [bv_if, BitVec.add_zero, BitVec.zero_add]
+    first | (simp only [BitVec.add_assoc]; done) | ac_rfl
+  have sum5 : deg g.r 5 + deg g.b 5 = 5 := by
+    have h' : OneDoubling g (0 : Fin 6) 1 := by
+      intro a b
+      have ht : totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b =
+        totalBound (pair 0 1) a b := by
+          have hf : ∀ a b : Fin 6, totalBound (fun i j : Fin 6 => i.val < 2 ∧ j.val < 2) a b = totalBound (pair 0 1) a b := by decide
+          exact hf a b
+      exact (h a b).trans ht
+    have ht := degree_total_one g (a:=0) (b:=1) (by decide) h' 5
+    exact ht
+  have rh5 : deg g.r 5 < 16 := by omega
+  have bh5 : deg g.b 5 < 16 := by omega
+  have bd5 : (5 : BitVec 4) - d5 = BitVec.ofNat 4 (deg g.b 5) := by
+    rw [← rd5]
+    exact total_blue_bitvec sum5
+  have atom0_1 : (if (e.getLsbD 0) then d0 != d1 else ((6 : BitVec 4) - d0) != ((6 : BitVec 4) - d1)) = true := by
+    rw [be0_1]
+    by_cases hp : 0 < g.r 0 1
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd1]
+      exact ofNat4_ne rh0 rh1 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd1]
+      exact ofNat4_ne bh0 bh1 (g.blocal _ _ (by omega))
+  have extraBlue : (((6 : BitVec 4) - d0) != ((6 : BitVec 4) - d1)) = true := by
+    simp only [bne_iff_ne, bd0, bd1]
+    exact ofNat4_ne bh0 bh1 (g.blocal _ _ (by omega))
+  have atom0_2 : (if (e.getLsbD 1) then d0 != d2 else ((6 : BitVec 4) - d0) != ((5 : BitVec 4) - d2)) = true := by
+    rw [be0_2]
+    by_cases hp : 0 < g.r 0 2
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd2]
+      exact ofNat4_ne rh0 rh2 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd2]
+      exact ofNat4_ne bh0 bh2 (g.blocal _ _ (by omega))
+  have atom0_3 : (if (e.getLsbD 2) then d0 != d3 else ((6 : BitVec 4) - d0) != ((5 : BitVec 4) - d3)) = true := by
+    rw [be0_3]
+    by_cases hp : 0 < g.r 0 3
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd3]
+      exact ofNat4_ne rh0 rh3 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd3]
+      exact ofNat4_ne bh0 bh3 (g.blocal _ _ (by omega))
+  have atom0_4 : (if (e.getLsbD 3) then d0 != d4 else ((6 : BitVec 4) - d0) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be0_4]
+    by_cases hp : 0 < g.r 0 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd4]
+      exact ofNat4_ne rh0 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd4]
+      exact ofNat4_ne bh0 bh4 (g.blocal _ _ (by omega))
+  have atom0_5 : (if (e.getLsbD 4) then d0 != d5 else ((6 : BitVec 4) - d0) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be0_5]
+    by_cases hp : 0 < g.r 0 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd0, ← rd5]
+      exact ofNat4_ne rh0 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd0, bd5]
+      exact ofNat4_ne bh0 bh5 (g.blocal _ _ (by omega))
+  have atom1_2 : (if (e.getLsbD 5) then d1 != d2 else ((6 : BitVec 4) - d1) != ((5 : BitVec 4) - d2)) = true := by
+    rw [be1_2]
+    by_cases hp : 0 < g.r 1 2
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd2]
+      exact ofNat4_ne rh1 rh2 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd2]
+      exact ofNat4_ne bh1 bh2 (g.blocal _ _ (by omega))
+  have atom1_3 : (if (e.getLsbD 6) then d1 != d3 else ((6 : BitVec 4) - d1) != ((5 : BitVec 4) - d3)) = true := by
+    rw [be1_3]
+    by_cases hp : 0 < g.r 1 3
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd3]
+      exact ofNat4_ne rh1 rh3 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd3]
+      exact ofNat4_ne bh1 bh3 (g.blocal _ _ (by omega))
+  have atom1_4 : (if (e.getLsbD 7) then d1 != d4 else ((6 : BitVec 4) - d1) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be1_4]
+    by_cases hp : 0 < g.r 1 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd4]
+      exact ofNat4_ne rh1 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd4]
+      exact ofNat4_ne bh1 bh4 (g.blocal _ _ (by omega))
+  have atom1_5 : (if (e.getLsbD 8) then d1 != d5 else ((6 : BitVec 4) - d1) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be1_5]
+    by_cases hp : 0 < g.r 1 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd1, ← rd5]
+      exact ofNat4_ne rh1 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd1, bd5]
+      exact ofNat4_ne bh1 bh5 (g.blocal _ _ (by omega))
+  have atom2_3 : (if (e.getLsbD 9) then d2 != d3 else ((5 : BitVec 4) - d2) != ((5 : BitVec 4) - d3)) = true := by
+    rw [be2_3]
+    by_cases hp : 0 < g.r 2 3
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd2, ← rd3]
+      exact ofNat4_ne rh2 rh3 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd2, bd3]
+      exact ofNat4_ne bh2 bh3 (g.blocal _ _ (by omega))
+  have atom2_4 : (if (e.getLsbD 10) then d2 != d4 else ((5 : BitVec 4) - d2) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be2_4]
+    by_cases hp : 0 < g.r 2 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd2, ← rd4]
+      exact ofNat4_ne rh2 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd2, bd4]
+      exact ofNat4_ne bh2 bh4 (g.blocal _ _ (by omega))
+  have atom2_5 : (if (e.getLsbD 11) then d2 != d5 else ((5 : BitVec 4) - d2) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be2_5]
+    by_cases hp : 0 < g.r 2 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd2, ← rd5]
+      exact ofNat4_ne rh2 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd2, bd5]
+      exact ofNat4_ne bh2 bh5 (g.blocal _ _ (by omega))
+  have atom3_4 : (if (e.getLsbD 12) then d3 != d4 else ((5 : BitVec 4) - d3) != ((5 : BitVec 4) - d4)) = true := by
+    rw [be3_4]
+    by_cases hp : 0 < g.r 3 4
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd3, ← rd4]
+      exact ofNat4_ne rh3 rh4 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd3, bd4]
+      exact ofNat4_ne bh3 bh4 (g.blocal _ _ (by omega))
+  have atom3_5 : (if (e.getLsbD 13) then d3 != d5 else ((5 : BitVec 4) - d3) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be3_5]
+    by_cases hp : 0 < g.r 3 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd3, ← rd5]
+      exact ofNat4_ne rh3 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd3, bd5]
+      exact ofNat4_ne bh3 bh5 (g.blocal _ _ (by omega))
+  have atom4_5 : (if (e.getLsbD 14) then d4 != d5 else ((5 : BitVec 4) - d4) != ((5 : BitVec 4) - d5)) = true := by
+    rw [be4_5]
+    by_cases hp : 0 < g.r 4 5
+    · simp only [hp, decide_true, if_true, bne_iff_ne, ← rd4, ← rd5]
+      exact ofNat4_ne rh4 rh5 (g.rlocal _ _ hp)
+    · simp only [hp, decide_false, Bool.false_eq_true, if_false, bne_iff_ne, bd4, bd5]
+      exact ofNat4_ne bh4 bh5 (g.blocal _ _ (by omega))
+  have order0 : decide (d0 < d1) = true := by
+    rw [decide_eq_true_eq, ← rd0, ← rd1]
+    exact deg_lt_bv g rh0 rh1 (hs 0 1 (by decide) (by decide))
+  have order2 : decide (d2 < d3) = true := by
+    rw [decide_eq_true_eq, ← rd2, ← rd3]
+    exact deg_lt_bv g rh2 rh3 (hs 2 3 (by decide) (by decide))
+  have order3 : decide (d3 < d4) = true := by
+    rw [decide_eq_true_eq, ← rd3, ← rd4]
+    exact deg_lt_bv g rh3 rh4 (hs 3 4 (by decide) (by decide))
+  have order4 : decide (d4 < d5) = true := by
+    rw [decide_eq_true_eq, ← rd4, ← rd5]
+    exact deg_lt_bv g rh4 rh5 (hs 4 5 (by decide) (by decide))
+  have ok : DoubledSAT.ok6mixed e = true := by
+    unfold DoubledSAT.ok6mixed
+    simp only [Bool.and_eq_true_iff]
+    exact ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨atom0_1,edge01⟩,extraBlue⟩,atom0_2⟩,atom0_3⟩,atom0_4⟩,atom0_5⟩,atom1_2⟩,atom1_3⟩,atom1_4⟩,atom1_5⟩,atom2_3⟩,atom2_4⟩,atom2_5⟩,atom3_4⟩,atom3_5⟩,atom4_5⟩,order0⟩,order2⟩,order3⟩,order4⟩
+  rw [DoubledSAT.no6mixed e] at ok
+  contradiction
+
+end Doubled1500

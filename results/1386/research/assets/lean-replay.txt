@@ -1,0 +1,7 @@
+Lean replay
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+'Film1386.entries_allowed' depends on axioms: [propext]
+'Film1386.zeros_protected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Film1386.weight_eighteen' depends on axioms: [propext]
+'Film1386.parameters_and_comparison' depends on axioms: [propext]

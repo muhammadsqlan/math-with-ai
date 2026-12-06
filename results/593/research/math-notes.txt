@@ -1,0 +1,51 @@
+593 — When the Slowest Clock Rings First
+A private animated mathematics lesson for Saqlain
+
+Question and published source
+
+Ayalvadi Ganesh, Sabine Hauert and Emma Valla, “Consensus in the weighted voter model with noise-free and noisy observations.” Swarm Intelligence 19 (2025), 173–214. Section 2.1, Conjecture 1, immediately after Corollary 1.
+https://doi.org/10.1007/s11721-025-00248-z
+https://link.springer.com/article/10.1007/s11721-025-00248-z
+
+N voters sit on a finite connected regular graph. A voter with opinion i updates at exponential rate λᵢ and copies the opinion of a uniformly chosen neighbor. The clocks and neighbor choices are independent. The normalized rates satisfy 1 = λ₁ < λ₂ < ⋯. Each opinion i initially has Nᵢ > 0 holders. The conjectured upper bound on the probability of eventual consensus on any opinion other than 1 is
+(λ₂^[N N₂/(N₁ + N₂)] − 1) / (λ₂^N − 1).
+
+Counterexample
+
+Take the triangle, a connected graph with two neighbors per vertex. Label the initial opinions A, B and C. Use rates 1, 9 and 10 respectively. The initial counts are all 1. The proposed upper bound simplifies to (9^(3/2) − 1)/(9³ − 1) = (27 − 1)/(729 − 1) = 26/728 = 1/28.
+
+The probability that the A holder updates first is 1/(1 + 9 + 10) = 1/20. In general, independent exponential clocks have first-ring probabilities proportional to their rates. For example, integrating the density for an A ring at time t and simultaneous survival of B and C gives ∫₀^∞ e^(−t) e^(−9t) e^(−10t) dt = 1/20. The twenty tickets in the diagram visualize the identity of the next updater.
+
+Either neighbor that A copies has an inferior opinion. A is then absent and cannot reappear by copying. Whenever B and C both remain, exactly one of them has a single holder. Its rate is at least 9 out of a total rate at most 30. If it rings, both of its neighbors agree, so one further update reaches consensus. Conditional on any surviving mixed state, the probability of staying mixed for one more update is at most 7/10. Repeated conditioning bounds survival for m more updates by (7/10)^m, which tends to zero. Thus the eventual inferior consensus probability is at least 1/20 = 7/140 > 5/140 = 1/28. Other routes can add further probability.
+
+The four disjoint routes to inferior consensus within two clock rings
+
+First copy                 Second updater        Result        Probability
+A copies B                 original C            all B         (1/40)(10/28) = 1/112
+A copies C                 original B            all C         (1/40)(9/29)  = 9/1160
+B copies C                 original A            all C         (9/40)(1/21)  = 3/280
+C copies B                 original A            all B         (10/40)(1/19) = 1/76
+
+Adding the four probabilities gives 2503/61712. The strict comparison with 1/28 follows from 2503 × 28 = 70084 > 61712. The finite-horizon probability is about 4.06%. The lower bound of 5% concerns eventual inferior consensus. The counterexample requires no exact value for the eventual probability.
+
+Verification and prior work
+
+The bundled Lean 4.36.0 certificate enumerates the six ordered voter-neighbor choices with rational transition weights on the triangle and proves that the two-update inferior-consensus probability is 2503/61712 > 1/28. Consensus states persist. The independent-clock interpretation and the 1/20 argument are given above. The original discovery chat also checked the corresponding embedded-chain supremum comparison with Lean 4.19.0 and mathlib.
+
+The source's separate proved Corollary 1 gives the weaker upper bound 10/91 in this example. A related binary case is in Mukhopadhyay, Mazumdar and Roy, “Voter and Majority Dynamics with Biased and Stubborn Agents,” Journal of Statistical Physics (2020), §3, Lemma 1 and equation (4).
+https://doi.org/10.1007/s10955-020-02625-w
+
+Searches by the paper title, the named conjecture, weighted or biased voter model, best-of-n consensus, three opinions, first update, and the exact fractions located no prior publication of this counterexample. The 2026 study of initialization in the noisy weighted voter model concerns Conjecture 2. This video makes no claim of historical priority.
+
+Optional calculation of the exact eventual probability
+
+The film establishes a lower bound of 1/20 on eventual inferior consensus. Its separate two-update value is exactly 2503/61712. The full eventual probability in this example can also be found by conditioning on the first ring and applying the paper's two-opinion Theorem 1.
+
+After one ring, at most two opinions remain. Suppose A is still present, its competitor has rate r, and k of the three vertices hold A. Let hᵣ(k) be the probability the competitor eventually wins. Among updates that change an opinion, the number of A holders rises with probability r/(r+1) and falls with probability 1/(r+1). Each edge joining the two opinions contributes the same factor in the rates for these two directions. Thus hᵣ(0) = 1, hᵣ(3) = 0, and (r+1)hᵣ(k) = hᵣ(k−1) + r hᵣ(k+1) for k = 1, 2. Solving these two linear equations gives hᵣ(1) = (r+1)/(r²+r+1) and hᵣ(2) = 1/(r²+r+1).
+
+If A rings first, inferior consensus has conditional probability 1. If B rings first, it leaves two A holders by copying A, or one A holder by copying C. The remaining competitor is C with rate 10. If C rings first, the remaining competitor is B with rate 9, with the same two neighbor choices. Each of the two choices has probability one half, so the exact total is
+
+1/20 + (9/40)(1/111 + 11/111) + (10/40)(1/91 + 10/91)
+= 352/3367 ≈ 10.4544%.
+
+This appendix uses the two-opinion formula and independent rational arithmetic. The bundled Lean certificate checks the two-update fraction and its comparison with 1/28.

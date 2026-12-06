@@ -1,0 +1,5 @@
+Anthony B. Evans, Adam Mammoliti and Ian M. Wanless. Latin squares with maximal partial transversals of many lengths. Journal of Combinatorial Theory, Series A 180 (2021), 105403. Theorems 5.1 and 5.5 and section 6. The small cases in this family are p = 5, 11, 17, 23. https://doi.org/10.1016/j.jcta.2021.105403 and https://arxiv.org/abs/1911.05912
+
+David J. Grynkiewicz. The 3k−4 theorem modulo a prime. In the arXiv text see Lemma 2.1 (Freiman’s semicircle bound), Theorem 2.2 (Cauchy–Davenport), Proposition 3.2 (rectified subsets), Theorem 2.8(2) (2-atoms) and Theorem 2.13(1) (one short component). https://arxiv.org/abs/2402.15028
+
+Registered result 1502. For every prime p ≡ 5 (mod 6), every partial transversal of size 2(p+1)/3 in the cyclic addition Latin square of order p can be extended by one cell. The mathematical argument and finite cases were independently replayed. The checked Lean lemmas cover parts of the proof. An end-to-end Lean formalization remains unfinished. The complete length spectrum remains open. This film makes no worldwide priority claim.

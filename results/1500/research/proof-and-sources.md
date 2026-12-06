@@ -1,0 +1,18 @@
+# Two extra edges
+
+The reviewed theorem is that for each complete graph on six through ten vertices the minimum is exactly two doubled unordered pairs, even if the parallel copies can differ in color. The film uses a double red 01 and 02 construction on K6. Its red support before doubling is 01, 02, 05, 12, 25, 45. The red degrees are (5,3,4,0,1,3) and the blue degrees are (2,3,2,5,4,2). An edge passes when its endpoint degrees in its color differ.
+
+At zero doublings every total degree is n−1. Equal red degrees force equal blue degrees, so all n red degrees would be distinct. Both 0 and n−1 would then occur, impossible in a simple red graph.
+
+One doubled pair has endpoints of total degree n. The other vertices have total degree n−1. In each group red degrees must be distinct. After relabeling and exchanging the color names if necessary, q is either 1 or 2, the number of red copies on 01. For fixed q choose the two special degrees from q through q+n−2, and n−2 ordinary degrees from 0 through n−1. The profile totals for each q are 150, 315, 588, 1,008 and 1,620. They give 3,681 mixed-color profiles and 3,681 monochromatic profiles. The original degree-cut check rejected all 7,362. The independent degree-profile script in the supplied review archive checks just the mixed cases. The paper's Theorem 15 already handles the monochromatic cases.
+
+For the worked K7 profile, r=(3,4,1,2,3,4,5) and b=(4,3,5,4,3,2,1), with one copy of each color on 01. Forced red pairs are 03 and 14. Forced blue pairs are 04 and 15. After deducting the three already-red edges, d=(1,2,1,1,2,4,5). For S={5,6}, the red degree demand is nine. The free internal pair supplies at most two incidences. Outside contributions have respective maxima 1,1,1,1,2, totaling six. Thus capacity is eight. In general, if A is the graph of still-available pairs, demand in S must not exceed twice the number of available internal edges plus the sum, over outside vertices j, of min(d_j, number of available links from j into S). Parity, vertex bounds and this necessary inequality eliminate all candidates.
+
+The independent formal review is packaged in evidence/CompleteGraphDoubling1500-FullLean.zip. Its final README, ExactReplay.log and SATReplay.log document the theorem Doubled1500.exactTwo and a successful replay with Lean 4.19.0. Each of five sizes has three finite encodings: no doubled pair, one monochromatic pair, and one mixed pair. The graph-to-formula reduction and ordering argument are formalized. CaDiCaL generated LRAT unsatisfiability certificates. Lean checked them by compiled reduction, so the lower-bound trust base includes the compiler through Lean.ofReduceBool. The five upper colorings were checked separately by ordinary kernel decide. The independent review's witness labels differ from the original edge lists used in this film. No proof search was rerun for the production.
+
+Grzelec, Madaras, Onderko and Soták, On a new problem about the local irregularity of graphs, Applied Mathematics and Computation 512 (2026), 129763. Their Theorem 15 concerns the restricted parameter with monochromatic copies. In §5 of arXiv v2, Problem 27 allows the two copies to have independent colors, and the authors list these five unresolved complete-graph orders. Their other complete-graph results and triangle example give minimum one on K3, K4, K5 and all orders at least eleven. The arbitrary connected-graph question remains open. No historical priority is asserted.
+
+Primary sources
+https://doi.org/10.1016/j.amc.2025.129763
+https://arxiv.org/html/2405.13893v2#S3
+https://arxiv.org/html/2405.13893v2#S5

@@ -1,0 +1,9 @@
+2026-12-04T08:41:01+00:00
+'Zebra1365.card_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zebra1365.card_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zebra1365.neighbors_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zebra1365.neighbors_X_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zebra1365.endpoints_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zebra1365.no_open_tour' depends on axioms: [propext, Classical.choice, Quot.sound]
+24 minority witness squares, 24 neighbors, 67 minority board squares, 68 majority, 324 legal edges
+Exit status: 0

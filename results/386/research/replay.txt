@@ -1,0 +1,28 @@
+finite {'cpu_samples_pct': [11.7, 11.1, 11.1], 'load1_per_visible_core_pct': 35.0, 'memory_pct': 10.7, 'disk_pct': 53.1, 'visible_cpus': 9, 'launch_safe': True, 'pause_new_work': False, 'over_90': False}
+'ConnectedSubtraction386.finiteCertificate' does not depend on any axioms
+finite PASS 6.8 seconds on CPU 1
+graph check {'cpu_samples_pct': [11.4, 11.1, 11.4], 'load1_per_visible_core_pct': 33.9, 'memory_pct': 11.1, 'disk_pct': 53.1, 'visible_cpus': 9, 'launch_safe': True, 'pause_new_work': False, 'over_90': False}
+paths = 49 stars = 1225 connected deletion blocks = 173
+first path cycle = 01012323 first star cycle = 1012023013123204
+states evaluated = 2422
+graph check PASS 0.8 seconds on CPU 2
+full {'cpu_samples_pct': [11.2, 11.3, 10.3], 'load1_per_visible_core_pct': 33.9, 'memory_pct': 7.5, 'disk_pct': 53.1, 'visible_cpus': 9, 'launch_safe': True, 'pause_new_work': False, 'over_90': False}
+'Subtraction386.geometric_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.line_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.star_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.finite_mex' depends on axioms: [Quot.sound]
+'Subtraction386.all_paths' depends on axioms: [propext, Quot.sound]
+'Subtraction386.all_stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.graph_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.p9_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.p9_injective' does not depend on any axioms
+'Subtraction386.p9_middle' depends on axioms: [propext]
+'Subtraction386.p9_edges' depends on axioms: [propext, Quot.sound]
+'Subtraction386.attached_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.attached_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.path_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.attached_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.least_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.differing_winners' depends on axioms: [propext, Classical.choice, Quot.sound]
+full PASS 22.8 seconds on CPU 2

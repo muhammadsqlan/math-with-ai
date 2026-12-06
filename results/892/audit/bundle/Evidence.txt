@@ -1,0 +1,12 @@
+Audit date 2026-11-30.
+892.md 345f099423dbfb22878684fb98658a394fa7de20fb8314548292a2c91cd56557
+892-attempt2.md 09c725572918b99bf95d865aebaa71539a41b7dc0c910caa92c7c634c61c84f3
+Audit892.lean fd76d9ff64f334e66d522a37b7f24ad9312a48aba275ddf5c5dc68a495529224
+Prior arithmetic archive SHA-256 09998300205a4dd8506c98c65d9d83d24687cbd184ca2d2528cb03094c0f02ce (2556 bytes).
+Lean 4.19.0, commit 6caaee842e94, mathlib4 c44e0c8ee63ca166450922a373c7409c5d26b00b.
+CPU 8, nice +15, maximum 6 GiB address space, 148s CPU and 150s wall limit on final integrated replay. Python checks capped at 512 MiB, 60s CPU, 65s wall.
+Shared preflight: available CPUs 0-8. CPU samples [1.2,3.4,2.6]%, load1/visible-cores 20.4%, memory 9.7%, disk 48.3%, launch_safe=true. Later preflight [11.3,22.0,18.8]%, load 40.7%, memory 11.6%, disk 48.3%, launch_safe=true.
+direct six 729 fair 186 maximum 12 best fair 10 maximizers 15 hist [(6, 54), (7, 36), (8, 63), (9, 18), (10, 15)]
+{'optimal': 5187, 'one-1': 63, 'two': 89, 'one-2': 8, 'chain': 4} 5351
+
+There are 49 #print axioms queries (37 new, 12 earlier). The expected inventory is propext, Classical.choice, Quot.sound.

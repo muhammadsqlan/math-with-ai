@@ -1,0 +1,1 @@
+'Doubled1500.upper' depends on axioms: [propext, Classical.choice, Quot.sound]

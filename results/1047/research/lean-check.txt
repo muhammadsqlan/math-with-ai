@@ -1,0 +1,10 @@
+Original source SHA-256: 42266d5090a0ce2b602a88afe1bcc3e0ba590047164f57cf8a55e1143d91212a
+Read-only stdin replay during production of video 1047. Exit status 0.
+{'cpu_samples_pct': [0.1, 0.2, 0.0], 'load1_per_visible_core_pct': 18.6, 'memory_pct': 8.2, 'disk_pct': 67.5, 'visible_cpus': 9, 'launch_safe': True, 'pause_new_work': False, 'over_90': False}
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+<stdin>:244:43: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'Radio1047.radio_cycle_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+vertices [0, 8, 2, 10, 4, 12, 6, 14, 9, 1, 11, 3, 13, 5, 15, 7] labels [0, 4, 10, 14, 20, 24, 30, 34, 41, 45, 51, 55, 61, 65, 71, 75] 120 checked, minimum 12

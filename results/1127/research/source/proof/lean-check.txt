@@ -1,0 +1,10 @@
+Fresh replay on 5 December 2026, Lean 4.19.0.
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source SHA-256 485d58ea6b1d43b2bd68e04517749896d88e80f0dc7f6070420266a994258db1
+'SquarePeg1127.maxGapSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePeg1127.intervalProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePeg1127.euclideanSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePeg1127.tentAllOrientations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePeg1127.verticesOfPerpendicularSides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePeg1127.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+SHA256 a353d1e491b52be3b381565de14d45f470d7abc66da7e75436da37fae0b24a39 Lean exit 0 peak resident KiB 2730792

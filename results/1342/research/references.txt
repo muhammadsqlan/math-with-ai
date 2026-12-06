@@ -1,0 +1,17 @@
+Primary source
+
+Adam LaClair, Invariants of binomial edge ideals via linear programs, Journal of Algebraic Combinatorics 62, article 16 (2025). Program (4) defines the fractional path-packing optimum. Conjecture 1.3(1) concerns the log canonical threshold. Conjecture 1.3(2) asks whether the optimum is dyadic. Theorem E and Proposition 5.2 give the special cases of block graphs and graphs of König type. Proposition 4.24 computes 29/2 for a different graph.
+https://doi.org/10.1007/s10801-025-01439-x
+https://arxiv.org/abs/2304.13299
+
+Related prior work
+
+Natalia Vanetik, On the fractionality of the path packing problem, Journal of Combinatorial Optimization 24, 526–539 (2012). This paper studies multiflows with specified terminal pairs. Its fractionality results concern a different linear program.
+https://doi.org/10.1007/s10878-011-9405-3
+
+Graph and certificates
+
+Vertices A B C D U V S T P Q. Unit weights on SC TD UP VQ, one third on UC VD, two thirds on AB CD AU AV BS BT. Let B0 = {SC, TD, UP, VQ}. The three forests are B0 together with, respectively, {AU, AV, BS, BT}, {AB, CD, AV, BT, UC}, and {AB, CD, AU, BS, VD}. Drawing capitals correspond to lower-case vertex names in the review.
+
+For every legal y, write d(X) for the sum at vertex X and T for total weight. Add d(A)+d(C)+d(D), 2[d(B)+d(U)+d(V)], the internal-weight bound on {B,S,C,D,T}, and the individual-weight bounds on SC, TD, UP, VQ. Each edge coefficient is three, and the right side is at most 6+12+4+4 = 26. Equality is attained by the weights above. This decides part (2) in the negative. Part (1) remains separate.
+

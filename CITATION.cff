@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Cite the individual result and its primary literature when using a proof or computation. Use this record to cite the collection."
+title: "Math with AI"
+authors:
+  - name: "muhammadsqlan"
+repository-code: "https://github.com/muhammadsqlan/math-with-ai"

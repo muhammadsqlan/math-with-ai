@@ -1,0 +1,50 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Fence1109.coeffs_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.ratio_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.sharp_sum_of_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.histories_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.fenceRec_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.actual_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.consistently_ascending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.stirling_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.fenceRec_stirling_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+Insertion1109.lean:22:48: warning: unused variable `hh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+Insertion1109.lean:82:17: warning: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Insertion1109.lean:82:17: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'Fence1109.insertion_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.endpoint_record_histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.all_record_histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.weakLists_exact' depends on axioms: [propext, Quot.sound]
+'Fence1109.weakLists_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.chain_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.comparison_for_normalized_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.literal_chain_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.permInsertEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.greedy_insert_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.exact_permutation_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.exact_permutation_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.actual_order_ratio_of_published_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.derivative_prefixB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.prefixB_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.prefixB_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.bernstein_positive_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.bernstein_negative_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.beta_polynomial_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Integration1109.lean:124:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Fence1109.word_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.backward_positive_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.beta_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.backward_negative_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.weakBernstein_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.iterated_transfer_weak_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.weakCount_flip_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.iterated_transfer_literal_weak_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.forward_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.literal_greedy_weak_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.density_raw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.exact_weak_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fence1109.literal_weak_map_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

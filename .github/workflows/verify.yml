@@ -1,0 +1,35 @@
+name: Verify research archive
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: python3 -B scripts/verify.py
+  lean:
+    name: Replay the 33-module Lean project
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Fetch Lean 4.24.0
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --silent --show-error --location --retry 3 \
+            https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst \
+            --output lean-4.24.0-linux.tar.zst
+          echo 'b14f5e5159219dd1a1956c3b806813319f5e94ccd5bdfd56f54520609a5bb5ec  lean-4.24.0-linux.tar.zst' | sha256sum --check -
+          tar --zstd -xf lean-4.24.0-linux.tar.zst
+      - name: Compile and check all 33 modules
+        run: |
+          python3 -B lean/november-2026/verify.py \
+            --lean "$RUNNER_TEMP/lean-4.24.0-linux/bin/lean" \
+            --out "$RUNNER_TEMP/november-lean-replay"
+

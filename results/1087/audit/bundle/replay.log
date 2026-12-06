@@ -1,0 +1,55 @@
+Original report SHA-256: 1ea6a0945dd88d02aaa1349407d6220625aebeb2ddbad672abfce1ad741017ed
+Preflight: Cpus_allowed_list 0-8; MemAvailable 8893936 KiB; workspace 8.3 GiB free.
+Toolchain: Lean 4.19.0, commit 6caaee842e94; mathlib4 c44e0c8ee63ca166450922a373c7409c5d26b00b.
+No tracked diff in Mathlib or lean-toolchain from that commit.
+Runner: timeout -k 2s 160s, nice 15, taskset CPU 8, RLIMIT_AS 5905580032 bytes, RLIMIT_CPU 160 seconds, Lean -j1 -DElab.async=false --stdin.
+Full log for SixBoxes1087.lean follows.
+
+<stdin>:324:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<stdin>:358:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<stdin>:366:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<stdin>:366:83: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<stdin>:369:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<stdin>:369:83: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<stdin>:400:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<stdin>:412:21: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+<stdin>:435:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<stdin>:436:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<stdin>:440:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<stdin>:441:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Audit1087.sum_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.corner_owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.vertex_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.midpoint_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.two_edge_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.bound_iff_two_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.bound_iff_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.all_anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.edge_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.witness_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.witness_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.skew_layout_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.diagonal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.adjacent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.area_moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.partition_moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.normal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.bound_of_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.sharp_of_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0 elapsed_seconds 74.91 peak_rss_KiB 2468960 CPU [8] nice 15
+
+Independent integer-grid and 48-isometry enumeration:
+16 of 16 choices tile all 512 unit grid cells once, with area 56/64 for every box.
+Three cube-isometry classes have 4, 4, and 8 representatives in the marked slab family.

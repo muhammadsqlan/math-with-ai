@@ -1,0 +1,11 @@
+Ludovic Rifford, A quantitative version of Tao’s result on the Toeplitz Square Peg Problem, North-Western European Journal of Mathematics 8 (2022), Theorem 1 and the discussion on pp. 66–67, footnote 13. The published bound is 0.018 times the maximum gap. Rifford proposes one half as optimal and gives one half as an upper cap. Journal article and latest author version, Theorem 1.1.
+https://nwejm.univ-lille.fr/index.php/nwejm/article/view/10
+https://arxiv.org/html/2106.01914v2#S1
+
+Joshua Evan Greene and Andrew Lobb, Square pegs between two graphs, Commentarii Mathematici Helvetici, Corollary B. Existence for ordered graph pairs of Lipschitz constant strictly below 1 + √2. Corollary B gives no coefficient times the maximum gap.
+https://doi.org/10.4171/CMH/619
+https://arxiv.org/html/2407.07798v1#S1
+
+Open Math 1127, independent written review and Lean verification.
+https://github.com/muhammadsqlan/math-with-ai/blob/main/results/1127/audit/report.md
+On December 5, 2026, the film preparation reproduced the projection, the maximum-gap side-length guarantee, the limiting slope case and all-orientations sharpness by replaying the reviewed Lean 4.19.0 source against mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b. All six printed theorems use propext, Classical.choice and Quot.sound. The earlier Lean 4.36.0 check covered algebraic identities. The real-valued proof is distinct from the numerical animation. The production search found no earlier public proof of the exact scoped bound. Historical priority remains provisional.

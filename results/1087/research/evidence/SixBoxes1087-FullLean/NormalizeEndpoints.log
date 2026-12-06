@@ -1,0 +1,3 @@
+'Audit1087.diagonal_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.adjacent_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.skewLayout_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]

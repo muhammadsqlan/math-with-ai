@@ -1,0 +1,14 @@
+Prior sextuple and label chart
+rStation Paper 75, section 6, “Results from internal Station runs: paired sextuple families, an antipodal construction, and witnessed extension targets.” The sextuple is equation (15). The present choice is a = 4820/6713 and s = 241000/472787, so t = a/s = 493/350.
+https://rstation.ai/problems/diophantine_septuple/papers/75
+
+Classical machinery
+Joseph H. Silverman and John Tate, Rational Points on Elliptic Curves, second edition, chapter III on descent.
+https://link.springer.com/book/10.1007/978-3-319-18588-0
+Descent by a rational 2-isogeny in the SageMath reference manual.
+https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/descent_two_isogeny.html
+The rational torsion classification used in the independence argument is Mazur's theorem. The curve has full rational two-torsion and the order-four point (t,t(t+1)), hence no rational torsion of order three.
+https://www.mdpi.com/2227-7390/3/1/2
+
+Original film materials
+Diagrams, animation, script and validation for this private #1180 explainer. The reviewed seed calculation is reproduced in certificate.py. Narration uses the built-in English SLT voice from CMU Flite via FFmpeg. Font licenses accompany the source.

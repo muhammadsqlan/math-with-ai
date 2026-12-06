@@ -1,0 +1,19 @@
+Lean 4.19.0, commit 6caaee842e94, x86_64 Linux release
+mathlib4 c44e0c8ee63ca166450922a373c7409c5d26b00b
+CPU affinity {8}, nice +15, Lean -j1 -s8192 -DElab.async=false
+RLIMIT_AS 7516192768 bytes, RLIMIT_CPU 65 sec, wall timeout 85 sec
+Exit 0
+'Parity898.signed_denominator_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity898.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity898.bounded_signed_language' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity898.conjecture5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity898.exponential_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity898.three_run_cutoff_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Final check: 15.99 s wall, 15.46 s user, 2560180 KiB peak RSS
+
+Independent Python enumeration
+1638 signed coefficients agree across all 126 patterns of lengths 1 through 6
+0110 length 11: even 588, odd 590, difference -2
+0110 length 12: even 1099, odd 1100, difference -1
+0110 length 13: even 2053, odd 2052, difference 1
+0110 length 16: even 13352, odd 13352, difference 0

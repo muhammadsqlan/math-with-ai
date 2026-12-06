@@ -1,0 +1,13 @@
+Mathematical sources
+
+Tanya Khovanova and Konstantin Knop. Coins that Change Their Weights. Recreational Mathematics Magazine 12(20), 65–101 (2025). Section 7.1, example w = 4, gives the adaptive optimum 16. Section 7.2, final four-weighing discussion, gives an upper bound of 14 for a fixed plan in the light–heavy–real model with unknown initial state.
+https://doi.org/10.2478/rmm-2025-0005
+https://reference-global.com/download/article/10.2478/rmm-2025-0005.pdf
+Authors' preprint, arXiv:1611.09201v1 (2016), sections 7.1–7.2.
+https://arxiv.org/html/1611.09201v1#S7.SS1
+https://arxiv.org/html/1611.09201v1#S7.SS2
+
+Private project record. Publication-shortlist.md, revision 157, line 290, result #1060. The original discovery chat and the independent review record the balanced 13-coin witness, an upper bound for every successful fixed four-weighing schedule, and an independent simulation of all 39 starting cases. The project replayed the full theorem in Lean 4.36.0 using the standard axioms propext, Classical.choice and Quot.sound. It proves optimality within this four-weighing model. The production certificate separately replays all 39 cases, all 81 routes, and the forced histogram for 14.
+archived workspace reference
+
+Prepared privately for Saqlain. The publication check found the earlier bound of 14 and the adaptive result for 16. Priority for the exact fixed optimum remains provisional.

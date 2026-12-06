@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "64",
+    "topic": "Graphs",
+    "title": "Avalanche homology on a directed path",
+    "summary": "For a binary initial configuration on a path with n non-sink sites, the largest attainable degree of nonzero reduced homology is ⌊n/2⌋ − 1.",
+    "path": "results/64/README.md",
+    "reading": "results/64/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "156",
+    "topic": "Algebra and number theory",
+    "title": "Real zeros of a Fibonacci-word generating function",
+    "summary": "The generating function in the record stays strictly positive for −1 < x < 1. A recurrence for Fibonacci blocks handles the alternating signs when x is negative.",
+    "path": "results/156/README.md",
+    "reading": "results/156/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "168",
+    "topic": "Games",
+    "title": "The auxiliary Nim heap threshold",
+    "summary": "This argument bounds the heap size at which the selective compound of a finite impartial game and a Nim heap reaches its eventual linear regime, and constructs games attaining the bound.",
+    "path": "results/168/README.md",
+    "reading": "results/168/research/proof-168.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "178",
+    "topic": "Combinatorics",
+    "title": "Which colored partitions occur on a grid frontier?",
+    "summary": "For two colors and side adjacency, frontier connectivity is characterized by compatibility of neighboring colors and a noncrossing condition on the blocks.",
+    "path": "results/178/README.md",
+    "reading": "results/178/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "202",
+    "topic": "Probability and analysis",
+    "title": "Nonconvergence in the napkin-shunning problem",
+    "summary": "Starting with 40 or 54 seats and repeatedly doubling gives two separated ranges for the expected fraction of diners without napkins under the midpoint seating rule.",
+    "path": "results/202/README.md",
+    "reading": "results/202/research/notes.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/202/research/proof.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "266",
+    "topic": "Combinatorics",
+    "title": "Coefficientwise inequalities for rational q-Catalan polynomials",
+    "summary": "For increments two and three, the coefficient differences are nonnegative whenever the fixed first parameter is coprime to both widths.",
+    "path": "results/266/README.md",
+    "reading": "results/266/research/proof-audit.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/266/research/GapTwoCatalan266.lean",
+      "results/266/research/GapTwoCatalan266Full.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "308",
+    "topic": "Graphs",
+    "title": "Seven strong edge colors for generalized Petersen graphs",
+    "summary": "The edges of P(n,4) can be partitioned into at most seven induced matchings for every n ≥ 9.",
+    "path": "results/308/README.md",
+    "reading": "results/308/research/Proof.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/308/research/PetersenFour308.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "312",
+    "topic": "Geometry",
+    "title": "Small maximal packings of six-by-three rectangles",
+    "summary": "Six grid-aligned rectangles suffice for a maximal packing in the 18-by-18 square. Boundary test placements give the matching lower bound.",
+    "path": "results/312/README.md",
+    "reading": "results/312/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "386",
+    "topic": "Games",
+    "title": "An attached path doubles the least Grundy period",
+    "summary": "For connected subtraction with move sizes 1, 4 and 5, attaching a path at the center of a nine-vertex path changes the least eventual period from eight to sixteen.",
+    "path": "results/386/README.md",
+    "reading": "results/386/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/386/audit/bundle/ConnectedSubtraction386.lean",
+      "results/386/research/proof/ConnectedSubtraction386.lean",
+      "results/386/research/proof/finite-386.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "407",
+    "topic": "Graphs",
+    "title": "Connected induced sets in regular graphs",
+    "summary": "For degree n − 4 and n = 4q + 2 with q ≥ 2, the argument determines the exact maximum number of nonempty connected induced sets and its unique extremizer.",
+    "path": "results/407/README.md",
+    "reading": "results/407/research/proof-407.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/407/research/certificate.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "443",
+    "topic": "Combinatorics",
+    "title": "A six-card counterexample for iterated permutations",
+    "summary": "For the pattern 123 on six cards, the counts at exponents 1, 4, 3 and 12 are 0, 0, 1 and 5. They violate the proposed equivalence even under the coprimality condition.",
+    "path": "results/443/README.md",
+    "reading": "results/443/research/reference/443.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/443/research/reference/443.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "450",
+    "topic": "Combinatorics",
+    "title": "A bijection for two mixed binary-tree patterns",
+    "summary": "Swapping both subtrees at every two-child vertex gives a size-preserving bijection between the two avoidance classes.",
+    "path": "results/450/README.md",
+    "reading": "results/450/research/proof/450.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/450/research/proof/450.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "453",
+    "topic": "Algebra and number theory",
+    "title": "Strict log-convexity of Sun’s scalar binomial sums",
+    "summary": "The proof compares successive growth factors of the binomial sums using their largest summand and a combinatorial estimate.",
+    "path": "results/453/README.md",
+    "reading": "results/453/research/reviewed-result.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "454",
+    "topic": "Combinatorics",
+    "title": "Preimage counts for planar Rule 172",
+    "summary": "This calculation counts the n-step preimages of each of the eight L-shaped three-cell configurations for a triangular-grid cellular automaton.",
+    "path": "results/454/README.md",
+    "reading": "results/454/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "460",
+    "topic": "Graphs",
+    "title": "Two caterpillars with one edge-cover polynomial",
+    "summary": "Two seven-vertex trees with different maximum degrees have the same full ordered two-color edge-cover polynomial.",
+    "path": "results/460/README.md",
+    "reading": "results/460/research/reference/460.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/460/research/reference/Caterpillar460.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "472",
+    "topic": "Games",
+    "title": "An obstruction to sorting chips on a tree",
+    "summary": "A terminal configuration reverses the sixth order statistic at the root. The left value is 12 and the right value is 11.",
+    "path": "results/472/README.md",
+    "reading": "results/472/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [
+      "results/472/research/source/Ballot31.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "487",
+    "topic": "Combinatorics",
+    "title": "A pure O-sequence that fails log-concavity",
+    "summary": "Three degree-41 monomials give successive counts 172, 159 and 147. The middle square is three below the product of its neighbors.",
+    "path": "results/487/README.md",
+    "reading": "results/487/research/proof.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "507",
+    "topic": "Probability and analysis",
+    "title": "When keeping the turn beats passing",
+    "summary": "For a three-trial binary Markov chain, keeping wins with probability 9/16 in a state where the proposed rule prescribes passing.",
+    "path": "results/507/README.md",
+    "reading": "results/507/research/math/Written-report.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/507/research/math/Chat507.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "512",
+    "topic": "Algebra and number theory",
+    "title": "The correction term in a symmetric determinant",
+    "summary": "The proof derives the symmetric determinant identity over a commutative ring and identifies the four corner contributions.",
+    "path": "results/512/README.md",
+    "reading": "results/512/research/evidence/original-discovery.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/512/research/evidence/Rotundus.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "552",
+    "topic": "Games",
+    "title": "Clique matching pennies with nine players",
+    "summary": "A construction gives equal all-heads and all-tails probabilities of 2,476,019/71,216,000. The exact nine-player optimum is open in the source.",
+    "path": "results/552/README.md",
+    "reading": "results/552/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "593",
+    "topic": "Probability and analysis",
+    "title": "A weighted voter-model counterexample",
+    "summary": "A three-voter example and an exact two-update calculation test the proposed bound on consensus probabilities.",
+    "path": "results/593/README.md",
+    "reading": "results/593/research/math-notes.txt",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/593/research/Voter593.lean"
+    ],
+    "checks": [
+      "results/593/research/check_math.py"
+    ]
+  },
+  {
+    "id": "624",
+    "topic": "Geometry",
+    "title": "A hypercube section that shrinks in dimension five",
+    "summary": "The proof exhibits an offset where the intrinsic volume of the diagonal section in dimension five is smaller than in dimension four.",
+    "path": "results/624/README.md",
+    "reading": "results/624/research/math-notes.txt",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/624/research/Cube624.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "638",
+    "topic": "Algebra and number theory",
+    "title": "A sharp third-derivative radius for quintics",
+    "summary": "For a quintic with all roots in the closed unit disk, every root is within 4/3 of a root of its third derivative. The constant is sharp.",
+    "path": "results/638/README.md",
+    "reading": "results/638/research/proof.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "659",
+    "topic": "Combinatorics",
+    "title": "A rectangle classification for ordinary Young diagrams",
+    "summary": "The argument tests a toggleability identity at a row drop to characterize the ordinary shapes satisfying it. Shifted diagrams are a separate question.",
+    "path": "results/659/README.md",
+    "reading": "results/659/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "665",
+    "topic": "Probability and analysis",
+    "title": "Limiting covariance of random fringe-subtree counts",
+    "summary": "For the stated family of targets and limiting degree frequencies, every nonzero linear combination has positive limiting variance per host vertex.",
+    "path": "results/665/README.md",
+    "reading": "results/665/research/proof.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/665/research/665.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "688",
+    "topic": "Combinatorics",
+    "title": "Minimum symmetry among minimum-Colless trees",
+    "summary": "For 3·2^k leaves with k ≥ 4, the minimum number of symmetry vertices is 29·2^(k−4). Exactly three unordered shapes attain it.",
+    "path": "results/688/README.md",
+    "reading": "results/688/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/688/research/Colless688.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "697",
+    "topic": "Probability and analysis",
+    "title": "Finite partitions in a Penney pattern race",
+    "summary": "Stopping histories for the binary words 1000 and 0110 obstruct the proposed pairing of finite probability contributions across the two winning events.",
+    "path": "results/697/README.md",
+    "reading": "results/697/research/proof/Proof.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/697/research/proof/Penney697.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "752",
+    "topic": "Probability and analysis",
+    "title": "Two distinct limits in Luck’s fragmentation recurrence",
+    "summary": "For 0 < a < 2⁻¹⁰, the limits along the two specified doubling sequences exist and are strictly separated by an explicit logarithmic bound.",
+    "path": "results/752/README.md",
+    "reading": "results/752/research/evidence/proof.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/752/research/evidence/Luck752.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "780",
+    "topic": "Geometry",
+    "title": "Finch’s cube-shadow moment",
+    "summary": "The report reduces the dimension-dependent shadow calculation to a three-coordinate Gaussian expectation and relates it to Finch’s published three-dimensional value.",
+    "path": "results/780/README.md",
+    "reading": "results/780/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/780/audit/CubeShadow780.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "787",
+    "topic": "Algebra and number theory",
+    "title": "Extremal good slopes modulo twice an odd prime",
+    "summary": "For odd prime q, the report counts 2^q q²(q−1) labeled permutations with q−1 good slopes. It identifies the earlier classification from which the result follows.",
+    "path": "results/787/README.md",
+    "reading": "results/787/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/787/audit/GoodSlopes787.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "794",
+    "topic": "Geometry",
+    "title": "A sharp mean triangle-area inequality",
+    "summary": "For planar laws with finite second moment and positive mean squared pair distance, the sharp ratio is 3/(4π). The report gives the equality case.",
+    "path": "results/794/README.md",
+    "reading": "results/794/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/794/audit/Audit794.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "797",
+    "topic": "Geometry",
+    "title": "The sharp Ptolemy constant for ellipses",
+    "summary": "For semiaxes a ≥ b > 0, the largest ordered Ptolemy ratio is (a²+b²)/(2ab), attained by the four axis endpoints.",
+    "path": "results/797/README.md",
+    "reading": "results/797/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "822",
+    "topic": "Probability and analysis",
+    "title": "Log-concavity of a noncentral chi radius distribution",
+    "summary": "The notes study log-concavity in the radius for shift a ≥ 0 and parameter ν ≥ 1/2, with the parameter convention and prior results made explicit.",
+    "path": "results/822/README.md",
+    "reading": "results/822/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "825",
+    "topic": "Combinatorics",
+    "title": "Log-concavity of repeated stack-sorting descent counts",
+    "summary": "For permutations sorted by n−3 applications of West’s map, the report proves strict log-concavity and records the earlier real-rootedness theorem.",
+    "path": "results/825/README.md",
+    "reading": "results/825/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/825/audit/Verify825.lean",
+      "results/825/audit/bundle/Verify825.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "851",
+    "topic": "Games",
+    "title": "A one-to-two ratio of Banzhaf voting powers",
+    "summary": "For every n ≥ 6, a monotone rule realizes one distinguished voter and n−1 ordinary voters each having exactly twice that voter’s normalized Banzhaf power.",
+    "path": "results/851/README.md",
+    "reading": "results/851/research/proof.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "861",
+    "topic": "Geometry",
+    "title": "Counting integer tetrahedra at fixed diameter",
+    "summary": "For diameter d ≥ 1,111 and perimeter 3d + 5, the count is 2d + 15. At d = 1,110 there is one extra shape.",
+    "path": "results/861/README.md",
+    "reading": "results/861/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "872",
+    "topic": "Probability and analysis",
+    "title": "Worst-case coverage of a melded binomial bound",
+    "summary": "For one Bernoulli observation and an independent n-trial binomial count, the specified one-sided bound for q−p has exact worst-case coverage 19/20.",
+    "path": "results/872/README.md",
+    "reading": "results/872/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/872/audit/Audit872.lean",
+      "results/872/audit/bundle/Audit872.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "892",
+    "topic": "Games",
+    "title": "Welfare under envy-freeness up to one good",
+    "summary": "For three agents with normalized additive values in the stated three-value set, a complete EF1 allocation achieves at least five sixths of optimal utilitarian welfare.",
+    "path": "results/892/README.md",
+    "reading": "results/892/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/892/audit/bundle/Audit892.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "898",
+    "topic": "Combinatorics",
+    "title": "Parity balance of binary pattern avoidance",
+    "summary": "The report proves the unbordered-power classification and credits Matthew B. Squire’s 1996 result for even alphabets.",
+    "path": "results/898/README.md",
+    "reading": "results/898/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/898/audit/Parity898.lean",
+      "results/898/audit/bundle/Parity898.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "906",
+    "topic": "Games",
+    "title": "The longest descent in a 27-chip tree",
+    "summary": "The maximum length of a decreasing subsequence in the stated terminal chip configurations is seven. A witness and an upper-bound computation accompany the claim.",
+    "path": "results/906/README.md",
+    "reading": "results/906/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [
+      "results/906/research/ActualTernary27.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "908",
+    "topic": "Probability and analysis",
+    "title": "A limit for adaptive yes/no card guessing",
+    "summary": "For fixed positive multiplicity, the optimal expected score converges as the number of labels grows. The audit gives a computable series and an explicit truncation bound.",
+    "path": "results/908/README.md",
+    "reading": "results/908/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/908/audit/Math908.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "909",
+    "topic": "Games",
+    "title": "Two missing pegs on a triangular board",
+    "summary": "Symmetries of explicit 21-jump paths cover all 300 starting vacancy pairs in the stated triangular-board problem.",
+    "path": "results/909/README.md",
+    "reading": "results/909/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [
+      "results/909/research/Bell909.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "911",
+    "topic": "Games",
+    "title": "A 187-coin plan for nine mints",
+    "summary": "A fixed two-weighing design identifies the counterfeit subset among nine mints using 187 coins. The report leaves optimality open.",
+    "path": "results/911/README.md",
+    "reading": "results/911/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [
+      "results/911/research/Mint911.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "921",
+    "topic": "Graphs",
+    "title": "Distance-three packings on an eleven-row cylinder",
+    "summary": "The maximum cardinality of a distance-three packing in C₁₁ □ Pₙ is 2n + 1 for every n ≥ 4.",
+    "path": "results/921/README.md",
+    "reading": "results/921/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/921/research/Cylinder11.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "932",
+    "topic": "Games",
+    "title": "Height-two losing positions in triangular chocolate",
+    "summary": "The report classifies the specified even-parameter family of height-two losing positions by the difference between the two end coordinates and a residue condition.",
+    "path": "results/932/README.md",
+    "reading": "results/932/research/reviewed-proof.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/932/research/Chocolate932.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "934",
+    "topic": "Combinatorics",
+    "title": "Whirling ternary words",
+    "summary": "The proof analyzes the return period and orbit statistics of the constrained ternary whirling action for lengths n ≥ 11.",
+    "path": "results/934/README.md",
+    "reading": "results/934/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "946",
+    "topic": "Games",
+    "title": "Rolling-die cycles on a three-row board",
+    "summary": "For a legal closed Hamiltonian rolling tour on the stated labeled board, its top and bottom rows determine the entire undirected edge set.",
+    "path": "results/946/README.md",
+    "reading": "results/946/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/946/research/Die946.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "950",
+    "topic": "Graphs",
+    "title": "Graceful labelings for a triangle and hexagons",
+    "summary": "An explicit construction gracefully labels the windmill made from one triangle and any positive even number of hexagons with a common hub.",
+    "path": "results/950/README.md",
+    "reading": "results/950/research/mathematics.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/950/research/Windmill950.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1003",
+    "topic": "Geometry",
+    "title": "The largest enclosure made from 22 free pentahexes",
+    "summary": "An explicit fence encloses 597 cells. The accompanying audit gives the upper-bound argument for the specified connected-piece model.",
+    "path": "results/1003/README.md",
+    "reading": "results/1003/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/1003/audit/bundle/Pentahex597.lean",
+      "results/1003/research/SectorMinima.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1007",
+    "topic": "Combinatorics",
+    "title": "Missing distances for six-mark integer rulers",
+    "summary": "The report gives a uniform positive lower bound on the fraction of distances omitted by a disjoint-difference family, strengthening the baseline constant.",
+    "path": "results/1007/README.md",
+    "reading": "results/1007/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/1007/audit/bundle/Gap1007.lean",
+      "results/1007/audit/bundle/OriginalComparisons.lean",
+      "results/1007/research/proof/reviewed-evidence/Gap1007.lean",
+      "results/1007/research/proof/reviewed-evidence/OriginalComparisons.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1011",
+    "topic": "Combinatorics",
+    "title": "Universal words with three windows omitted",
+    "summary": "The counting argument treats three omitted words and relates the answer to the published enumeration for two omissions.",
+    "path": "results/1011/README.md",
+    "reading": "results/1011/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1030",
+    "topic": "Games",
+    "title": "Unbounded spare space in height-three ball sorting",
+    "summary": "For every fixed number of empty tubes, the report constructs a height-three starting board that cannot be sorted with those spares.",
+    "path": "results/1030/README.md",
+    "reading": "results/1030/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/1030/audit/HeightThree.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1047",
+    "topic": "Graphs",
+    "title": "Radio labeling the cycle C₄q",
+    "summary": "For q ≥ 4, the minimum span of a radio-(4q−5) labeling of the cycle C₄q is 8q²−14q+3.",
+    "path": "results/1047/README.md",
+    "reading": "results/1047/research/proof.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/1047/research/Radio1047.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1053",
+    "topic": "Graphs",
+    "title": "Odd-prime labelings of seven-sided prisms",
+    "summary": "A periodic construction gives odd-prime labels for circumference seven at every height covered by the theorem.",
+    "path": "results/1053/README.md",
+    "reading": "results/1053/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [
+      "results/1053/research/Heptagonal.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1055",
+    "topic": "Combinatorics",
+    "title": "An eighteen-day obstruction in polyamorous scheduling",
+    "summary": "A 23-vertex tree has maximum vertex load and poly density 5/6. Its longest matching schedule meeting all deadline windows contained in the horizon lasts seventeen days.",
+    "path": "results/1055/README.md",
+    "reading": "results/1055/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/1055/audit/Math1055.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1056",
+    "topic": "Combinatorics",
+    "title": "Tree shapes minimizing compact coalescent histories",
+    "summary": "The written argument gives the unique greedy-from-the-bottom minimizer. The archived audit identifies the finite and conditional parts of the Lean verification.",
+    "path": "results/1056/README.md",
+    "reading": "results/1056/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/1056/audit/bundle/Coalescent1056.lean",
+      "results/1056/research/Coalescent1056-audit/Coalescent1056.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1060",
+    "topic": "Games",
+    "title": "A fixed four-weighing limit of thirteen coins",
+    "summary": "For the cycling-coin model with no known genuine padding coins, the report proves that thirteen candidates can be distinguished and rules out fourteen.",
+    "path": "results/1060/README.md",
+    "reading": "results/1060/research/math-notes.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1063",
+    "topic": "Games",
+    "title": "Maximum pile heights in Floridian solitaire",
+    "summary": "The proof studies pile creation and return heights over a periodic orbit of Floridian solitaire, using descent to restrict the possible maximum heights.",
+    "path": "results/1063/README.md",
+    "reading": "results/1063/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [
+      "results/1063/research/Floridian1063.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1087",
+    "topic": "Geometry",
+    "title": "Six-box partitions of the unit cube",
+    "summary": "The sharp minimum of the largest interior face area is 7/8 over partitions into six positive-volume axis-aligned boxes, including nonguillotine tilings.",
+    "path": "results/1087/README.md",
+    "reading": "results/1087/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/1087/audit/bundle/SixBoxes1087.lean",
+      "results/1087/research/evidence/SixBoxes1087-FullLean/Assembly.lean",
+      "results/1087/research/evidence/SixBoxes1087-FullLean/AxisSymmetry.lean",
+      "results/1087/research/evidence/SixBoxes1087-FullLean/CodedEdgeBridge.lean",
+      "results/1087/research/evidence/SixBoxes1087-FullLean/CornerOrbits419.lean",
+      "results/1087/research/evidence/SixBoxes1087-FullLean/FullSharpness.lean",
+      "results/1087/research/evidence/SixBoxes1087-FullLean/GeometricIncidence.lean",
+      "results/1087/research/evidence/SixBoxes1087-FullLean/NormalizeEndpoints.lean",
+      "results/1087/research/evidence/SixBoxes1087-FullLean/RelabelCorners.lean",
+      "results/1087/research/evidence/SixBoxes1087-FullLean/SixBoxes1087.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1107",
+    "topic": "Combinatorics",
+    "title": "A bijection between two inversion-sequence avoidance classes",
+    "summary": "Reversing prescribed blocks takes the (010, 2012)-avoiding sequences bijectively to the (010, 2102)-avoiding sequences of the same length.",
+    "path": "results/1107/README.md",
+    "reading": "results/1107/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1109",
+    "topic": "Combinatorics",
+    "title": "Fence ratios and their chain lower bound",
+    "summary": "The proof compares successive fence counts with the chain ratio at each size and step. The formal project develops the passage from recurrences to permutation counts.",
+    "path": "results/1109/README.md",
+    "reading": "results/1109/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/1109/research/audit/IndependentFence1109Global/Bernstein1109.lean",
+      "results/1109/research/audit/IndependentFence1109Global/FenceRatio1109.lean",
+      "results/1109/research/audit/IndependentFence1109Global/FenceRecurrence1109.lean",
+      "results/1109/research/audit/IndependentFence1109Global/ForwardBasis1109.lean",
+      "results/1109/research/audit/IndependentFence1109Global/GlobalBridge1109.lean",
+      "results/1109/research/audit/IndependentFence1109Global/Insertion1109.lean",
+      "results/1109/research/audit/IndependentFence1109Global/Integration1109.lean",
+      "results/1109/research/audit/IndependentFence1109Global/PermutationBridge1109.lean",
+      "results/1109/research/audit/IndependentFence1109Global/PermutationCount1109.lean",
+      "results/1109/research/audit/IndependentFence1109Global/WeakMaps1109.lean",
+      "results/1109/research/audit/IndependentFence1109Global/WeakSymmetry1109.lean",
+      "results/1109/research/audit/IndependentFence1109Global/WeakTransfer1109.lean",
+      "results/1109/research/audit/lowerLinearFactor.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1117",
+    "topic": "Geometry",
+    "title": "An obstruction to folding a Ferrers diagram onto a cube",
+    "summary": "The result relates cube folding to the geometry of the northeast corner of the tight bounding box. An exact enumerator checks the finite configurations.",
+    "path": "results/1117/README.md",
+    "reading": "results/1117/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": [
+      "results/1117/research/math_check.py"
+    ]
+  },
+  {
+    "id": "1118",
+    "topic": "Graphs",
+    "title": "Broadcast domination on a path of four-cell rings",
+    "summary": "A pair of weighted counting arguments treats the remaining residue classes for total transmitter strength in the cylindrical graph.",
+    "path": "results/1118/README.md",
+    "reading": "results/1118/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1127",
+    "topic": "Geometry",
+    "title": "A quantitative square-peg bound for Lipschitz graphs",
+    "summary": "For the stated pair of 1-Lipschitz graphs, a square has horizontal lower-edge separation at least half the maximum vertical gap. The coefficient 1/2 is sharp.",
+    "path": "results/1127/README.md",
+    "reading": "results/1127/audit/report.md",
+    "evidence": "Audit",
+    "lean_files": [
+      "results/1127/audit/SquarePeg1127.lean",
+      "results/1127/research/source/proof/SquarePeg1127.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1128",
+    "topic": "Algebra and number theory",
+    "title": "A hole in a determinantal range",
+    "summary": "An explicit matrix pair keeps every determinant away from zero while a loop in its determinantal range winds around zero.",
+    "path": "results/1128/README.md",
+    "reading": "results/1128/research/proof.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1178",
+    "topic": "Algebra and number theory",
+    "title": "Arithmetic progressions in the backward orbit of one",
+    "summary": "For the odd-part map n ↦ odd(9n+1), every admissible congruence class contains arbitrarily large starting values whose iterates reach one.",
+    "path": "results/1178/README.md",
+    "reading": "results/1178/research/Proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1180",
+    "topic": "Algebra and number theory",
+    "title": "Square classes in a rational Diophantine construction",
+    "summary": "Explicit rational witnesses, a residue sieve and a descent constrain the square classes occurring in the specified extension problem.",
+    "path": "results/1180/README.md",
+    "reading": "results/1180/research/proof-notes.txt",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1181",
+    "topic": "Geometry",
+    "title": "A fixed-witness obstruction for a seventh surround",
+    "summary": "The certificate treats an aligned seventh layer for a specified six-core configuration. Its conclusion depends on the witness and alignment assumptions.",
+    "path": "results/1181/README.md",
+    "reading": "results/1181/research/interface-certificate.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1183",
+    "topic": "Graphs",
+    "title": "A saturated 25-vertex core in a Ramsey graph",
+    "summary": "A 17-class certificate bounds a Ramsey extension of the specified induced core by 42 vertices. McKay’s seed attains the bound.",
+    "path": "results/1183/README.md",
+    "reading": "results/1183/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1185",
+    "topic": "Geometry",
+    "title": "A conditional 7n/4 bound for no-three-in-line sets",
+    "summary": "The argument bounds supports formed by two permutation matchings under the stated constant-step cycle conditions.",
+    "path": "results/1185/README.md",
+    "reading": "results/1185/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1186",
+    "topic": "Algebra and number theory",
+    "title": "Finite-residue rules for inverse Collatz paths",
+    "summary": "The proof gives a limitation for the specified bounded-depth residue rules. Its scope is inverse-path counting.",
+    "path": "results/1186/README.md",
+    "reading": "results/1186/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1189",
+    "topic": "Combinatorics",
+    "title": "A spectral restriction for subgraphs of a cube",
+    "summary": "The argument derives a necessary condition from Walsh coefficients of restrictions of the edge-direction functions in the stated cube problem.",
+    "path": "results/1189/README.md",
+    "reading": "results/1189/research/Proof.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1190",
+    "topic": "Combinatorics",
+    "title": "A tetrahedron-free link-template bound",
+    "summary": "The report proves a density bound under a balanced link-template assumption and records where that assumption enters.",
+    "path": "results/1190/README.md",
+    "reading": "results/1190/research/proof.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1282",
+    "topic": "Combinatorics",
+    "title": "A flag-counting interpretation for q-hit numbers",
+    "summary": "A weighted finite-field flag count gives positivity in the stated fixed-field setting.",
+    "path": "results/1282/README.md",
+    "reading": "results/1282/research/Proof-notes.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1342",
+    "topic": "Graphs",
+    "title": "A planar fractional path-packing optimum of 26/3",
+    "summary": "Three forests give a feasible solution on a ten-vertex planar graph. A matching upper certificate proves optimality.",
+    "path": "results/1342/README.md",
+    "reading": "results/1342/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": [
+      "results/1342/research/mathdata.py"
+    ]
+  },
+  {
+    "id": "1348",
+    "topic": "Games",
+    "title": "Random Chomp on Ferrers boards",
+    "summary": "The argument pairs the first two choices in a random ordering to analyze uniformly random play on finite Ferrers boards.",
+    "path": "results/1348/README.md",
+    "reading": "results/1348/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1354",
+    "topic": "Graphs",
+    "title": "Degree-eight extremal triangle counts",
+    "summary": "The proof studies the residue class of graph orders 17 + 9m, with a structural exchange argument and explicit finite examples.",
+    "path": "results/1354/README.md",
+    "reading": "results/1354/research/verification.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/1354/research/Examples.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1365",
+    "topic": "Graphs",
+    "title": "No open (2,3)-knight tour on a 15-by-9 board",
+    "summary": "A neighborhood certificate obstructs a Hamiltonian path for the (2,3)-knight on the specified rectangle.",
+    "path": "results/1365/README.md",
+    "reading": "results/1365/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/1365/research/reviewed/Zebra1365-FullLean/ExactZebra.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1381",
+    "topic": "Graphs",
+    "title": "A dip in the counts of maximal matchings",
+    "summary": "The join of an independent set of 62 vertices and a clique of 227 gives the counterexample. Its counts can be recomputed by exact integer arithmetic.",
+    "path": "results/1381/README.md",
+    "reading": "results/1381/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": [
+      "results/1381/research/check_math.py"
+    ]
+  },
+  {
+    "id": "1384",
+    "topic": "Combinatorics",
+    "title": "A forty-four-letter counterexample for balanced words",
+    "summary": "For the specified balanced word, each of the two cuts admits a maximum of twenty letters, violating the proposed bound.",
+    "path": "results/1384/README.md",
+    "reading": "results/1384/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1386",
+    "topic": "Graphs",
+    "title": "An eighteen-weight witness on a pentagonal cylinder",
+    "summary": "An explicit labeling on P₉ □ C₅ has total weight 18. Each zero vertex has neighbor-label sum at least two.",
+    "path": "results/1386/README.md",
+    "reading": "results/1386/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [
+      "results/1386/research/Witness1386.lean"
+    ],
+    "checks": [
+      "results/1386/research/witness.py"
+    ]
+  },
+  {
+    "id": "1464",
+    "topic": "Geometry",
+    "title": "A sparse maximal packing of straight trominoes",
+    "summary": "A periodic maximal packing has density 16/27, below the proposed 3/5 minimum. The sharp minimum is left open.",
+    "path": "results/1464/README.md",
+    "reading": "results/1464/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": [
+      "results/1464/research/source/proof.py"
+    ]
+  },
+  {
+    "id": "1471",
+    "topic": "Combinatorics",
+    "title": "Orbit totals in shifted circular fences",
+    "summary": "A counterexample shows that the proposed orbit pairing cannot always preserve both the orbit length and its size total.",
+    "path": "results/1471/README.md",
+    "reading": "results/1471/research/mathematics.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1485",
+    "topic": "Graphs",
+    "title": "Broadcast density on the square-octagon lattice",
+    "summary": "The proof obtains density 1/6 for the stated broadcast problem using a local counting bound and a matching periodic construction.",
+    "path": "results/1485/README.md",
+    "reading": "results/1485/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/1485/research/proof/SquareOctagon1485-FullLean/BroadcastBox.lean",
+      "results/1485/research/proof/SquareOctagon1485-FullLean/BroadcastGraph.lean",
+      "results/1485/research/proof/SquareOctagon1485-FullLean/BroadcastMarks.lean",
+      "results/1485/research/proof/SquareOctagon1485-FullLean/BroadcastPatterns.lean",
+      "results/1485/research/proof/SquareOctagon1485-FullLean/CertifiedCore.lean",
+      "results/1485/research/proof/SquareOctagon1485-FullLean/DensityArithmetic.lean",
+      "results/1485/research/proof/SquareOctagon1485-FullLean/FullDensity.lean",
+      "results/1485/research/proof/SquareOctagon1485-FullLean/OctagonPatches.lean",
+      "results/1485/research/proof/SquareOctagon1485-FullLean/PatchIdentification.lean",
+      "results/1485/research/proof/SquareOctagon1485-FullLean/PeriodCount.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1486",
+    "topic": "Graphs",
+    "title": "Italian labeling on a circulant of order 5k + 2",
+    "summary": "For the stated exact-neighbor-sum model, the minimum weights are 6 and 8 at k = 2 and 3, and 2k + 1 for k ≥ 4.",
+    "path": "results/1486/README.md",
+    "reading": "results/1486/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [
+      "results/1486/research/proof/Circulant1486.lean",
+      "results/1486/research/proof/CirculantSAT.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1487",
+    "topic": "Algebra and number theory",
+    "title": "Quiet configurations of triangular Lights Out",
+    "summary": "The proof analyzes the kernel of the triangular-grid toggle operator for sides 2^k − 2 and the specified finite cases.",
+    "path": "results/1487/README.md",
+    "reading": "results/1487/research/proof-notes.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1493",
+    "topic": "Combinatorics",
+    "title": "A binary counterexample to a multiplicity bound",
+    "summary": "A binary word of multiplicity four passes six levels of the stated test, exceeding the proposed upper bound of five.",
+    "path": "results/1493/README.md",
+    "reading": "results/1493/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1497",
+    "topic": "Graphs",
+    "title": "Four-rainbow domination on cylindrical graphs",
+    "summary": "For circumference six and length m ≥ 3, the one-color-per-labeled-vertex minimum is 3(m+2) + ⌊(m−2)/3⌋.",
+    "path": "results/1497/README.md",
+    "reading": "results/1497/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1498",
+    "topic": "Graphs",
+    "title": "The Wiener index with four cut vertices",
+    "summary": "The argument compares candidate extremal graphs by their total pairwise distances under a four-cut-vertex constraint.",
+    "path": "results/1498/README.md",
+    "reading": "results/1498/research/math-notes.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1499",
+    "topic": "Graphs",
+    "title": "An upper bound for peaceable queens on odd tori",
+    "summary": "On an odd n-by-n toroidal board, each of two equal peaceable armies occupies at most 11.357% of the squares. The sharp density remains open.",
+    "path": "results/1499/README.md",
+    "reading": "results/1499/research/PROOF.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/1499/research/Arithmetic.lean"
+    ],
+    "checks": [
+      "results/1499/research/verify.py"
+    ]
+  },
+  {
+    "id": "1500",
+    "topic": "Graphs",
+    "title": "Doubling edges in complete graphs",
+    "summary": "For orders six through ten, the specified two-color irregularity problem requires exactly two doubled pairs, allowing the parallel copies to receive different colors.",
+    "path": "results/1500/README.md",
+    "reading": "results/1500/research/proof-and-sources.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/Bridge10.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/Bridge6.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/Bridge7.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/Bridge8.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/Bridge9.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/Exact.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/Graph.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/MixedDegreeProfiles.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/SAT10.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/SAT6.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/SAT7.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/SAT8.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/SAT9.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/TwoDoubledWitnesses.lean",
+      "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/Upper.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "1501",
+    "topic": "Games",
+    "title": "Nine fixed weighings for an alternating coin",
+    "summary": "With an unknown ordinary/light starting state and equal-size pans, nine predetermined weighings distinguish exactly 326 candidates.",
+    "path": "results/1501/README.md",
+    "reading": "results/1501/EXPOSITION.md",
+    "evidence": "Exposition",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1502",
+    "topic": "Algebra and number theory",
+    "title": "Extending partial transversals in prime cyclic tables",
+    "summary": "The proof uses additive structure in the missing rows, columns and symbols to extend partial transversals under the stated prime and length hypotheses.",
+    "path": "results/1502/README.md",
+    "reading": "results/1502/research/proof-notes.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "1503",
+    "topic": "Graphs",
+    "title": "Word representation of four-row bishop graphs",
+    "summary": "For a four-row board with at least four columns, the bishop graph has representation number three. The construction attains the published lower bound.",
+    "path": "results/1503/README.md",
+    "reading": "results/1503/research/Mathematical proof.md",
+    "evidence": "Written notes",
+    "lean_files": [],
+    "checks": []
+  },
+  {
+    "id": "wild-number",
+    "topic": "Graphs",
+    "title": "Wild numbers for complete graphs on 13 and 14 vertices",
+    "summary": "A nine-vertex matching criterion supplies the finite step in the written proof for minimum proper colorings of K₁₃ and K₁₄. Lean checks the matching criterion and supporting lemmas. The assembly for arbitrary colorings is a written argument.",
+    "path": "results/wild-number/README.md",
+    "reading": "lean/november-2026/WILD_PROOF.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "lean/november-2026/NinePoint.lean",
+      "lean/november-2026/RoundRobin.lean",
+      "lean/november-2026/WildLift.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "circular-edge-coloring",
+    "topic": "Graphs",
+    "title": "Denominators of circular chromatic indices",
+    "summary": "Repeating the edges of an odd cycle gives the stated circular index for every denominator q > 2. The formula follows from Gao and Zhu’s earlier theorem. A restricted search treats one approach to the simple-graph question.",
+    "path": "results/circular-edge-coloring/README.md",
+    "reading": "lean/november-2026/ORIGINAL_RESULTS.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "lean/november-2026/Circular.lean",
+      "lean/november-2026/SixWindows.lean"
+    ],
+    "checks": []
+  },
+  {
+    "id": "ladder-posets",
+    "topic": "Combinatorics",
+    "title": "Balance constants of ladder-poset extensions",
+    "summary": "The census covers all 339 labeled one-point extensions and 159,235 labeled two-point extensions of one 14-element ladder. Its scope is this family in the 1/3–2/3 problem.",
+    "path": "results/ladder-posets/README.md",
+    "reading": "lean/november-2026/ORIGINAL_RESULTS.md",
+    "evidence": "Written notes",
+    "lean_files": [
+      "lean/november-2026/LadderCensus.lean",
+      "lean/november-2026/WitnessCounts.lean"
+    ],
+    "checks": []
+  }
+]

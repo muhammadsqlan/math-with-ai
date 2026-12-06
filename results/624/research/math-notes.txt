@@ -1,0 +1,14 @@
+For unit-edge C_d=[-1/2,1/2]^d, let H_d(t) be the plane whose coordinates add to t√d. Its unit normal is (1,…,1)/√d. Its perpendicular distance from the center is |t|. I_d(t) is the intrinsic Euclidean (d−1)-dimensional volume of C_d∩H_d(t). All numerical comparisons use an edge of length one.
+
+Set y_i=1/2−x_i and z=d/2−t√d. The section in corner coordinates has nonnegative y_i with sum z. If 0<z<1, the coordinate upper bounds y_i≤1 hold automatically. Writing the weights as y_i/z shows that the slice is the convex hull of z e_1,…,z e_d. Joining the slice to the origin gives a right d-simplex of d-volume z^d/d!, by successively using a coordinate face as the base. The height above the sliced face is z/√d. Equating the two base-times-height-over-d expressions gives I_d=√d z^(d−1)/(d−1)!.
+
+For t=7/10, z_4=3/5, so I_4=2(3/5)^3/6=9/125=0.072. Also z_5=(25−7√5)/10≈0.93475242, and I_5=(√5/24)((25−7√5)/10)^4≈0.07113120162.
+To check the sign exactly, square the endpoints to get 2.236<√5<2.25. Thus 0<z_5<0.9348<0.935, and z_5²<0.935²=0.874225<7/8. Hence I_5<(9/4)(7/8)^2/24=147/2048. Since 147×125=18,375<18,432=9×2048, I_5<I_4.
+
+The square example in the film has its own offset. In the square [-1/2,1/2]^2, the cut x+y=1/2 has endpoints (0,1/2) and (1/2,0). The offset is 1/(2√2) and its length is 1/√2. The ordinary cube drawings are 2D illustrations of 3D geometry. The final comparison uses the formulas in dimensions four and five.
+
+Lionel Pournin, “Deep sections of the hypercube,” arXiv:2407.04637v2, equation (51), Theorem 4.1, and Remark 4.3. On α<t<1/√2 Remark 4.3 suggests strict increase at every dimension, with 0.697308<α<0.697309. The counterexample occurs in its interior. Theorem 4.1 gives eventual increase at t=0.7. The example concerns only the step from four to five.
+https://arxiv.org/html/2407.04637v2#S4
+https://arxiv.org/pdf/2407.04637v2#page=28
+
+The Lean 4.19.0 and mathlib certificate Cube624.counterexample assumes α<697309/1000000. It checks α<7/10<1/√2 and sectionFormula 5 (7/10)<sectionFormula 4 (7/10) for the positive-part finite sum in (51). The geometric identification is supplied by the pyramid argument. The certificate itself is included in the source archive.

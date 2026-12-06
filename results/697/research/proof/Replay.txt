@@ -1,0 +1,59 @@
+Penney 697 | Offline verification log
+
+Replay the extracted archive on Linux with Python 3, git, an installed Lean
+4.19.0 executable, and the prebuilt mathlib checkout identified below.
+The extracted directory must be writable for the private temporary build.
+
+    python3 replay.py /path/to/lean-4.19.0-linux/bin/lean /path/to/mathlib4
+
+The first step compiles the exact extracted source to a fresh .olean.
+The second imports that module, prints the types, and repeats the axiom query.
+The helper constructs an offline LEAN_PATH from the existing build directories.
+It pins the process tree to one CPU, requests nice +15 and -j1, applies OS
+limits and samples host utilization. RSS units are Linux KiB. The compiled
+object is temporary. The archive contains the exact source used to build it.
+
+Replay started 2026-11-30T14:08:39.433098+00:00
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib HEAD c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source SHA-256 ba31ab954e7d5d7990656e13d03dc6f2eef0838c94458085bb00c17e685ae73d
+Nice 15 | one allowed CPU 0 | Lean -j1
+Hard limits 30 CPU seconds per process, 2950 MiB address space
+Combined wall cutoff 35 s | host stop threshold 90%
+
+$ lean -j1 -o Penney697.olean Penney697.lean
+'Penney697.noMatchedPartitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0
+
+$ lean -j1 --stdin
+import Penney697
+#check Penney697.noPair
+#check Penney697.noMatchedPartitions
+#print axioms Penney697.noMatchedPartitions
+Penney697.noPair (A B : Finset Penney697.Word) (ha : Penney697.v ∈ A) (hb : ∀ y ∈ B, Penney697.w <:+ y) :
+  ¬∀ (p : ℝ), 0 < p → p < 1 → Penney697.mass p A = Penney697.mass (1 - p) B
+Penney697.noMatchedPartitions :
+  ¬∃ P Q,
+      Penney697.Part Penney697.v P ∧
+        Penney697.Part Penney697.w Q ∧
+          ∃ f, ∀ (A : ↑P) (p : ℝ), 0 < p → p < 1 → Penney697.mass p ↑A = Penney697.mass (1 - p) ↑(f A)
+'Penney697.noMatchedPartitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0
+Fresh compiled module 337120 bytes, SHA-256 1f78232a822eb676fac2bc854cb201512015f4a10150ed7724f274a7c69b848e
+Two Lean invocations, user/system CPU seconds 2.8837 0.3874
+Peak child RSS 1407244 KiB
+Wall seconds including resource sampling 4.73
+Maximum sampled percentages for CPU, normalized load, RAM, disk 11.74 4.87 17.73 48.28
+
+Independent check before packaging
+
+The extracted 72-line, 2,928-byte source was also sent to Lean on stdin, with
+only two #check queries appended after its final namespace. This run began
+2026-11-30T13:57:14.549098+00:00.
+Input SHA-256 including queries: b9dda8a4d580d1812c6958e3d1decaf3a6487ca06571b353adae0de9af9bc20f.
+Exit 0. User/system CPU: 2.1241/0.2771 s. Peak RSS: 1401668 KiB.
+Lean reported propext, Classical.choice, and Quot.sound.
+
+A preliminary invocation with -M2048 returned an unknown max_memory option
+from the installed Lean. Both successful checks relied on the OS address-space
+and CPU limits. The certificate source was identical for every invocation.

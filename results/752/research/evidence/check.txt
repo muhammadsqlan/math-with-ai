@@ -1,0 +1,9 @@
+Open Math 752. Replay for the video of 2026-12-05.
+Lean version 4.19.0. Mathlib commit c44e0c8ee63ca166450922a373c7409c5d26b00b.
+File: Luck752.lean (8,476 bytes)
+SHA-256: b336e1480a519a6c5fe5f20bf1ab15dc6a93e71e9eefe85734e6981f102d2530
+Original import: Mathlib.Analysis.SpecialFunctions.Log.Basic.
+The archived Lean file was replayed in the corresponding prebuilt Mathlib environment with a single worker. The process exited 0.
+'Luck752.registered' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The theorem quantifies over every real 0 < a < (1/2)^10. For E built from the actual recursive Z a, there are L₁ and L₃ in ℝ with convergence along both specified sequences, 0 < L₁, and L₁ < L₃. The displayed lower bound for L₃ − L₁ is a separate written deduction.

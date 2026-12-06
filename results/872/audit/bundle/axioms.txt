@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+'Audit872.probability_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit872.probability_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit872.sharp_left_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit872.cdfUpper_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit872.mode_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenMath872.registered_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenMath872.registered_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenMath872.boundary_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit872.beta_minus_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit872.atom_minus_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

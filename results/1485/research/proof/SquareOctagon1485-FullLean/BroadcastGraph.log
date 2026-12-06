@@ -1,0 +1,3 @@
+'Broadcast1485.next_symm' depends on axioms: [propext, Quot.sound]
+'Broadcast1485.rec3_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Broadcast1485.rec2_expanded' depends on axioms: [propext, Quot.sound]

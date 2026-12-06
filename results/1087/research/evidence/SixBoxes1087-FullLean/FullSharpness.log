@@ -1,0 +1,5 @@
+'Audit1087.normalization_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.six_box_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.six_box_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.six_box_balanced_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.six_box_balanced_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

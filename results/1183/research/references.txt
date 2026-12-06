@@ -1,0 +1,20 @@
+The complete graph colors every pair red or blue. A monochromatic five-clique has ten edges of the same color. A coloring is safe here if neither color contains such a clique.
+
+The seed is graph 0 in McKay’s r55_42some.g6. Graph6 uses zero-based labels here. Red means an edge in the graph file. Blue means its complement. The 25 core vertices, in grid order, are
+0, 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 25, 27, 33, 34, 38, 40.
+
+Catalogue vertex 2 reaches 5, 6, 7, 9, 13, 19, 20, 21, 22, 33, 38, 40 in red. It reaches every other core vertex in blue. With the lowest bit corresponding to the first core label, the red mask is 0x1a788b8. The red triangle illustrated is 5, 6, 9. The blue triangle is 0, 1, 15.
+
+The 17 class sizes in certificate order are 132, 83, 235, 76, 1084, 146, 335, 70, 14, 284, 261, 141, 94, 95, 57, 19 and 74. They sum to 3,200. For each class of size m, the checker examines m(m+1)/2 unordered pairs including two copies of one pattern. The total is 798,906. Each such pair has both a common red triangle and a common blue triangle, with all incidences to the two outside vertices of the corresponding color. A safe extension uses at most one outside vertex in each class. The seed attains 25 + 17 = 42.
+
+The exact-core statement concerns induced copies, preserving the color of every pair. The reviewed earlier papers establish other closure and gluing results. We found no statement of this specific 25-vertex obstruction in those sources. The certificate proves no bound on graphs that avoid this core and its color reversal.
+
+Catalogue and seed
+Brendan D. McKay, Ramsey graphs. https://users.cecs.anu.edu.au/~bdm/data/ramsey.html
+Literal graph data. https://users.cecs.anu.edu.au/~bdm/data/r55_42some.g6
+
+Earlier work
+Geoffrey Exoo, A lower bound for R(5,5) (1989).
+Brendan D. McKay and Stanisław P. Radziszowski, Subgraph Counting Identities and Ramsey Numbers (1997), section 4, on local augmentation, regrowth and search. https://users.cecs.anu.edu.au/~bdm/papers/r55.pdf
+Vigleik Angeltveit and Brendan D. McKay, R(5,5) ≤ 48, introduction, reporting Lieby and McKay’s 37-vertex overlap result. https://arxiv.org/html/1703.08768#S1
+Vigleik Angeltveit and Brendan D. McKay, R(5,5) ≤ 46, for the gluing proof and the current bounds. https://doi.org/10.1002/jgt.70029

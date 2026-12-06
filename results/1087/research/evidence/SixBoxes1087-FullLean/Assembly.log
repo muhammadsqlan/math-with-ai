@@ -1,0 +1,3 @@
+'Audit1087.one_or_two_from_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.only_one_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.choose_two_edge_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]

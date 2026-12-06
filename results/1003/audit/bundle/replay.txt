@@ -1,0 +1,51 @@
+Independent Python replay, single pinned low-priority CPU
+Preflight {"cpu_samples_pct": [24.2, 23.2, 23.4], "load1_per_visible_core_pct": 39.5, "memory_pct": 13.3, "disk_pct": 52.4, "visible_cpus": 9, "launch_safe": true, "pause_new_work": false, "over_90": false}
+
+free 2 1
+free 3 3
+free 4 7
+free 5 22
+one-hole witness, pieces/occupied/exterior/hole/contact degrees 22 110 518 597 Counter({2: 22})
+hole rows [(-29, 13, 23, 10), (-28, 12, 24, 13), (-27, 10, 24, 15), (-26, 10, 24, 15), (-25, 8, 25, 18), (-24, 6, 25, 20), (-23, 6, 26, 21), (-22, 5, 24, 20), (-21, 4, 25, 22), (-20, 3, 25, 23), (-19, 2, 25, 24), (-18, 1, 25, 25), (-17, 1, 25, 25), (-16, 0, 25, 26), (-15, -1, 25, 27), (-14, -2, 24, 27), (-13, -2, 23, 26), (-12, -2, 23, 26), (-11, -1, 23, 25), (-10, -2, 21, 24), (-9, -2, 20, 23), (-8, -2, 20, 23), (-7, -3, 19, 23), (-6, -2, 17, 20), (-5, -2, 16, 19), (-4, -2, 15, 18), (-3, -1, 13, 15), (-2, 0, 12, 13), (-1, 0, 10, 11)]
+total tables and maximum possible gain 500 1605
+first reduction 61 [(3, 3), (4, 2), (4, 4), (5, 1), (5, 3), (5, 5), (6, 0), (6, 2), (6, 4), (7, 1), (7, 3), (8, 0), (8, 2), (9, 1), (10, 0)]
+h=6..22 [3041664, 3020928, 3000192, 2979456, 2958720, 2937984, 2917248, 2915448, 2913648, 2911848, 2910048, 2908248, 2906448, 2904648, 2902848, 2901048, 2899248]
+k/multisets/ray-count survivors 9 24 4
+k/multisets/ray-count survivors 10 96 23
+candidates 27
+k/type-capacity survivors 9 0
+k/type-capacity survivors 10 1
+type-capacity result [((5, 3), 3), ((5, 5), 3), ((6, 0), 5), ((6, 2), 4), ((8, 0), 4), ((8, 2), 2), ((10, 0), 1)] -1836
+final U,T,Z,bound 64464502 567356 -1836 38592759041/64464502
+final aggregate states and surviving (L,Y,f) 7597 [(178, 33, -5562), (178, 34, -5376), (178, 35, -5190), (178, 36, -5004), (178, 37, -4818)]
+j, optimum relaxed pair cost, bound on 144*area 0 42 85980
+j, optimum relaxed pair cost, bound on 144*area 1 44 86004
+j, optimum relaxed pair cost, bound on 144*area 2 46 86028
+j, optimum relaxed pair cost, bound on 144*area 3 48 86052
+j, optimum relaxed pair cost, bound on 144*area 4 51 86040
+physical contact cycle/shoelace and arc correction 4980 -1836 597
+witness L,Y and edge types 178 36 [((5, 3), 3), ((5, 5), 3), ((6, 0), 5), ((6, 2), 4), ((8, 0), 4), ((8, 2), 2), ((10, 0), 1)]
+All 22 Lean rows, including all 500 entries, match the independent geometric tables.
+0 42 85980
+1 44 86004
+2 46 86028
+3 48 86052
+4 51 86040
+Original certificate passed; all 500 entries match the independent enumeration.
+Python peak KiB, wall seconds 18224 3.83
+
+Lean 4.19.0 kernel, single pinned low-priority CPU
+Preflight {"cpu_samples_pct": [25.1, 25.6, 24.1], "load1_per_visible_core_pct": 38.9, "memory_pct": 18.1, "disk_pct": 52.4, "visible_cpus": 9, "launch_safe": true, "pause_new_work": false, "over_90": false}
+
+'Pentahex597.uniqueWitnessHole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pentahex597.witnessScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pentahex597.certifiedInventory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pentahex597.actualHole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pentahex597.certifiedPlacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pentahex597.checkedRows' depends on axioms: [propext]
+'Pentahex597.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pentahex597.exactFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pentahex597.sectorPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pentahex597.hexBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pentahex597.pentahexMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit, peak child KiB, wall seconds 0 2174228 62.25

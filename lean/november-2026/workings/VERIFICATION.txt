@@ -1,0 +1,20 @@
+Multigraph colorings verified through denominator 64.
+Reflection automaton, remainder 0 (77, 98, 900, 0)
+Reflection automaton, remainder 1 (46, 55, 465, 0)
+Reflection automaton, remainder 2 (47, 56, 480, 0)
+Direct connectivity: all odd orders from 3 to 501.
+Direct enumeration agrees on all four poset witnesses.
+Second implementation excludes all three q=6 density-tight orderings on 13 vertices.
+Input SHA256 546a249902101c97d3aa590f93e53366854bd0a6f405aa59bdb32d25c57f845a
+Isomorphism classes: 12346 labeled graphs: 268435456
+Examined 11072 link classes. Zero exceptions. Both positive controls passed.
+Base balance and number of orders: (Fraction(254, 725), 725)
+Total labeled extensions: 339 by width: {2: 50, 3: 289}
+Minimum, count: 254/725 2
+First minimizing witness (balance, lower mask, upper mask, orders): (Fraction(254, 725), 0, 16383, 725)
+Width-three minimum and witness: (Fraction(1219, 3186), 1, 16352, 3186) multiplicity: 2
+Violations: 0
+Width, count, minimum, frequency, witness: 2 2702 254/725 6 (0, 16383, 0, 32767, 725)
+Width, count, minimum, frequency, witness: 3 98748 10/27 4 (11, 16320, 31, 16000, 6129)
+Width, count, minimum, frequency, witness: 4 57785 6713/17533 2 (11, 16128, 63, 13312, 17533)
+Total: 159235

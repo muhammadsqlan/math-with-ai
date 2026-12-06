@@ -1,0 +1,10 @@
+FullDensity.lean:28:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+FullDensity.lean:42:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+FullDensity.lean:56:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Broadcast1485.exact_density_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Broadcast1485.exact_density_2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Broadcast1485.period_three_exact_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Broadcast1485.ratio_lower3' depends on axioms: [propext, Classical.choice, Quot.sound]

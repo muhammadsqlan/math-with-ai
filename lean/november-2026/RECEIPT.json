@@ -1,0 +1,211 @@
+{
+  "toolchain": "Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "started_utc": "2026-11-25T19:34:21.380199+00:00",
+  "modules": [
+    {
+      "source": "Counting.lean",
+      "sha256": "d221737524f8923c4055b1b2442cdf1ed3d79a29acdaa0ae1a8c143e6fd8a6f7",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "Circular.lean",
+      "sha256": "7d161b38efcdf82f9bd8d05eb1db1f18bdc5250ce8a4cd8633e3de04b5e7a372",
+      "exit_code": 0,
+      "lean_output": "'Workings.Circular.degree_at' depends on axioms: [propext, Quot.sound]\n'Workings.Circular.upperHalf' depends on axioms: [propext, Quot.sound]\n'Workings.Circular.exactRatio' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "source": "Words.lean",
+      "sha256": "53d2e109cd0c1adde1da775a0abef100cac8565139f90d4383e7d2402fe2f195",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "WildWords.lean",
+      "sha256": "6e2c7655460a723e2d54eb2084565694ce5ba8301d0328d041d9cfbd81d4e2c2",
+      "exit_code": 0,
+      "lean_output": "'Workings.Words.D0.noSplit' depends on axioms: [propext, Quot.sound]\n'Workings.Words.D1.noSplit' depends on axioms: [propext, Quot.sound]\n'Workings.Words.D2.noSplit' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "source": "Reflections.lean",
+      "sha256": "20c6a66d9345f32d9204a3b9e75e61c32bc8df916860f2f9d448e163ef44261f",
+      "exit_code": 0,
+      "lean_output": "'Workings.Words.noReflection' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "source": "WildCuts.lean",
+      "sha256": "c39f9c4b01aef5b12c31b6865766f20173429d25064cb8ea1e633b9818c7c773",
+      "exit_code": 0,
+      "lean_output": "'Workings.WildCuts.nine_edges' depends on axioms: [propext]\n'Workings.WildCuts.connect_of_unsealed' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "source": "WildLift.lean",
+      "sha256": "730f6f85de941d7ae9ec0814eb955808773debe1e961f3ab3c7cc7c940bb8d6f",
+      "exit_code": 0,
+      "lean_output": "'Workings.WildLift.lift_color' does not depend on any axioms"
+    },
+    {
+      "source": "Independent.lean",
+      "sha256": "74011bebf37046c061d34a62e9be114d1e10a785d8d21e45ac6365196d61fbcf",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "NineSearch.lean",
+      "sha256": "f74c615586bc532d57ff571a7f28937774d5602a1ff51a7e1929d3b40b403aff",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "Iso.lean",
+      "sha256": "941981ffa20d89e722cc0bbd96fc5dc1840a6fdc577a66b48666b810bdefbde7",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "Catalogue1.lean",
+      "sha256": "ba7627e80bf4ca4f4dc98924aa34b9026d1a58776202633c3a9ab1d920034a00",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "Catalogue2.lean",
+      "sha256": "00633adc47a049b8b9f0263905f3c78519b6333fbd5a021e2649de333d1dd344",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "Catalogue3.lean",
+      "sha256": "8313ebbea43c3a47bbeb8508d1631ed7dcf361b4e81c4571ced5e3dab703f544",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "Catalogue4.lean",
+      "sha256": "1ce59c29c712a80ddb5c44a082ef25c188024f95dfc20d9cd8953cf12adbb88a",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "Catalogue5.lean",
+      "sha256": "e3af1cf33ba717cfcfaf84f4e8b69b226d3613d9e307ad15d25aabaf3e2cd52d",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "Catalogue6.lean",
+      "sha256": "c610b92f244b0983fe96f0b4018c4a6b97bde2b619723a601bb314b0130dde40",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "Catalogue7.lean",
+      "sha256": "88eb1b497b8d2088486c9cbc69ecaf2f086a06f761d61b511874ea0780d97d8e",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "Catalogue8.lean",
+      "sha256": "e945dd65e2c27897a0958f533583a2e0a3982aa31054ae5d51959739ef5d45f8",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "AllLinks.lean",
+      "sha256": "f2139b6c0361d159cdb5a4e11f31002a2083cbf219edb16662b736ca0c42806c",
+      "exit_code": 0,
+      "lean_output": "'Workings.Catalogue.covers8' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]"
+    },
+    {
+      "source": "Frame.lean",
+      "sha256": "93c5c39d6f7d5d99cef3f8c3456a24675e5cf780d564ff56c850c76c9799828c",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "NinePoint.lean",
+      "sha256": "77deea176979203066adc0233021ff4f95d17b26b7ca4033d1cc4e93dfb739ce",
+      "exit_code": 0,
+      "lean_output": "'Workings.Nine.ninePointMatching' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Lean.trustCompiler,\n Quot.sound]"
+    },
+    {
+      "source": "Ladder.lean",
+      "sha256": "58f5b613b939d2e7bc78553dd793db8d84ba1f3d59740ff6d76706233140e33a",
+      "exit_code": 0,
+      "lean_output": ""
+    },
+    {
+      "source": "LadderCensus.lean",
+      "sha256": "7664c1a7c1d22a09d622d8bf454a5557cba7e77e9a301aff76635268d600f188",
+      "exit_code": 0,
+      "lean_output": "'Workings.Ladder.baseCount' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]\n'Workings.Ladder.onePointCensus' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]\n'Workings.Ladder.twoPointCensus' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]"
+    },
+    {
+      "source": "SixWindows.lean",
+      "sha256": "b78eaf42a9b9e8ca75ffd5839cbd4fd8113a1c19f2abaef49bac72babb39a6a5",
+      "exit_code": 0,
+      "lean_output": "'Workings.SixWindows.sixExclusion' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]"
+    },
+    {
+      "source": "LadderWitness.lean",
+      "sha256": "e406c4113d056efa794868b542bf5c52840c6e7defa1619f790685785245a6a3",
+      "exit_code": 0,
+      "lean_output": "'Workings.LadderWitness.baseOrders' depends on axioms: [propext]"
+    },
+    {
+      "source": "Layout.lean",
+      "sha256": "4f91ca9a53dad653de195e93aa562028d6b25a77de8387d85d62e93edfbfbbfd",
+      "exit_code": 0,
+      "lean_output": "'Workings.Words.nonconstant_layout_breaks_reflections' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "source": "CyclicGraph.lean",
+      "sha256": "ffac0454026bd1a6a093a4aa068faa999a8cf115d32a5d88e410317a7af33298",
+      "exit_code": 0,
+      "lean_output": "'Workings.CyclicGraph.every_color_connected' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "source": "CyclicSize.lean",
+      "sha256": "3ec99cdaaf032e0ea875f32b7d09ec3289252c7abd814d9e78832929acb0dfdc",
+      "exit_code": 0,
+      "lean_output": "'Workings.CyclicGraph.roundRobin_odd' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "source": "RoundRobin.lean",
+      "sha256": "9bcccd21ab5813eaf5e559afccc8073caf152c28efde724fe08de8178f4236b9",
+      "exit_code": 0,
+      "lean_output": "'Workings.CyclicGraph.cyclicUpper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "source": "FourSet.lean",
+      "sha256": "b85e35d52bcff1104f16982fa216d535b58d283d6ba8fff44036820cec38dd24",
+      "exit_code": 0,
+      "lean_output": "'Workings.FourSet.exists_good_four' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Lean.trustCompiler,\n Quot.sound]"
+    },
+    {
+      "source": "RowProfiles.lean",
+      "sha256": "6ceb8ef162b10b36f944d25b8031f30cbc608fb86ddc0ec4053c9c8546308560",
+      "exit_code": 0,
+      "lean_output": "'Workings.RowProfiles.allRows' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]"
+    },
+    {
+      "source": "FanBounds.lean",
+      "sha256": "090e38a3dd4774e250c1294ddf561848dd71d383faf9644330d475213a893e0c",
+      "exit_code": 0,
+      "lean_output": "'Workings.FanBounds.allEnvelopes' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]\n'Workings.FanBounds.union_bound' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "source": "WitnessCounts.lean",
+      "sha256": "5973f719125310a61e15f8fc1e7e6cd742e18453b4fac18eb218ab1f5ece396a",
+      "exit_code": 0,
+      "lean_output": "'Workings.LadderWitness.baseBalance' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]\n'Workings.LadderWitness.widthThree15' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]\n'Workings.LadderWitness.widthThree16' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]\n'Workings.LadderWitness.widthFour16' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]"
+    }
+  ],
+  "finished_utc": "2026-11-25T19:46:16.107369+00:00",
+  "compiler_sha256": "17ee554702c199fc03f37b1c3708245671c93f5d932dcff55a03fa6cdb5e5adf",
+  "compiler_digest_scope": "Official Lean 4.24.0 Darwin arm64 release tar.zst archive",
+  "flags": [
+    "-t0"
+  ],
+  "private_publication_status": "No public submission"
+}

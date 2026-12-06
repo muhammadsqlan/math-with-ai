@@ -1,0 +1,3 @@
+'Audit1087.encode_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.brick_has_coded_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

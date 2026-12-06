@@ -1,0 +1,4 @@
+GeometricIncidence.lean:59:50: warning: 'done' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'Audit1087.corner_mem_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.two_corners_are_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

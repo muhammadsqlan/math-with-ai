@@ -1,0 +1,2 @@
+'Broadcast1485.octagonCycle_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Broadcast1485.octagonCycle_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]

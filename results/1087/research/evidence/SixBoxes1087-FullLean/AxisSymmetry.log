@@ -1,0 +1,4 @@
+AxisSymmetry.lean:63:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Audit1087.moved_corner_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.coded_edge_orbit' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,51 @@
+Lean 4.19.0 (6caaee842e94), mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b, Linux x86_64
+Python 3.12.14
+
+First clean full run
+{"cpu_samples_pct": [4.7, 11.9, 11.4], "load1_per_visible_core_pct": 14.4, "memory_pct": 14.2, "disk_pct": 47.6, "visible_cpus": 9, "launch_safe": true, "pause_new_work": false, "over_90": false}
+'Subtraction386.geometric_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.line_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.star_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.finite_mex' depends on axioms: [Quot.sound]
+'Subtraction386.all_paths' depends on axioms: [propext, Quot.sound]
+'Subtraction386.all_stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.graph_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.p9_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.p9_injective' does not depend on any axioms
+'Subtraction386.p9_middle' depends on axioms: [propext]
+'Subtraction386.p9_edges' depends on axioms: [propext, Quot.sound]
+'Subtraction386.attached_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.attached_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.path_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.attached_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.least_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.differing_winners' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit=0 elapsed=35.74s maxRSS=1351828 KiB
+
+Bundled verification driver replay
+{"cpu_samples_pct": [18.3, 13.9, 12.8], "load1_per_visible_core_pct": 24.3, "memory_pct": 15.3, "disk_pct": 47.7, "visible_cpus": 9, "launch_safe": true, "pause_new_work": false, "over_90": false}
+'Subtraction386.geometric_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.line_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.star_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.finite_mex' depends on axioms: [Quot.sound]
+'Subtraction386.all_paths' depends on axioms: [propext, Quot.sound]
+'Subtraction386.all_stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.graph_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.p9_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.p9_injective' does not depend on any axioms
+'Subtraction386.p9_middle' depends on axioms: [propext]
+'Subtraction386.p9_edges' depends on axioms: [propext, Quot.sound]
+'Subtraction386.attached_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.attached_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.path_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.attached_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.least_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction386.differing_winners' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 elapsed=44.03s
+{"cpu_samples_pct": [13.3, 13.8, 13.6], "load1_per_visible_core_pct": 37.5, "memory_pct": 20.2, "disk_pct": 47.7, "visible_cpus": 9, "launch_safe": true, "pause_new_work": false, "over_90": false}
+paths = 49 stars = 1225 connected deletion blocks = 173
+first path cycle = 01012323 first star cycle = 1012023013123204
+states evaluated = 2422
+exit=0 elapsed=2.22s

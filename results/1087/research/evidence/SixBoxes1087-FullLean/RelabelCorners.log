@@ -1,0 +1,3 @@
+'Audit1087.diagonal_from_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.adjacent_from_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit1087.perpendicular_from_corners' depends on axioms: [propext, Classical.choice, Quot.sound]

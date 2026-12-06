@@ -1,0 +1,22 @@
+SEED AND LABELS
+The tuple (1,3,8) gives roots 2, 3 and 5 for its three pairs. Seven distinct nonzero rationals have 21 pairs. In the prior sextuple, take a = 4820/6713 and an exterior label s = 241000/472787. Then a/s = t = 493/350. An exterior label z > 0 encodes the entry x_a(z) = (a² − z²)/(a(1 + z²)). Writing χ(z) for the square class of 1 + z², the two anchor checks require χ(z) = χ(a), while compatibility with the seed entry requires χ(z/t) = χ(a).
+For a fixed ratio t, allowing the anchor to vary leads to the question shown in the film. Which positive squarefree d occur with 1 + z² = d r² and 1 + (z/t)² = d k² for some positive rational z? The fixed anchor from the prior sextuple itself has class 281.
+
+DESCENT
+Set h = t k. Then z² + t² = d h². Let W = d(r+h)² and V = 2zW. Substitution gives V² = W(W−(t−1)²)(W−(t+1)²), with square class [W] = [d]. This partner curve is 2-isogenous to E_t: Y² = X(X+1)(X+t²). The point P(z) on E_t has X = z² and positive Y = z sqrt((z²+1)(z²+t²)).
+Clearing denominators sets A = 493² + 350² = 365549, B = (493·350)² = 29773502500. For the partner use A′ = −2A = −731098 and B′ = (493²−350²)² = 14532061401. The descent class d is supported on the primes dividing B′. For an eligible class L² = d M⁴ + A′M²N² + (B′/d)N⁴ with coprime integers M,N. The four primes 3,11,13,281 give 16 positive squarefree products. For q=64 and then q=9, compare F_d(j,1) and F_d(1,j) with square residues, 0≤j<q. At least one coordinate is a unit, and scaling both coordinates multiplies F by a fourth power. The lists are {1,33,281,9273} and {1,281}. For d=33, the coefficients of M⁴,M²N²,N⁴ are 6,8,6 modulo 9. Two units give 2 modulo 3. Exactly one unit gives 6 modulo 9.
+
+EXACT WITNESSES
+Class 281. z = 5/16. The square roots of (1+z²)/281 and (1+(z/t)²)/281 are 1/16 and 241/3944.
+Class 1. z = 14103111/6748000. The square roots of 1+z² and 1+(z/t)² are 15634361/6748000 and 17007161/9505040. All are exact fractions.
+
+RANK CERTIFICATE
+On E_t take P1=P(4820/6713), P2=P(5/16), P3=P(16/5) and P4=(−4901/2500,2639/12500). Counting the points, including infinity, after reduction modulo p gives group orders 24,48,48,96 for p=19,37,41,89. Multiply a reduced point by that order divided by three. Express its image as 0,1,2 times the chosen order-three generator.
+p     order     generator     codes in P1,P2,P3,P4 order
+19       24       (6,12)       1 0 1 0
+37       48       (3,8)        0 0 1 0
+41       48       (32,9)       1 1 2 0
+89       96       (67,64)      0 1 1 2
+The matrix is invertible modulo 3. A finite-order rational point maps to zero under these four homomorphisms, since Mazur's torsion theorem, full rational two-torsion and the rational order-four point exclude 3-primary rational torsion. A dependence modulo torsion would give a relation with primitive integer coefficients. The table forces all four coefficients to be divisible by three, a contradiction.
+For E_t the original signed descent classes are supported on 2,5,7,17,29, giving 64 choices. Modulo 13 the original quartic F satisfies dF=(dM²+N²)². For nonsquare d the right side cannot vanish on a primitive pair since −1 is square modulo 13. This removes 32 candidates. The isogeny rank formula is 2ʳ = |I|·|I′|/4. The upper bounds 32 and 2 give r≤4; the four independent points give r≥4.
+The result determines one seed's square classes and rank. Compatible labels would still have to satisfy all six mutual pair checks to produce a septuple.

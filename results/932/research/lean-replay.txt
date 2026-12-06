@@ -1,0 +1,6 @@
+Lean 4.36.0
+Input: Chocolate932.lean
+SHA-256: 8558ca3be00cfae4d72bd48357eaaf0eb904f4c4ae630e2172a9fbfaf7773bc5
+Arguments: -j1 -M1560 -DElab.async=false Chocolate932.lean
+Exit status: 0
+'Chocolate.semilinear932' depends on axioms: [propext, Classical.choice, Quot.sound]

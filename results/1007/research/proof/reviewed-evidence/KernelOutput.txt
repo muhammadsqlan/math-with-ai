@@ -1,0 +1,19 @@
+Independent verification on 2026-12-01. All checks exited zero.
+
+Lean 4.19.0, commit 6caaee842e94
+mathlib4 c44e0c8ee63ca166450922a373c7409c5d26b00b
+'Gap1007.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap1007.rootUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap1007.sixMarkStrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap1007.sixMarkRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+Final annotated-source run: sampled peak RSS 2,281,896 KiB, 46.07 s wall.
+
+Lean 4.36.0, original exact rational certificate plus axiom print
+'Gap1007.comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sampled peak RSS 480,816 KiB, 0.35 s wall.
+
+Cores allowed 0–8, children pinned to 8 with niceness 15, Lean -j1.
+Address-space cap 8 GiB; RSS watchdog at 3 GiB. CPU limit 140 s, outer wall limit 150 s.
+Before the final annotated-source run: 8,745 MiB available; load 1.96, 2.03, 1.34.
+The decimal check used the same CPU and priority, a 512 MiB address-space limit,
+24 s CPU limit and 30 s wall limit. No builds or downloads were required.
