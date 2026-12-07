@@ -25,6 +25,7 @@ a:hover, .article-sidebar a:hover { color: #572038; }
 .prose th { color: var(--ink); background: #eee5eb; }
 .prose a { text-decoration-color: var(--rule-strong); }
 @media (min-width: 721px) {
+  .intro > p.intro-meta { max-width: 100%; }
   .article-layout > article { background: var(--surface); padding: 24px clamp(24px, 3vw, 42px); border-left: 1px solid var(--rule); }
   .article-sidebar { padding-top: 24px; }
 }
