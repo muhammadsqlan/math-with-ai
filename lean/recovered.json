@@ -1,0 +1,152 @@
+[
+  {
+    "id": "168",
+    "lean": "4.36.0",
+    "modules": [
+      {
+        "path": "results/168/lean/AuxiliaryNim.lean",
+        "sha256": "11c3380088a58af3bd4a764d3170ece2629a03fe80b6f5614e2cf7ab54c9798e",
+        "declarations": []
+      }
+    ]
+  },
+  {
+    "id": "453",
+    "lean": "4.36.0",
+    "modules": [
+      {
+        "path": "results/453/lean/Sun453.lean",
+        "sha256": "329a1fbf6d01360c0dd537a41acb7e2a39b61d1434aecfe84ae37b3b7dd9c76d",
+        "declarations": [
+          "Sun453.registered_of_strengthened"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "454",
+    "lean": "4.36.0",
+    "modules": [
+      {
+        "path": "results/454/lean/Planar172.lean",
+        "sha256": "4a55c468594da45e1a5db14bdb92eb119f46efab390c18594f2e0eff5820c3cd",
+        "declarations": []
+      },
+      {
+        "path": "results/454/lean/SmallCases.lean",
+        "sha256": "49ca26c13201d6f347abf0231877f3c6e1bda3925fd56f9666830b963d3ffe5d",
+        "declarations": [
+          "Planar172.throughTwo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "487",
+    "lean": "4.36.0",
+    "modules": [
+      {
+        "path": "results/487/lean/Chat487.lean",
+        "sha256": "fbc764546a56a012d769fcd1d975a2e480e2a3f202bc8e0b9fea5900757f5132",
+        "declarations": [
+          "Chat487.refutation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "552",
+    "lean": "4.36.0",
+    "modules": [
+      {
+        "path": "results/552/lean/Pennies552.lean",
+        "sha256": "f50a1f305f003abc2a6930836f456366f76a56083e47922db67b93d00c7f320b",
+        "declarations": [
+          "Pennies552.counts",
+          "Pennies552.finite_witness"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "638",
+    "lean": "4.19.0",
+    "modules": [
+      {
+        "path": "results/638/lean/Sendov638.lean",
+        "sha256": "9cc31f0dccb1feba19eee4b8fcbd349bde0353d9c31e62e8e6cc2daa9775355f",
+        "declarations": [
+          "Sendov638.radius_iff"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "861",
+    "lean": "4.36.0",
+    "modules": [
+      {
+        "path": "results/861/lean/Tetrahedra861.lean",
+        "sha256": "ebf213eed07a20ccf604b98824b06f75cb236ce59f2a65666e9613019b9da01a",
+        "declarations": [
+          "two",
+          "symmetricRows",
+          "total"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "934",
+    "lean": "4.36.0",
+    "modules": [
+      {
+        "path": "results/934/lean/Whirl934.lean",
+        "sha256": "bb6648cd23e6701ab3d78687a44fc225ffc876e038c997fbefa2ccf98323122a",
+        "declarations": [
+          "Whirl934.claim934"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1060",
+    "lean": "4.36.0",
+    "modules": [
+      {
+        "path": "results/1060/lean/FourWeighings.lean",
+        "sha256": "06a5f71a529c374117309b797b93436763647631a95d098e45d52e6c461ad0f4",
+        "declarations": [
+          "FourWeighings.optimum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1107",
+    "lean": "4.36.0",
+    "modules": [
+      {
+        "path": "results/1107/lean/Chat1107.lean",
+        "sha256": "c9366d66dfb0ae43f30f6dc4f309d436452c934290139840707d38c0a43d5641",
+        "declarations": [
+          "Chat1107.yildirim1107",
+          "Chat1107.count_eq"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1117",
+    "lean": "4.36.0",
+    "modules": [
+      {
+        "path": "results/1117/lean/FerrersCube.lean",
+        "sha256": "9ab1c81a4679035cfeb26f99f4466c05a71120776eed448e99be5c4ce5e220f3",
+        "declarations": [
+          "FerrersCube.gridNecessary"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+name: Replay recovered Lean proofs
+on:
+  push:
+    paths:
+      - 'results/**/lean/*.lean'
+      - 'lean/recovered.json'
+      - 'scripts/replay_recovered.py'
+      - '.github/workflows/recovered-lean.yml'
+  pull_request:
+    paths:
+      - 'results/**/lean/*.lean'
+      - 'lean/recovered.json'
+      - 'scripts/replay_recovered.py'
+      - '.github/workflows/recovered-lean.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    name: Lean ${{ matrix.version }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        version: ['4.36.0', '4.19.0']
+    env:
+      VERSION: ${{ matrix.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the recorded Lean release
+        working-directory: ${{ runner.temp }}
+        run: |
+          archive="lean-$VERSION-linux.tar.zst"
+          curl -fsSL --retry 3 "https://github.com/leanprover/lean4/releases/download/v$VERSION/$archive" -o "$archive"
+          if [[ "$VERSION" == '4.36.0' ]]; then
+            echo "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  $archive" | sha256sum --check -
+          else
+            sha256sum "$archive"
+          fi
+          tar --zstd -xf "$archive"
+          echo "$RUNNER_TEMP/lean-$VERSION-linux/bin" >> "$GITHUB_PATH"
+      - name: Replay core and Std proofs
+        if: matrix.version == '4.36.0'
+        run: python3 -B scripts/replay_recovered.py --version "$VERSION" --output "$RUNNER_TEMP/replay"
+      - name: Replay the quintic theorem with its recorded mathlib
+        if: matrix.version == '4.19.0'
+        working-directory: ${{ runner.temp }}
+        run: |
+          git clone --depth 1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git mathlib
+          cd mathlib
+          test "$(git rev-parse HEAD)" = c44e0c8ee63ca166450922a373c7409c5d26b00b
+          lake exe cache get Mathlib/Analysis/Complex/Polynomial/Basic.lean Mathlib/Tactic/ComputeDegree.lean
+          lake env python3 -B "$GITHUB_WORKSPACE/scripts/replay_recovered.py" --version "$VERSION" --output "$RUNNER_TEMP/replay"
