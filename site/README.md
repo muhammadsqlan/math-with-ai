@@ -17,3 +17,5 @@ The preview is served under the same project path as GitHub Pages. After editing
 ## Design credits
 
 The layout, stylesheet and filtering behavior are adapted from Cinna Davis’s [Solved Conjectures](https://github.com/1337isnot1337/solved-conjectures/tree/3dea54fb7c73a22ef50892cfe9905f10eac717c4/site). The [upstream MIT license](LICENSE) applies to these design components. The mathematical entries retain their individual source and literature credits.
+
+The reading palette follows the [published reference catalogue](https://itsdavis.com/solved-conjectures/). The self-hosted typefaces are distributed under their respective SIL Open Font Licenses. [Newsreader](assets/fonts/NEWSREADER-OFL.txt) · [Geist](assets/fonts/GEIST-OFL.txt)

@@ -163,12 +163,13 @@ class CatalogueSite:
 
     def status(self, record):
         status = record["lean_status"]
-        return f'<span class="status" data-status="{status}">{LABEL[status]}</span>'
+        return f'<span class="status" data-status="{status}">Lean: {LABEL[status].lower()}</span>'
 
     def shell(self, route, title, description, content, source, *, home=False):
         canonical, favicon = self.base_url + route, self.url("assets/favicon.svg")
-        nav = "".join(link(target, name) for target, name in [
-            ("https://github.com/muhammadsqlan", "Home"), (self.url(), "Results"), (self.url("docs/verification/"), "Verification"),
+        nav = '<a class="portfolio-home" href="https://github.com/muhammadsqlan">Home</a>'
+        nav += "".join(link(target, name) for target, name in [
+            (self.url(), "Results"), (self.url("docs/verification/"), "Verification"),
             (self.url("docs/lean-status/"), "Lean status"), (REPO, "GitHub")])
         foot = "".join([link(github(source), "View source"), link(self.url("catalogue/#primary-sources"), "Primary sources"),
                         link(self.url("history/"), "History"), link(f"{REPO}/commit/{self.revision}", "Source " + self.revision[:7])])
@@ -183,7 +184,8 @@ class CatalogueSite:
 <meta property="og:type" content="{'website' if home else 'article'}"><meta property="og:title" content="{escape(title)}">
 <meta property="og:url" content="{escape(canonical)}"><meta property="og:description" content="{escape(description)}">
 <meta name="twitter:card" content="summary"><link rel="icon" type="image/svg+xml" href="{favicon}">
-<link rel="stylesheet" href="{self.url('assets/site.css')}"><script defer src="{self.url('assets/site.js')}"></script>
+<link rel="stylesheet" href="{self.url('assets/site.css')}"><link rel="stylesheet" href="{self.url('assets/reading.css')}">
+<script defer src="{self.url('assets/site.js')}"></script>
 <script type="application/ld+json">{schema_json}</script></head>
 <body class="{'index-page' if home else 'detail-page'}"><a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="container header-inner"><a class="brand" href="{self.url()}"><img src="{favicon}" alt="" width="28" height="28"><span>{NAME}</span></a>
@@ -235,7 +237,7 @@ class CatalogueSite:
         statuses = "".join(f'<option value="{key}">{label}</option>' for key, label in LABEL.items())
         counts, total = Counter(r["lean_status"] for r in self.records), len(rows)
         content = f'''<section class="intro" aria-labelledby="collection-title"><h1 id="collection-title" class="intro-title">{NAME}</h1>
-<p class="intro-description">{INTRO}</p><p class="intro-meta">{total} research entries · {counts["full"]} stated results formalized in Lean · {counts["partial"]} partial formalizations · {counts["none"]} without a public formalization</p></section>
+<p class="intro-description">{INTRO}</p><p class="intro-meta">{total} research entries · {counts["full"]} stated results formalized in Lean · {counts["partial"]} partial formalizations · {counts["none"]} without Lean source</p></section>
 <section class="catalogue" aria-label="Research catalogue"><form class="catalogue-tools" role="search" method="get" action="{self.url()}">
 <div class="search-field"><label for="search">Search results</label><input type="search" id="search" name="q" placeholder="Problem, author, or OEIS number" autocomplete="off" aria-controls="result-list"></div>
 <div class="filter-field"><label for="category">Subject</label><select id="category" name="category"><option value="">All subjects</option>{options}</select></div>
@@ -267,8 +269,9 @@ class CatalogueSite:
         self.save("", self.home(search))
         assets = self.output / "assets"
         assets.mkdir()
-        for name in ("site.css", "site.js", "favicon.svg"):
+        for name in ("site.css", "reading.css", "site.js", "favicon.svg"):
             shutil.copyfile(ROOT / "site" / "assets" / name, assets / name)
+        shutil.copytree(ROOT / "site/assets/fonts", assets / "fonts")
         shutil.copyfile(ROOT / "site/LICENSE", assets / "LICENSE.txt")
         (self.output / ".nojekyll").touch()
         content = f'<section class="intro error-page"><h1>Page not found</h1><p>{link(self.url(), "Browse and search the catalogue")}</p></section>'

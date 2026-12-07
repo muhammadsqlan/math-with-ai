@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/muhammadsqlan/math-with-ai"
 SITE = "https://muhammadsqlan.github.io/math-with-ai/"
 NAME = "Math with AI"
-INTRO = ("Proofs, counterexamples, and partial results in discrete mathematics, "
+INTRO = ("Proofs, counterexamples, and partial results in combinatorics and graph theory, "
          "with reproducible checks and Lean 4 formalizations.")
 LABEL = {"full": "Formalized stated result", "partial": "Partial formalization",
          "none": "No public formalization"}
@@ -25,7 +25,8 @@ def load_records():
         if status != "none" and (not record["lean_scope"] or
                                  record["lean_evidence"] not in record["lean_files"]):
             raise ValueError(f"Missing Lean evidence for {record['id']}")
-    return records
+    status_order = {"full": 0, "partial": 1, "none": 2}
+    return sorted(records, key=lambda record: status_order[record["lean_status"]])
 
 
 def readme_cell(record):
@@ -52,7 +53,7 @@ def readme(records):
         lines.append(f"| {readme_cell(record)} | {right} |")
     lines += ["", f"**{len(records)} entries.** ✅ {counts['full']} formalized stated results · "
               f"🟡 {counts['partial']} partial formalizations · ⬜ {counts['none']} without a public formalization.",
-              "", "Numbers are Open Math research identifiers. The November studies have descriptive identifiers. "
+              "", "Entries are grouped by Lean status. Numbers are Open Math research identifiers. The November studies have descriptive identifiers. "
               "The [Lean report](docs/lean-status.md) gives the scope and source for each status.", "",
               "## Verification", "",
               "The archive includes written arguments, audit reports, Lean sources and exact computations. "

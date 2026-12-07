@@ -1,0 +1,48 @@
+:root {
+  --paper: #fffbf6;
+  --surface: #fffdf9;
+  --ink: #422c41;
+  --muted: #665364;
+  --rule: #ded0d4;
+  --rule-strong: #bca5b3;
+  --control-line: #9b8493;
+  --neutral-wash: #f2ebe4;
+  --focus: #7d3251;
+}
+::selection { background: #e4cbd8; color: var(--ink); }
+a, .site-nav .portfolio-home, .clear-filters, #clear-filters { color: var(--focus); }
+a:hover, .article-sidebar a:hover { color: #572038; }
+.site-nav .portfolio-home { font-weight: 650; }
+.site-header, .site-footer { background-color: var(--surface); }
+.catalogue-tools :is(input, select):is(:hover, :focus) { border-color: var(--focus); }
+.catalogue-tools input::placeholder { color: var(--muted); }
+.result-title a:hover { color: var(--focus); text-decoration-color: var(--rule-strong); }
+.prose { font-size: 1.25rem; color: var(--ink); }
+.prose :is(p, ul, ol):has(math) { max-width: 100%; overflow-x: auto; scrollbar-width: thin; }
+.prose :is(pre, table) { scrollbar-color: var(--rule-strong) transparent; }
+.prose pre { background: #f5eee5; }
+.prose code { color: #594252; }
+.prose th { color: var(--ink); background: #eee5eb; }
+.prose a { text-decoration-color: var(--rule-strong); }
+@media (min-width: 721px) {
+  .article-layout > article { background: var(--surface); padding: 24px clamp(24px, 3vw, 42px); border-left: 1px solid var(--rule); }
+  .article-sidebar { padding-top: 24px; }
+}
+@media (max-width: 720px) {
+  .prose { font-size: 1.125rem; }
+  .article-layout { gap: 22px; }
+  .article-sidebar { gap: 12px 24px; padding-bottom: 16px; }
+  .article-sidebar .article-nav { flex-basis: 100%; }
+  .article-nav ul { display: flex; flex-wrap: wrap; gap: 0 20px; }
+  .article-nav li { margin-bottom: 0; }
+  .article-nav a { padding-block: 8px; }
+  .article-sidebar :is(h2, h3) { margin-bottom: 6px; }
+  .article-sidebar .page-toc { padding-top: 12px; }
+}
+@media (max-width: 365px) {
+  .site-nav { column-gap: 6px; font-size: .8125rem; }
+}
+@media print {
+  .article-layout > article { border: 0; padding: 0; background: white; }
+  .prose :is(p, ul, ol):has(math) { overflow: visible; }
+}

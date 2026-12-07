@@ -1,5 +1,6 @@
 """Check every generated page, catalogue row, internal link and file type."""
 import argparse
+import re
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
@@ -36,8 +37,10 @@ def check(output, base_url):
     entries = [(r["id"], r["lean_status"]) for r in records]
     prefix = urlsplit(base_url).path.rstrip("/") + "/"
     pages = {}
-    assets = {"assets/site.js", "assets/site.css", "assets/favicon.svg", "assets/LICENSE.txt",
-              ".nojekyll", "sitemap.xml"}
+    assets = {"assets/site.js", "assets/site.css", "assets/reading.css", "assets/favicon.svg",
+              "assets/LICENSE.txt", "assets/fonts/NEWSREADER-OFL.txt", "assets/fonts/GEIST-OFL.txt",
+              "assets/fonts/newsreader-latin.woff2", "assets/fonts/newsreader-italic-latin.woff2",
+              "assets/fonts/geist-latin.woff2", ".nojekyll", "sitemap.xml"}
     for path in output.rglob("*"):
         if not path.is_file():
             continue
@@ -59,6 +62,10 @@ def check(output, base_url):
                 raise ValueError("Missing page: " + name)
     if not all((output / name).is_file() for name in assets):
         raise ValueError("A site asset is missing")
+    for css in (output / "assets").glob("*.css"):
+        for url in re.findall(r"""url\(["']?([^)'"]+)["']?\)""", css.read_text(encoding="utf-8")):
+            if not url.startswith("data:") and not (css.parent / url).is_file():
+                raise ValueError(f"{css.name}: missing stylesheet resource {url}")
 
     errors = []
     for name, page in pages.items():
