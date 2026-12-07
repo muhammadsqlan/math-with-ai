@@ -9,6 +9,12 @@ Open Math 934 · Combinatorics
 - [Mathematical notes](research/proof-and-sources.md)
 - [All research files](research)
 
+## Lean source
+
+For every valid ternary word of length n ≥ 11 and every return time L, three times the total number of occurrences of any chosen letter over the L iterates equals nL.
+
+- [Whirl934.lean](lean/Whirl934.lean)
+
 ## References
 
 - [DOI 10.46298/dmtcs.14126](https://doi.org/10.46298/dmtcs.14126)

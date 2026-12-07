@@ -9,6 +9,14 @@ Open Math 1117 · Geometry
 - [Mathematical exposition](EXPOSITION.md)
 - [All research files](research)
 
+## Lean source
+
+In the discrete grid model, covering all six cube faces forces width and height at least four and excludes the cell three positions from each bound.
+
+- [FerrersCube.lean](lean/FerrersCube.lean)
+
+A later independent review reports both directions for a continuous cube-surface blueprint. The physical folding step invokes a published theorem.
+
 ## Reproduce the calculation
 
 From the repository root, run

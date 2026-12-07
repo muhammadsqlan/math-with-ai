@@ -21,7 +21,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The original report gives a Lean specification and explicitly records that the checker was never run."
   },
   {
     "id": "168",
@@ -31,9 +32,13 @@
     "path": "results/168/README.md",
     "reading": "results/168/research/proof-168.md",
     "evidence": "Written notes",
-    "lean_files": [],
+    "lean_files": [
+      "results/168/lean/AuxiliaryNim.lean"
+    ],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "partial",
+    "lean_scope": "Three examples check a witness of depth four and its values at heap sizes three and four. The general sharp thresholds are stated in the source and proved in the written notes.",
+    "lean_evidence": "results/168/lean/AuxiliaryNim.lean"
   },
   {
     "id": "178",
@@ -45,7 +50,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report records a type-checked all-height statement and a helper lemma. The all-height construction is proved in the written argument."
   },
   {
     "id": "202",
@@ -106,7 +112,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report records a Lean proof that six is the exact minimum for the stated rectangle packing."
   },
   {
     "id": "386",
@@ -182,9 +189,13 @@
     "path": "results/453/README.md",
     "reading": "results/453/research/reviewed-result.md",
     "evidence": "Written notes",
-    "lean_files": [],
+    "lean_files": [
+      "results/453/lean/Sun453.lean"
+    ],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "partial",
+    "lean_scope": "The strict inequality for all exponents m ≥ 2 implies the registered weak inequality for m ≥ 5. The proof of strict log-convexity itself is in the written notes.",
+    "lean_evidence": "results/453/lean/Sun453.lean"
   },
   {
     "id": "454",
@@ -194,9 +205,14 @@
     "path": "results/454/README.md",
     "reading": "results/454/EXPOSITION.md",
     "evidence": "Exposition",
-    "lean_files": [],
+    "lean_files": [
+      "results/454/lean/Planar172.lean",
+      "results/454/lean/SmallCases.lean"
+    ],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "partial",
+    "lean_scope": "All eight L-shaped blocks satisfy the proposed preimage formula at each of n = 0, 1 and 2. The all-time formula has a written proof.",
+    "lean_evidence": "results/454/lean/SmallCases.lean"
   },
   {
     "id": "460",
@@ -238,9 +254,13 @@
     "path": "results/487/README.md",
     "reading": "results/487/research/proof.md",
     "evidence": "Written notes",
-    "lean_files": [],
+    "lean_files": [
+      "results/487/lean/Chat487.lean"
+    ],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "full",
+    "lean_scope": "Three explicit degree-41 monomials give counts 172, 159 and 147. Lean proves that the middle square is smaller than the product of its neighbors and refutes the universal log-concavity claim.",
+    "lean_evidence": "results/487/lean/Chat487.lean"
   },
   {
     "id": "507",
@@ -282,9 +302,13 @@
     "path": "results/552/README.md",
     "reading": "results/552/EXPOSITION.md",
     "evidence": "Exposition",
-    "lean_files": [],
+    "lean_files": [
+      "results/552/lean/Pennies552.lean"
+    ],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "partial",
+    "lean_scope": "Lean counts the 64 weighted threshold patterns and proves the strict comparison for either unanimous outcome. The written argument identifies those weights with probabilities in the continuous game.",
+    "lean_evidence": "results/552/lean/Pennies552.lean"
   },
   {
     "id": "593",
@@ -328,9 +352,13 @@
     "path": "results/638/README.md",
     "reading": "results/638/research/proof.md",
     "evidence": "Written notes",
-    "lean_files": [],
+    "lean_files": [
+      "results/638/lean/Sendov638.lean"
+    ],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "full",
+    "lean_scope": "For every complex quintic whose roots lie in the closed unit disk, Lean proves the bound for each root and exhibits a quintic that attains distance 4/3.",
+    "lean_evidence": "results/638/lean/Sendov638.lean"
   },
   {
     "id": "659",
@@ -342,7 +370,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report records Lean checks of the pointwise corner identity and its finite sum. The full equivalence has a written proof."
   },
   {
     "id": "665",
@@ -466,7 +495,8 @@
     "evidence": "Written notes",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report records Lean checks of the axis-endpoint equality and a rational tangent inequality. The general geometric bound is proved in the written argument."
   },
   {
     "id": "822",
@@ -478,7 +508,8 @@
     "evidence": "Written notes",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery notes give a Lean specification. A subsequent audit reports log-concavity for the Poisson–gamma series. Its identification with the Marcum integral uses the published formula."
   },
   {
     "id": "825",
@@ -507,7 +538,8 @@
     "evidence": "Written notes",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report records Lean checks of incidence counts for seven starting rules, five extension graphs and the associated arithmetic. The arbitrary-size extension is proved on paper."
   },
   {
     "id": "861",
@@ -517,9 +549,13 @@
     "path": "results/861/README.md",
     "reading": "results/861/EXPOSITION.md",
     "evidence": "Exposition",
-    "lean_files": [],
+    "lean_files": [
+      "results/861/lean/Tetrahedra861.lean"
+    ],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "partial",
+    "lean_scope": "Lean checks determinant and sign calculations, the final counting identity and the exceptional boundary value. Euclidean realization and the passage to unmarked tetrahedra are proved on paper.",
+    "lean_evidence": "results/861/lean/Tetrahedra861.lean"
   },
   {
     "id": "872",
@@ -675,9 +711,13 @@
     "path": "results/934/README.md",
     "reading": "results/934/research/proof-and-sources.md",
     "evidence": "Written notes",
-    "lean_files": [],
+    "lean_files": [
+      "results/934/lean/Whirl934.lean"
+    ],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "full",
+    "lean_scope": "For every valid ternary word of length n ≥ 11 and every return time L, three times the total number of occurrences of any chosen letter over the L iterates equals nL.",
+    "lean_evidence": "results/934/lean/Whirl934.lean"
   },
   {
     "id": "946",
@@ -757,7 +797,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The archived source defines the all-length goal. The discovery report records successful elaboration of the specification only."
   },
   {
     "id": "1030",
@@ -848,9 +889,13 @@
     "path": "results/1060/README.md",
     "reading": "results/1060/research/math-notes.md",
     "evidence": "Written notes",
-    "lean_files": [],
+    "lean_files": [
+      "results/1060/lean/FourWeighings.lean"
+    ],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "full",
+    "lean_scope": "In the fixed four-weighing model with no known genuine padding coins, Lean constructs a balanced schedule for thirteen candidates and proves every decodable balanced schedule has at most thirteen.",
+    "lean_evidence": "results/1060/lean/FourWeighings.lean"
   },
   {
     "id": "1063",
@@ -901,9 +946,13 @@
     "path": "results/1107/README.md",
     "reading": "results/1107/EXPOSITION.md",
     "evidence": "Exposition",
-    "lean_files": [],
+    "lean_files": [
+      "results/1107/lean/Chat1107.lean"
+    ],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "full",
+    "lean_scope": "For every length, Lean constructs a bijection between the two avoidance classes and proves that their finite enumerations have equal size.",
+    "lean_evidence": "results/1107/lean/Chat1107.lean"
   },
   {
     "id": "1109",
@@ -941,11 +990,16 @@
     "path": "results/1117/README.md",
     "reading": "results/1117/EXPOSITION.md",
     "evidence": "Exposition",
-    "lean_files": [],
+    "lean_files": [
+      "results/1117/lean/FerrersCube.lean"
+    ],
     "checks": [
       "results/1117/research/math_check.py"
     ],
-    "lean_status": "none"
+    "lean_status": "partial",
+    "lean_scope": "In the discrete grid model, covering all six cube faces forces width and height at least four and excludes the cell three positions from each bound.",
+    "lean_evidence": "results/1117/lean/FerrersCube.lean",
+    "lean_archive_note": "A later independent review reports both directions for a continuous cube-surface blueprint. The physical folding step invokes a published theorem."
   },
   {
     "id": "1118",
@@ -957,7 +1011,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "An independent Lean 4.19 review reports both exact optimum formulas for lengths m ≥ 100 congruent to 0 or 4 modulo 6, including the layouts and the lower bound."
   },
   {
     "id": "1127",
@@ -986,7 +1041,8 @@
     "evidence": "Written notes",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report records Lean checks of four diagonal products, the rotation identity and the barycentric equality. The topological theorem has a written proof."
   },
   {
     "id": "1178",
@@ -1034,7 +1090,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report links a Lean witness for the final two-mask obstruction. It records that the arithmetic was run in Python and that Lean was unavailable."
   },
   {
     "id": "1185",
@@ -1082,7 +1139,8 @@
     "evidence": "Written notes",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The written argument cites the original authors’ Lean factor table. No Lean proof of this entry’s strengthened bound was located."
   },
   {
     "id": "1282",
@@ -1094,7 +1152,8 @@
     "evidence": "Written notes",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "An independent replay report records the pointwise inequality for the rectangular transform on every board. The interpretation as a count of decorated flags is supplied on paper."
   },
   {
     "id": "1342",
@@ -1108,7 +1167,8 @@
     "checks": [
       "results/1342/research/mathdata.py"
     ],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "An independent replay report records a proof of attainment of 26/3, the upper bound for every feasible rational weighting and the non-dyadic optimum."
   },
   {
     "id": "1348",
@@ -1120,7 +1180,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "An independent Lean 4.19 replay reports parity and quantitative bounds for the uniform-move recurrence on Ferrers boards."
   },
   {
     "id": "1354",
@@ -1166,7 +1227,8 @@
     "checks": [
       "results/1381/research/check_math.py"
     ],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report records a Lean 4.19 proof of the graph counts and the failure of unimodality for maximal matchings."
   },
   {
     "id": "1384",
@@ -1178,7 +1240,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report records a Lean disproof using a balanced 44-letter word. Both cuts have maximum scattered-palindrome length 20."
   },
   {
     "id": "1386",
@@ -1210,7 +1273,8 @@
     "checks": [
       "results/1464/research/source/proof.py"
     ],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "An independent replay report records maximality on the integer lattice and limiting density 16/27 for the periodic packing."
   },
   {
     "id": "1471",
@@ -1222,7 +1286,8 @@
     "evidence": "Written notes",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "A Lean 4.36 replay report records the complete cycles and statistics for the six-element counterexample. The interpretation as abstract rowmotion is supplied on paper."
   },
   {
     "id": "1485",
@@ -1276,7 +1341,8 @@
     "evidence": "Written notes",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The proof notes record Lean checks of finite-move and polynomial identities, including the cubic remainder and dyadic divisibility."
   },
   {
     "id": "1493",
@@ -1288,7 +1354,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report records a Lean 4.36 proof that the explicit binary word refutes the multiplicity bound."
   },
   {
     "id": "1497",
@@ -1300,7 +1367,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report records Lean proofs of the lower bound and the matching construction for every cylinder length m ≥ 3."
   },
   {
     "id": "1498",
@@ -1312,7 +1380,8 @@
     "evidence": "Written notes",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The proof notes record Lean checks of the finite comparisons and large-order arithmetic. The reduction from general graphs is proved on paper."
   },
   {
     "id": "1499",
@@ -1330,7 +1399,8 @@
     ],
     "lean_status": "partial",
     "lean_scope": "The published arithmetic module checks the parity rule and numerical comparison used in the odd-torus bound.",
-    "lean_evidence": "results/1499/research/Arithmetic.lean"
+    "lean_evidence": "results/1499/research/Arithmetic.lean",
+    "lean_archive_note": "A separate independent Lean 4.19 review reports an end-to-end check in the odd toroidal board model. The public file covers the arithmetic component."
   },
   {
     "id": "1500",
@@ -1372,7 +1442,8 @@
     "evidence": "Exposition",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The archived notes report Lean checks of both the upper bound of 326 and an attaining schedule for nine fixed weighings."
   },
   {
     "id": "1502",
@@ -1384,7 +1455,8 @@
     "evidence": "Written notes",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The discovery report records Lean checks of the missing-label identity, endpoint inequalities and Fourier bound giving the cutoff at 71. The small primes were checked separately."
   },
   {
     "id": "1503",
@@ -1396,7 +1468,8 @@
     "evidence": "Written notes",
     "lean_files": [],
     "checks": [],
-    "lean_status": "none"
+    "lean_status": "none",
+    "lean_archive_note": "The proof notes report an independent Lean 4.19 check of the exact construction and minimality for four-row boards with at least four columns."
   },
   {
     "id": "wild-number",

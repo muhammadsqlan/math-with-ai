@@ -8,6 +8,12 @@ Open Math 861 · Geometry
 
 - [Mathematical exposition](EXPOSITION.md)
 
+## Lean source
+
+Lean checks determinant and sign calculations, the final counting identity and the exceptional boundary value. Euclidean realization and the passage to unmarked tetrahedra are proved on paper.
+
+- [Tetrahedra861.lean](lean/Tetrahedra861.lean)
+
 ## References
 
 - [arXiv 2112.00899](https://arxiv.org/abs/2112.00899)

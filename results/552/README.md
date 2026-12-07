@@ -9,6 +9,12 @@ Open Math 552 · Games
 - [Mathematical exposition](EXPOSITION.md)
 - [All research files](research)
 
+## Lean source
+
+Lean counts the 64 weighted threshold patterns and proves the strict comparison for either unanimous outcome. The written argument identifies those weights with probabilities in the continuous game.
+
+- [Pennies552.lean](lean/Pennies552.lean)
+
 ## References
 
 - [DOI 10.4230/LIPIcs.LICS.2026.23](https://doi.org/10.4230/LIPIcs.LICS.2026.23)

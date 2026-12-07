@@ -13,9 +13,9 @@ Browse a topic below or use Find on this page. The record numbers follow the ori
 | Record | Result | Reading | Lean source |
 | --- | --- | --- | --- |
 | 156 | [Real zeros of a Fibonacci-word generating function](results/156/README.md) | [Exposition](results/156/EXPOSITION.md) | — |
-| 453 | [Strict log-convexity of Sun’s scalar binomial sums](results/453/README.md) | [Written notes](results/453/research/reviewed-result.md) | — |
+| 453 | [Strict log-convexity of Sun’s scalar binomial sums](results/453/README.md) | [Written notes](results/453/research/reviewed-result.md) | [Included](results/453/lean/Sun453.lean) |
 | 512 | [The correction term in a symmetric determinant](results/512/README.md) | [Written notes](results/512/research/evidence/original-discovery.md) | [Included](results/512/research/evidence/Rotundus.lean) |
-| 638 | [A sharp third-derivative radius for quintics](results/638/README.md) | [Written notes](results/638/research/proof.md) | — |
+| 638 | [A sharp third-derivative radius for quintics](results/638/README.md) | [Written notes](results/638/research/proof.md) | [Included](results/638/lean/Sendov638.lean) |
 | 787 | [Extremal good slopes modulo twice an odd prime](results/787/README.md) | [Audit](results/787/audit/report.md) | [Included](results/787/audit/GoodSlopes787.lean) |
 | 1128 | [A hole in a determinantal range](results/1128/README.md) | [Written notes](results/1128/research/proof.md) | — |
 | 1178 | [Arithmetic progressions in the backward orbit of one](results/1178/README.md) | [Written notes](results/1178/research/Proof-and-sources.md) | — |
@@ -32,18 +32,18 @@ Browse a topic below or use Find on this page. The record numbers follow the ori
 | 266 | [Coefficientwise inequalities for rational q-Catalan polynomials](results/266/README.md) | [Written notes](results/266/research/proof-audit.md) | [Included](results/266/research/GapTwoCatalan266.lean) |
 | 443 | [A six-card counterexample for iterated permutations](results/443/README.md) | [Written notes](results/443/research/reference/443.md) | [Included](results/443/research/reference/443.lean) |
 | 450 | [A bijection for two mixed binary-tree patterns](results/450/README.md) | [Written notes](results/450/research/proof/450.md) | [Included](results/450/research/proof/450.lean) |
-| 454 | [Preimage counts for planar Rule 172](results/454/README.md) | [Exposition](results/454/EXPOSITION.md) | — |
-| 487 | [A pure O-sequence that fails log-concavity](results/487/README.md) | [Written notes](results/487/research/proof.md) | — |
+| 454 | [Preimage counts for planar Rule 172](results/454/README.md) | [Exposition](results/454/EXPOSITION.md) | [Included](results/454/lean/SmallCases.lean) |
+| 487 | [A pure O-sequence that fails log-concavity](results/487/README.md) | [Written notes](results/487/research/proof.md) | [Included](results/487/lean/Chat487.lean) |
 | 659 | [A rectangle classification for ordinary Young diagrams](results/659/README.md) | [Exposition](results/659/EXPOSITION.md) | — |
 | 688 | [Minimum symmetry among minimum-Colless trees](results/688/README.md) | [Written notes](results/688/research/proof-and-sources.md) | [Included](results/688/research/Colless688.lean) |
 | 825 | [Log-concavity of repeated stack-sorting descent counts](results/825/README.md) | [Audit](results/825/audit/report.md) | [Included](results/825/audit/Verify825.lean) |
 | 898 | [Parity balance of binary pattern avoidance](results/898/README.md) | [Audit](results/898/audit/report.md) | [Included](results/898/audit/Parity898.lean) |
-| 934 | [Whirling ternary words](results/934/README.md) | [Written notes](results/934/research/proof-and-sources.md) | — |
+| 934 | [Whirling ternary words](results/934/README.md) | [Written notes](results/934/research/proof-and-sources.md) | [Included](results/934/lean/Whirl934.lean) |
 | 1007 | [Missing distances for six-mark integer rulers](results/1007/README.md) | [Audit](results/1007/audit/report.md) | [Included](results/1007/audit/bundle/Gap1007.lean) |
 | 1011 | [Universal words with three windows omitted](results/1011/README.md) | [Exposition](results/1011/EXPOSITION.md) | — |
 | 1055 | [An eighteen-day obstruction in polyamorous scheduling](results/1055/README.md) | [Audit](results/1055/audit/report.md) | [Included](results/1055/audit/Math1055.lean) |
 | 1056 | [Tree shapes minimizing compact coalescent histories](results/1056/README.md) | [Audit](results/1056/audit/report.md) | [Included](results/1056/audit/bundle/Coalescent1056.lean) |
-| 1107 | [A bijection between two inversion-sequence avoidance classes](results/1107/README.md) | [Exposition](results/1107/EXPOSITION.md) | — |
+| 1107 | [A bijection between two inversion-sequence avoidance classes](results/1107/README.md) | [Exposition](results/1107/EXPOSITION.md) | [Included](results/1107/lean/Chat1107.lean) |
 | 1109 | [Fence ratios and their chain lower bound](results/1109/README.md) | [Written notes](results/1109/research/proof-and-sources.md) | [Included](results/1109/research/audit/IndependentFence1109Global/Bernstein1109.lean) |
 | 1189 | [A spectral restriction for subgraphs of a cube](results/1189/README.md) | [Written notes](results/1189/research/Proof.md) | — |
 | 1190 | [A tetrahedron-free link-template bound](results/1190/README.md) | [Written notes](results/1190/research/proof.md) | — |
@@ -57,10 +57,10 @@ Browse a topic below or use Find on this page. The record numbers follow the ori
 
 | Record | Result | Reading | Lean source |
 | --- | --- | --- | --- |
-| 168 | [The auxiliary Nim heap threshold](results/168/README.md) | [Written notes](results/168/research/proof-168.md) | — |
+| 168 | [The auxiliary Nim heap threshold](results/168/README.md) | [Written notes](results/168/research/proof-168.md) | [Included](results/168/lean/AuxiliaryNim.lean) |
 | 386 | [An attached path doubles the least Grundy period](results/386/README.md) | [Audit](results/386/audit/report.md) | [Included](results/386/audit/bundle/ConnectedSubtraction386.lean) |
 | 472 | [An obstruction to sorting chips on a tree](results/472/README.md) | [Exposition](results/472/EXPOSITION.md) | [Included](results/472/research/source/Ballot31.lean) |
-| 552 | [Clique matching pennies with nine players](results/552/README.md) | [Exposition](results/552/EXPOSITION.md) | — |
+| 552 | [Clique matching pennies with nine players](results/552/README.md) | [Exposition](results/552/EXPOSITION.md) | [Included](results/552/lean/Pennies552.lean) |
 | 851 | [A one-to-two ratio of Banzhaf voting powers](results/851/README.md) | [Written notes](results/851/research/proof.md) | — |
 | 892 | [Welfare under envy-freeness up to one good](results/892/README.md) | [Audit](results/892/audit/report.md) | [Included](results/892/audit/bundle/Audit892.lean) |
 | 906 | [The longest descent in a 27-chip tree](results/906/README.md) | [Exposition](results/906/EXPOSITION.md) | [Included](results/906/research/ActualTernary27.lean) |
@@ -69,7 +69,7 @@ Browse a topic below or use Find on this page. The record numbers follow the ori
 | 932 | [Height-two losing positions in triangular chocolate](results/932/README.md) | [Written notes](results/932/research/reviewed-proof.md) | [Included](results/932/research/Chocolate932.lean) |
 | 946 | [Rolling-die cycles on a three-row board](results/946/README.md) | [Written notes](results/946/research/proof-and-sources.md) | [Included](results/946/research/Die946.lean) |
 | 1030 | [Unbounded spare space in height-three ball sorting](results/1030/README.md) | [Audit](results/1030/audit/report.md) | [Included](results/1030/audit/HeightThree.lean) |
-| 1060 | [A fixed four-weighing limit of thirteen coins](results/1060/README.md) | [Written notes](results/1060/research/math-notes.md) | — |
+| 1060 | [A fixed four-weighing limit of thirteen coins](results/1060/README.md) | [Written notes](results/1060/research/math-notes.md) | [Included](results/1060/lean/FourWeighings.lean) |
 | 1063 | [Maximum pile heights in Floridian solitaire](results/1063/README.md) | [Exposition](results/1063/EXPOSITION.md) | [Included](results/1063/research/Floridian1063.lean) |
 | 1348 | [Random Chomp on Ferrers boards](results/1348/README.md) | [Exposition](results/1348/EXPOSITION.md) | — |
 | 1501 | [Nine fixed weighings for an alternating coin](results/1501/README.md) | [Exposition](results/1501/EXPOSITION.md) | — |
@@ -83,10 +83,10 @@ Browse a topic below or use Find on this page. The record numbers follow the ori
 | 780 | [Finch’s cube-shadow moment](results/780/README.md) | [Audit](results/780/audit/report.md) | [Included](results/780/audit/CubeShadow780.lean) |
 | 794 | [A sharp mean triangle-area inequality](results/794/README.md) | [Audit](results/794/audit/report.md) | [Included](results/794/audit/Audit794.lean) |
 | 797 | [The sharp Ptolemy constant for ellipses](results/797/README.md) | [Written notes](results/797/research/proof-and-sources.md) | — |
-| 861 | [Counting integer tetrahedra at fixed diameter](results/861/README.md) | [Exposition](results/861/EXPOSITION.md) | — |
+| 861 | [Counting integer tetrahedra at fixed diameter](results/861/README.md) | [Exposition](results/861/EXPOSITION.md) | [Included](results/861/lean/Tetrahedra861.lean) |
 | 1003 | [The largest enclosure made from 22 free pentahexes](results/1003/README.md) | [Audit](results/1003/audit/report.md) | [Included](results/1003/audit/bundle/Pentahex597.lean) |
 | 1087 | [Six-box partitions of the unit cube](results/1087/README.md) | [Audit](results/1087/audit/report.md) | [Included](results/1087/audit/bundle/SixBoxes1087.lean) |
-| 1117 | [An obstruction to folding a Ferrers diagram onto a cube](results/1117/README.md) | [Exposition](results/1117/EXPOSITION.md) | — |
+| 1117 | [An obstruction to folding a Ferrers diagram onto a cube](results/1117/README.md) | [Exposition](results/1117/EXPOSITION.md) | [Included](results/1117/lean/FerrersCube.lean) |
 | 1127 | [A quantitative square-peg bound for Lipschitz graphs](results/1127/README.md) | [Audit](results/1127/audit/report.md) | [Included](results/1127/audit/SquarePeg1127.lean) |
 | 1181 | [A fixed-witness obstruction for a seventh surround](results/1181/README.md) | [Written notes](results/1181/research/interface-certificate.md) | — |
 | 1185 | [A conditional 7n/4 bound for no-three-in-line sets](results/1185/README.md) | [Written notes](results/1185/research/proof-and-sources.md) | — |

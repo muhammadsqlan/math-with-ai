@@ -4,11 +4,11 @@ A status applies to the statement on the result page. A finite witness can there
 
 | Lean status | Entries | Scope |
 | --- | ---: | --- |
-| ✅ Formalized stated result | 31 | The public Lean source covers the stated result in its specified model. |
-| 🟡 Partial formalization | 22 | Lean covers a component, a conditional implication or a restricted case. |
-| ⬜ No public formalization | 44 | This archive contains no Lean source for the entry. |
+| ✅ Formalized stated result | 36 | The public Lean source covers the stated result in its specified model. |
+| 🟡 Partial formalization | 28 | Lean covers a component, a conditional implication or a restricted case. |
+| ⬜ No public formalization | 33 | The catalogue has no replayable Lean proof for this entry. Some notes contain a specification or report an earlier check. |
 
-The scope descriptions use the archived sources and their recorded checks. Continuous integration separately rebuilds the [33-module November project](verification.md#rebuild-the-november-lean-project).
+Continuous integration rebuilds the [recovered Lean proofs](verification.md#replay-the-recovered-proofs) and the [33-module November project](verification.md#rebuild-the-november-lean-project). Archive notes below describe earlier reports whose proof files are unavailable here.
 
 ## Formalized stated result
 
@@ -21,7 +21,9 @@ The scope descriptions use the archived sources and their recorded checks. Conti
 | [A bijection for two mixed binary-tree patterns](../results/450/README.md) | The tree involution exchanges the two pattern predicates and restricts to a bijection of the avoidance classes. | [Lean](../results/450/research/proof/450.lean) · [Notes](../results/450/research/proof/450.md) |
 | [Two caterpillars with one edge-cover polynomial](../results/460/README.md) | The certificate computes both edge-cover polynomials and the degree obstruction for the two seven-vertex trees. | [Lean](../results/460/research/reference/Caterpillar460.lean) · [Notes](../results/460/research/reference/460.md) |
 | [An obstruction to sorting chips on a tree](../results/472/README.md) | The explicit legal firing sequence reaches a terminal configuration and violates the root order-statistic inequality. | [Lean](../results/472/research/source/Ballot31.lean) · [Notes](../results/472/EXPOSITION.md) |
+| [A pure O-sequence that fails log-concavity](../results/487/README.md) | Three explicit degree-41 monomials give counts 172, 159 and 147. Lean proves that the middle square is smaller than the product of its neighbors and refutes the universal log-concavity claim. | [Lean](../results/487/lean/Chat487.lean) · [Notes](../results/487/research/proof.md) |
 | [When keeping the turn beats passing](../results/507/README.md) | The two-trial decision criterion gives the strict rational counterexample in the stated three-trial chain. | [Lean](../results/507/research/math/Chat507.lean) · [Notes](../results/507/research/math/Written-report.md) |
+| [A sharp third-derivative radius for quintics](../results/638/README.md) | For every complex quintic whose roots lie in the closed unit disk, Lean proves the bound for each root and exhibits a quintic that attains distance 4/3. | [Lean](../results/638/lean/Sendov638.lean) · [Notes](../results/638/research/proof.md) |
 | [Two distinct limits in Luck’s fragmentation recurrence](../results/752/README.md) | The formal recurrence has limits on the two specified doubling rays, with the stated strict separation. | [Lean](../results/752/research/evidence/Luck752.lean) · [Notes](../results/752/research/evidence/proof.md) |
 | [Extremal good slopes modulo twice an odd prime](../results/787/README.md) | The odd-prime theorem counts actual permutations using their unique parameters and determines their good slopes. | [Lean](../results/787/audit/GoodSlopes787.lean) · [Notes](../results/787/audit/report.md) |
 | [Worst-case coverage of a melded binomial bound](../results/872/README.md) | The registered coverage and sharpness theorems establish the worst-case value 19/20 in the stated binomial model. | [Lean](../results/872/audit/Audit872.lean) · [Notes](../results/872/audit/report.md) |
@@ -30,6 +32,7 @@ The scope descriptions use the archived sources and their recorded checks. Conti
 | [Two missing pegs on a triangular board](../results/909/README.md) | The certificate checks the paths and covers every unordered starting-vacancy pair on the specified board. | [Lean](../results/909/research/Bell909.lean) · [Notes](../results/909/EXPOSITION.md) |
 | [A 187-coin plan for nine mints](../results/911/README.md) | The nine-mint certificate checks that all subsets give distinct outcomes with the 187-coin design. | [Lean](../results/911/research/Mint911.lean) · [Notes](../results/911/EXPOSITION.md) |
 | [Height-two losing positions in triangular chocolate](../results/932/README.md) | The game classification and the semilinear description cover the stated even-parameter height-two losing positions. | [Lean](../results/932/research/Chocolate932.lean) · [Notes](../results/932/research/reviewed-proof.md) |
+| [Whirling ternary words](../results/934/README.md) | For every valid ternary word of length n ≥ 11 and every return time L, three times the total number of occurrences of any chosen letter over the L iterates equals nL. | [Lean](../results/934/lean/Whirl934.lean) · [Notes](../results/934/research/proof-and-sources.md) |
 | [Rolling-die cycles on a three-row board](../results/946/README.md) | The rolling-strip model proves uniqueness of the edge set from the outer rows under the registered tour hypotheses. | [Lean](../results/946/research/Die946.lean) · [Notes](../results/946/research/proof-and-sources.md) |
 | [Graceful labelings for a triangle and hexagons](../results/950/README.md) | The explicit labeling is bijective on vertices and realizes every required edge weight for the indicated windmills. | [Lean](../results/950/research/Windmill950.lean) · [Notes](../results/950/research/mathematics.md) |
 | [Missing distances for six-mark integer rulers](../results/1007/README.md) | The quantified six-mark ruler inequality and the analytic comparison yielding the improved bound are checked. | [Lean](../results/1007/audit/bundle/Gap1007.lean) · [Notes](../results/1007/audit/report.md) |
@@ -37,7 +40,9 @@ The scope descriptions use the archived sources and their recorded checks. Conti
 | [Radio labeling the cycle C₄q](../results/1047/README.md) | The radio-labeling theorem gives a feasible labeling and a matching lower bound for every q ≥ 4. | [Lean](../results/1047/research/Radio1047.lean) · [Notes](../results/1047/research/proof.md) |
 | [Odd-prime labelings of seven-sided prisms](../results/1053/README.md) | The seven-sided prism construction is a bijection. The certificate checks both families of edges and extends them by the 72-row period. | [Lean](../results/1053/research/Heptagonal.lean) · [Notes](../results/1053/EXPOSITION.md) |
 | [An eighteen-day obstruction in polyamorous scheduling](../results/1055/README.md) | The finite tree, its load and the matching-schedule counterexample through the eighteen-day horizon are formalized. | [Lean](../results/1055/audit/Math1055.lean) · [Notes](../results/1055/audit/report.md) |
+| [A fixed four-weighing limit of thirteen coins](../results/1060/README.md) | In the fixed four-weighing model with no known genuine padding coins, Lean constructs a balanced schedule for thirteen candidates and proves every decodable balanced schedule has at most thirteen. | [Lean](../results/1060/lean/FourWeighings.lean) · [Notes](../results/1060/research/math-notes.md) |
 | [Six-box partitions of the unit cube](../results/1087/README.md) | The later full project proves normalization and then six_box_sharp for partitions into six bricks. It closes the hypothesis in the earlier audit. | [Lean](../results/1087/research/evidence/SixBoxes1087-FullLean/FullSharpness.lean) · [Notes](../results/1087/audit/report.md) |
+| [A bijection between two inversion-sequence avoidance classes](../results/1107/README.md) | For every length, Lean constructs a bijection between the two avoidance classes and proves that their finite enumerations have equal size. | [Lean](../results/1107/lean/Chat1107.lean) · [Notes](../results/1107/EXPOSITION.md) |
 | [Fence ratios and their chain lower bound](../results/1109/README.md) | The global bridge identifies the polynomial with literal weak fillings for each fence and proves the adjacent ratio bound. The chain case realizes equality. | [Lean](../results/1109/research/audit/IndependentFence1109Global/GlobalBridge1109.lean) · [Notes](../results/1109/research/proof-and-sources.md) |
 | [A quantitative square-peg bound for Lipschitz graphs](../results/1127/README.md) | The module proves existence with the stated half-gap bound and the sharpness of the coefficient over the specified graph pairs. | [Lean](../results/1127/audit/SquarePeg1127.lean) · [Notes](../results/1127/audit/report.md) |
 | [No open (2,3)-knight tour on a 15-by-9 board](../results/1365/README.md) | The no_open_tour theorem proves the Hamiltonian-path obstruction for the (2,3)-knight on the 15-by-9 board. | [Lean](../results/1365/research/reviewed/Zebra1365-FullLean/ExactZebra.lean) · [Notes](../results/1365/research/proof-and-sources.md) |
@@ -50,9 +55,13 @@ The scope descriptions use the archived sources and their recorded checks. Conti
 
 | Result | What Lean checks | Evidence |
 | --- | --- | --- |
+| [The auxiliary Nim heap threshold](../results/168/README.md) | Three examples check a witness of depth four and its values at heap sizes three and four. The general sharp thresholds are stated in the source and proved in the written notes. | [Lean](../results/168/lean/AuxiliaryNim.lean) · [Notes](../results/168/research/proof-168.md) |
 | [Nonconvergence in the napkin-shunning problem](../results/202/README.md) | The recurrence from the midpoint seating model implies separated doubling subsequences and failure of the Cauchy criterion. The identification of this recurrence with the seating process is in the notes. | [Lean](../results/202/research/proof.lean) · [Notes](../results/202/research/notes.md) |
 | [Connected induced sets in regular graphs](../results/407/README.md) | The terminal graph counts, the numerical core bound and the strict gap are checked. The structural reduction to these cases is in the written argument. | [Lean](../results/407/research/certificate.lean) · [Notes](../results/407/research/proof-407.md) |
+| [Strict log-convexity of Sun’s scalar binomial sums](../results/453/README.md) | The strict inequality for all exponents m ≥ 2 implies the registered weak inequality for m ≥ 5. The proof of strict log-convexity itself is in the written notes. | [Lean](../results/453/lean/Sun453.lean) · [Notes](../results/453/research/reviewed-result.md) |
+| [Preimage counts for planar Rule 172](../results/454/README.md) | All eight L-shaped blocks satisfy the proposed preimage formula at each of n = 0, 1 and 2. The all-time formula has a written proof. | [Lean](../results/454/lean/SmallCases.lean) · [Notes](../results/454/EXPOSITION.md) |
 | [The correction term in a symmetric determinant](../results/512/README.md) | The scalar continuant calculation and determinant base case are checked. The all-size determinant expansion is given in writing. | [Lean](../results/512/research/evidence/Rotundus.lean) · [Notes](../results/512/research/evidence/original-discovery.md) |
+| [Clique matching pennies with nine players](../results/552/README.md) | Lean counts the 64 weighted threshold patterns and proves the strict comparison for either unanimous outcome. The written argument identifies those weights with probabilities in the continuous game. | [Lean](../results/552/lean/Pennies552.lean) · [Notes](../results/552/EXPOSITION.md) |
 | [A weighted voter-model counterexample](../results/593/README.md) | The embedded chain gives the two-update probability 2503/61712 and its strict comparison with 1/28. The continuous-time interpretation is supplied in writing. | [Lean](../results/593/research/Voter593.lean) · [Notes](../results/593/research/math-notes.txt) |
 | [A hypercube section that shrinks in dimension five](../results/624/README.md) | The finite-sum formula reverses the proposed inequality at offset 7/10, using the stated upper bound on the threshold. The section-volume interpretation uses the published formula. | [Lean](../results/624/research/Cube624.lean) · [Notes](../results/624/research/math-notes.txt) |
 | [Limiting covariance of random fringe-subtree counts](../results/665/README.md) | The ordered-tree calculation proves strict positivity from the covariance expression. The probabilistic limit theorem comes from the cited paper. | [Lean](../results/665/research/665.lean) · [Notes](../results/665/research/proof.md) |
@@ -61,61 +70,54 @@ The scope descriptions use the archived sources and their recorded checks. Conti
 | [Finch’s cube-shadow moment](../results/780/README.md) | The normalized sphere moment and its relation to a Gaussian expectation are checked. The geometric shadow identification and use of the published value are in the report. | [Lean](../results/780/audit/CubeShadow780.lean) · [Notes](../results/780/audit/report.md) |
 | [A sharp mean triangle-area inequality](../results/794/README.md) | The projected-law and circle calculations prove the registered inequality conditional on the geometric circle-cubic inequality. | [Lean](../results/794/audit/Audit794.lean) · [Notes](../results/794/audit/report.md) |
 | [Log-concavity of repeated stack-sorting descent counts](../results/825/README.md) | The Eulerian coefficient inequality is proved for all lengths. The transfer to actual stack-sorted counts takes a cited identity or real-rootedness result as input. | [Lean](../results/825/audit/Verify825.lean) · [Notes](../results/825/audit/report.md) |
+| [Counting integer tetrahedra at fixed diameter](../results/861/README.md) | Lean checks determinant and sign calculations, the final counting identity and the exceptional boundary value. Euclidean realization and the passage to unmarked tetrahedra are proved on paper. | [Lean](../results/861/lean/Tetrahedra861.lean) · [Notes](../results/861/EXPOSITION.md) |
 | [Welfare under envy-freeness up to one good](../results/892/README.md) | The finite matching, allocation and welfare lemmas are checked. The construction of the evidence joining the cases is written. | [Lean](../results/892/audit/bundle/Audit892.lean) · [Notes](../results/892/audit/report.md) |
 | [A limit for adaptive yes/no card guessing](../results/908/README.md) | The quantitative convergence and series estimates take the two finite game-value comparisons as hypotheses. The report proves those transfers. | [Lean](../results/908/audit/Math908.lean) · [Notes](../results/908/audit/report.md) |
 | [Distance-three packings on an eleven-row cylinder](../results/921/README.md) | For every n ≥ 4 the exact maximum is proved for the column-mask predicate. The equivalence with graph distance on the cylinder is the written bridge. | [Lean](../results/921/research/Cylinder11.lean) · [Notes](../results/921/research/proof-and-sources.md) |
 | [The largest enclosure made from 22 free pentahexes](../results/1003/README.md) | The 597-cell construction and finite sector minima are certified. The upper bound uses the geometric reduction documented in the audit. | [Lean](../results/1003/audit/bundle/Pentahex597.lean) · [Notes](../results/1003/audit/report.md) |
 | [Tree shapes minimizing compact coalescent histories](../results/1056/README.md) | The profile calculations, finite cases and conditional global implication are checked. The all-size structural argument is written. | [Lean](../results/1056/audit/bundle/Coalescent1056.lean) · [Notes](../results/1056/audit/report.md) |
 | [Maximum pile heights in Floridian solitaire](../results/1063/README.md) | The four-move theorem restricts the largest pile under explicit local hypotheses. The argument extending it across a periodic orbit is written. | [Lean](../results/1063/research/Floridian1063.lean) · [Notes](../results/1063/EXPOSITION.md) |
+| [An obstruction to folding a Ferrers diagram onto a cube](../results/1117/README.md) | In the discrete grid model, covering all six cube faces forces width and height at least four and excludes the cell three positions from each bound. A later independent review reports both directions for a continuous cube-surface blueprint. The physical folding step invokes a published theorem. | [Lean](../results/1117/lean/FerrersCube.lean) · [Notes](../results/1117/EXPOSITION.md) |
 | [Degree-eight extremal triangle counts](../results/1354/README.md) | The published Examples module checks orders 17, 26 and 35 and the arithmetic obstruction. The archived report describes additional structural modules. | [Lean](../results/1354/research/Examples.lean) · [Notes](../results/1354/research/verification.md) |
-| [An upper bound for peaceable queens on odd tori](../results/1499/README.md) | The published arithmetic module checks the parity rule and numerical comparison used in the odd-torus bound. | [Lean](../results/1499/research/Arithmetic.lean) · [Notes](../results/1499/research/PROOF.md) |
+| [An upper bound for peaceable queens on odd tori](../results/1499/README.md) | The published arithmetic module checks the parity rule and numerical comparison used in the odd-torus bound. A separate independent Lean 4.19 review reports an end-to-end check in the odd toroidal board model. The public file covers the arithmetic component. | [Lean](../results/1499/research/Arithmetic.lean) · [Notes](../results/1499/research/PROOF.md) |
 | [Wild numbers for complete graphs on 13 and 14 vertices](../results/wild-number/README.md) | The nine-point matching certificate and lifting lemmas compile. The passage from every minimum coloring of K₁₃ and K₁₄ to the finite criterion is written. | [Lean](../lean/november-2026/NinePoint.lean) · [Notes](../lean/november-2026/WILD_PROOF.md) |
 | [Denominators of circular chromatic indices](../results/circular-edge-coloring/README.md) | The repeated-cycle construction certifies the exact circular ratio for q > 2. A separate finite check covers the restricted search considered for simple graphs. | [Lean](../lean/november-2026/Circular.lean) · [Notes](../lean/november-2026/ORIGINAL_RESULTS.md) |
 | [Balance constants of ladder-poset extensions](../results/ladder-posets/README.md) | The modules compute the one- and two-point census and witness counts. The interpretation of the exhaustive enumeration as extensions of the fixed ladder is given in the accompanying argument. | [Lean](../lean/november-2026/LadderCensus.lean) · [Notes](../lean/november-2026/ORIGINAL_RESULTS.md) |
 
 ## No public formalization
 
-- [Avalanche homology on a directed path](../results/64/README.md)
-- [Real zeros of a Fibonacci-word generating function](../results/156/README.md)
-- [The auxiliary Nim heap threshold](../results/168/README.md)
-- [Which colored partitions occur on a grid frontier?](../results/178/README.md)
-- [Small maximal packings of six-by-three rectangles](../results/312/README.md)
-- [Strict log-convexity of Sun’s scalar binomial sums](../results/453/README.md)
-- [Preimage counts for planar Rule 172](../results/454/README.md)
-- [A pure O-sequence that fails log-concavity](../results/487/README.md)
-- [Clique matching pennies with nine players](../results/552/README.md)
-- [A sharp third-derivative radius for quintics](../results/638/README.md)
-- [A rectangle classification for ordinary Young diagrams](../results/659/README.md)
-- [The sharp Ptolemy constant for ellipses](../results/797/README.md)
-- [Log-concavity of a noncentral chi radius distribution](../results/822/README.md)
-- [A one-to-two ratio of Banzhaf voting powers](../results/851/README.md)
-- [Counting integer tetrahedra at fixed diameter](../results/861/README.md)
-- [Whirling ternary words](../results/934/README.md)
-- [Universal words with three windows omitted](../results/1011/README.md)
-- [A fixed four-weighing limit of thirteen coins](../results/1060/README.md)
-- [A bijection between two inversion-sequence avoidance classes](../results/1107/README.md)
-- [An obstruction to folding a Ferrers diagram onto a cube](../results/1117/README.md)
-- [Broadcast domination on a path of four-cell rings](../results/1118/README.md)
-- [A hole in a determinantal range](../results/1128/README.md)
-- [Arithmetic progressions in the backward orbit of one](../results/1178/README.md)
-- [Square classes in a rational Diophantine construction](../results/1180/README.md)
-- [A fixed-witness obstruction for a seventh surround](../results/1181/README.md)
-- [A saturated 25-vertex core in a Ramsey graph](../results/1183/README.md)
-- [A conditional 7n/4 bound for no-three-in-line sets](../results/1185/README.md)
-- [Finite-residue rules for inverse Collatz paths](../results/1186/README.md)
-- [A spectral restriction for subgraphs of a cube](../results/1189/README.md)
-- [A tetrahedron-free link-template bound](../results/1190/README.md)
-- [A flag-counting interpretation for q-hit numbers](../results/1282/README.md)
-- [A planar fractional path-packing optimum of 26/3](../results/1342/README.md)
-- [Random Chomp on Ferrers boards](../results/1348/README.md)
-- [A dip in the counts of maximal matchings](../results/1381/README.md)
-- [A forty-four-letter counterexample for balanced words](../results/1384/README.md)
-- [A sparse maximal packing of straight trominoes](../results/1464/README.md)
-- [Orbit totals in shifted circular fences](../results/1471/README.md)
-- [Quiet configurations of triangular Lights Out](../results/1487/README.md)
-- [A binary counterexample to a multiplicity bound](../results/1493/README.md)
-- [Four-rainbow domination on cylindrical graphs](../results/1497/README.md)
-- [The Wiener index with four cut vertices](../results/1498/README.md)
-- [Nine fixed weighings for an alternating coin](../results/1501/README.md)
-- [Extending partial transversals in prime cyclic tables](../results/1502/README.md)
-- [Word representation of four-row bishop graphs](../results/1503/README.md)
+| Result | Archive record |
+| --- | --- |
+| [64. Avalanche homology on a directed path](../results/64/README.md) | No Lean proof or successful run was located in the available material. |
+| [156. Real zeros of a Fibonacci-word generating function](../results/156/README.md) | The original report gives a Lean specification and explicitly records that the checker was never run. |
+| [178. Which colored partitions occur on a grid frontier?](../results/178/README.md) | The discovery report records a type-checked all-height statement and a helper lemma. The all-height construction is proved in the written argument. |
+| [312. Small maximal packings of six-by-three rectangles](../results/312/README.md) | The discovery report records a Lean proof that six is the exact minimum for the stated rectangle packing. |
+| [659. A rectangle classification for ordinary Young diagrams](../results/659/README.md) | The discovery report records Lean checks of the pointwise corner identity and its finite sum. The full equivalence has a written proof. |
+| [797. The sharp Ptolemy constant for ellipses](../results/797/README.md) | The discovery report records Lean checks of the axis-endpoint equality and a rational tangent inequality. The general geometric bound is proved in the written argument. |
+| [822. Log-concavity of a noncentral chi radius distribution](../results/822/README.md) | The discovery notes give a Lean specification. A subsequent audit reports log-concavity for the Poisson–gamma series. Its identification with the Marcum integral uses the published formula. |
+| [851. A one-to-two ratio of Banzhaf voting powers](../results/851/README.md) | The discovery report records Lean checks of incidence counts for seven starting rules, five extension graphs and the associated arithmetic. The arbitrary-size extension is proved on paper. |
+| [1011. Universal words with three windows omitted](../results/1011/README.md) | The archived source defines the all-length goal. The discovery report records successful elaboration of the specification only. |
+| [1118. Broadcast domination on a path of four-cell rings](../results/1118/README.md) | An independent Lean 4.19 review reports both exact optimum formulas for lengths m ≥ 100 congruent to 0 or 4 modulo 6, including the layouts and the lower bound. |
+| [1128. A hole in a determinantal range](../results/1128/README.md) | The discovery report records Lean checks of four diagonal products, the rotation identity and the barycentric equality. The topological theorem has a written proof. |
+| [1178. Arithmetic progressions in the backward orbit of one](../results/1178/README.md) | No Lean proof or successful run was located in the available material. |
+| [1180. Square classes in a rational Diophantine construction](../results/1180/README.md) | No Lean proof or successful run was located in the available material. |
+| [1181. A fixed-witness obstruction for a seventh surround](../results/1181/README.md) | No Lean proof or successful run was located in the available material. |
+| [1183. A saturated 25-vertex core in a Ramsey graph](../results/1183/README.md) | The discovery report links a Lean witness for the final two-mask obstruction. It records that the arithmetic was run in Python and that Lean was unavailable. |
+| [1185. A conditional 7n/4 bound for no-three-in-line sets](../results/1185/README.md) | No Lean proof or successful run was located in the available material. |
+| [1186. Finite-residue rules for inverse Collatz paths](../results/1186/README.md) | No Lean proof or successful run was located in the available material. |
+| [1189. A spectral restriction for subgraphs of a cube](../results/1189/README.md) | No Lean proof or successful run was located in the available material. |
+| [1190. A tetrahedron-free link-template bound](../results/1190/README.md) | The written argument cites the original authors’ Lean factor table. No Lean proof of this entry’s strengthened bound was located. |
+| [1282. A flag-counting interpretation for q-hit numbers](../results/1282/README.md) | An independent replay report records the pointwise inequality for the rectangular transform on every board. The interpretation as a count of decorated flags is supplied on paper. |
+| [1342. A planar fractional path-packing optimum of 26/3](../results/1342/README.md) | An independent replay report records a proof of attainment of 26/3, the upper bound for every feasible rational weighting and the non-dyadic optimum. |
+| [1348. Random Chomp on Ferrers boards](../results/1348/README.md) | An independent Lean 4.19 replay reports parity and quantitative bounds for the uniform-move recurrence on Ferrers boards. |
+| [1381. A dip in the counts of maximal matchings](../results/1381/README.md) | The discovery report records a Lean 4.19 proof of the graph counts and the failure of unimodality for maximal matchings. |
+| [1384. A forty-four-letter counterexample for balanced words](../results/1384/README.md) | The discovery report records a Lean disproof using a balanced 44-letter word. Both cuts have maximum scattered-palindrome length 20. |
+| [1464. A sparse maximal packing of straight trominoes](../results/1464/README.md) | An independent replay report records maximality on the integer lattice and limiting density 16/27 for the periodic packing. |
+| [1471. Orbit totals in shifted circular fences](../results/1471/README.md) | A Lean 4.36 replay report records the complete cycles and statistics for the six-element counterexample. The interpretation as abstract rowmotion is supplied on paper. |
+| [1487. Quiet configurations of triangular Lights Out](../results/1487/README.md) | The proof notes record Lean checks of finite-move and polynomial identities, including the cubic remainder and dyadic divisibility. |
+| [1493. A binary counterexample to a multiplicity bound](../results/1493/README.md) | The discovery report records a Lean 4.36 proof that the explicit binary word refutes the multiplicity bound. |
+| [1497. Four-rainbow domination on cylindrical graphs](../results/1497/README.md) | The discovery report records Lean proofs of the lower bound and the matching construction for every cylinder length m ≥ 3. |
+| [1498. The Wiener index with four cut vertices](../results/1498/README.md) | The proof notes record Lean checks of the finite comparisons and large-order arithmetic. The reduction from general graphs is proved on paper. |
+| [1501. Nine fixed weighings for an alternating coin](../results/1501/README.md) | The archived notes report Lean checks of both the upper bound of 326 and an attaining schedule for nine fixed weighings. |
+| [1502. Extending partial transversals in prime cyclic tables](../results/1502/README.md) | The discovery report records Lean checks of the missing-label identity, endpoint inequalities and Fourier bound giving the cutoff at 71. The small primes were checked separately. |
+| [1503. Word representation of four-row bishop graphs](../results/1503/README.md) | The proof notes report an independent Lean 4.19 check of the exact construction and minimality for four-row boards with at least four columns. |

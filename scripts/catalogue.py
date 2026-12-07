@@ -72,18 +72,24 @@ def lean_report(records):
              "| Lean status | Entries | Scope |", "| --- | ---: | --- |",
              f"| ✅ Formalized stated result | {counts['full']} | The public Lean source covers the stated result in its specified model. |",
              f"| 🟡 Partial formalization | {counts['partial']} | Lean covers a component, a conditional implication or a restricted case. |",
-             f"| ⬜ No public formalization | {counts['none']} | This archive contains no Lean source for the entry. |", "",
-             "The scope descriptions use the archived sources and their recorded checks. "
-             "Continuous integration separately rebuilds the [33-module November project](verification.md#rebuild-the-november-lean-project).", ""]
+             f"| ⬜ No public formalization | {counts['none']} | The catalogue has no replayable Lean proof for this entry. Some notes contain a specification or report an earlier check. |", "",
+             "Continuous integration rebuilds the [recovered Lean proofs](verification.md#replay-the-recovered-proofs) "
+             "and the [33-module November project](verification.md#rebuild-the-november-lean-project). "
+             "Archive notes below describe earlier reports whose proof files are unavailable here.", ""]
     for status in LABEL:
         lines += ["## " + LABEL[status], ""]
         if status == "none":
-            lines.extend(f"- [{r['title']}](../{r['path']})" for r in records if r["lean_status"] == status)
+            lines += ["| Result | Archive record |", "| --- | --- |"]
+            for r in records:
+                if r["lean_status"] == status:
+                    note = r.get("lean_archive_note", "No Lean proof or successful run was located in the available material.")
+                    lines.append(f"| [{r['id']}. {r['title']}](../{r['path']}) | {note} |")
         else:
             lines += ["| Result | What Lean checks | Evidence |", "| --- | --- | --- |"]
             for r in records:
                 if r["lean_status"] == status:
-                    lines.append(f"| [{r['title']}](../{r['path']}) | {r['lean_scope']} | "
+                    scope = " ".join(filter(None, [r["lean_scope"], r.get("lean_archive_note")]))
+                    lines.append(f"| [{r['title']}](../{r['path']}) | {scope} | "
                                  f"[Lean](../{r['lean_evidence']}) · [Notes](../{r['reading']}) |")
         lines.append("")
     return "\n".join(lines)

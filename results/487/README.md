@@ -9,6 +9,12 @@ Open Math 487 · Combinatorics
 - [Mathematical notes](research/proof.md)
 - [All research files](research)
 
+## Lean source
+
+Three explicit degree-41 monomials give counts 172, 159 and 147. Lean proves that the middle square is smaller than the product of its neighbors and refutes the universal log-concavity claim.
+
+- [Chat487.lean](lean/Chat487.lean)
+
 ## References
 
 - [arXiv 2210.09447](https://arxiv.org/pdf/2210.09447#page=9)

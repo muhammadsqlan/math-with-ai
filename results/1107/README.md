@@ -8,6 +8,12 @@ Open Math 1107 · Combinatorics
 
 - [Mathematical exposition](EXPOSITION.md)
 
+## Lean source
+
+For every length, Lean constructs a bijection between the two avoidance classes and proves that their finite enumerations have equal size.
+
+- [Chat1107.lean](lean/Chat1107.lean)
+
 ## References
 
 - [DOI 10.15672/hujms.1785478](https://doi.org/10.15672/hujms.1785478)

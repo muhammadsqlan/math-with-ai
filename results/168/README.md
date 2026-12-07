@@ -9,6 +9,12 @@ Open Math 168 · Games
 - [Mathematical notes](research/proof-168.md)
 - [All research files](research)
 
+## Lean source
+
+Three examples check a witness of depth four and its values at heap sizes three and four. The general sharp thresholds are stated in the source and proved in the written notes.
+
+- [AuxiliaryNim.lean](lean/AuxiliaryNim.lean)
+
 ## References
 
 - [math.colgate.edu · ug4.pdf](https://math.colgate.edu/~integers/ug4/ug4.pdf#page=18)

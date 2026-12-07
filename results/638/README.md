@@ -9,6 +9,12 @@ Open Math 638 · Algebra and number theory
 - [Mathematical notes](research/proof.md)
 - [All research files](research)
 
+## Lean source
+
+For every complex quintic whose roots lie in the closed unit disk, Lean proves the bound for each root and exhibits a quintic that attains distance 4/3.
+
+- [Sendov638.lean](lean/Sendov638.lean)
+
 ## References
 
 - [math.bas.bg · 2002-283-304.pdf](https://www.math.bas.bg/serdica/2002/2002-283-304.pdf#page=18)

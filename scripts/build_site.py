@@ -207,6 +207,8 @@ class CatalogueSite:
             status = f'<p class="article-meta">{self.status(r)}{link(self.url("docs/lean-status/"), "Exact checked scope")}</p>'
             if "lean_scope" in r:
                 status += f'<details class="scope-details"><summary>What Lean checks</summary><p>{escape(r["lean_scope"])} {link(github(r["lean_evidence"]), "Lean source")}</p></details>'
+            if "lean_archive_note" in r:
+                status += f'<details class="scope-details"><summary>Archive record</summary><p>{escape(r["lean_archive_note"])}</p></details>'
             navlinks = [(result, "Result overview"), (result + "proof/", reading_label(r))]
             if "lean_evidence" in r:
                 navlinks.append((github(r["lean_evidence"]), "Lean source"))
@@ -237,7 +239,7 @@ class CatalogueSite:
         statuses = "".join(f'<option value="{key}">{label}</option>' for key, label in LABEL.items())
         counts, total = Counter(r["lean_status"] for r in self.records), len(rows)
         content = f'''<section class="intro" aria-labelledby="collection-title"><h1 id="collection-title" class="intro-title">{NAME}</h1>
-<p class="intro-description">{INTRO}</p><p class="intro-meta">{total} research entries · {counts["full"]} stated results formalized in Lean · {counts["partial"]} partial formalizations · {counts["none"]} without Lean source</p></section>
+<p class="intro-description">{INTRO}</p><p class="intro-meta">{total} research entries · {counts["full"]} stated results formalized in Lean · {counts["partial"]} partial formalizations · {counts["none"]} without a public Lean proof</p></section>
 <section class="catalogue" aria-label="Research catalogue"><form class="catalogue-tools" role="search" method="get" action="{self.url()}">
 <div class="search-field"><label for="search">Search results</label><input type="search" id="search" name="q" placeholder="Problem, author, or OEIS number" autocomplete="off" aria-controls="result-list"></div>
 <div class="filter-field"><label for="category">Subject</label><select id="category" name="category"><option value="">All subjects</option>{options}</select></div>

@@ -28,6 +28,25 @@ The command checks every catalog path, verifies the original source hashes in th
 | [1464](../results/1464/research/source/proof.py) | Periodicity, maximality and density of the straight-tromino packing |
 | [1499](../results/1499/research/verify.py) | The archived examples and rational comparisons for the odd-torus bound |
 
+## Replay the recovered proofs
+
+Eleven entries have proof code recovered from the original mathematical notes and archived research chats. Five prove the stated result and six prove a component or a finite case. The [Lean report](lean-status.md) gives the scope of each. The [replay manifest](../lean/recovered.json) records the toolchain, source digest and named declarations.
+
+With Lean 4.36.0 on the path, run this command from the repository root to replay ten entries.
+
+```sh
+python3 -B scripts/replay_recovered.py --version 4.36.0 --output "$(mktemp -d)"
+```
+
+The quintic radius theorem uses Lean 4.19.0 and [mathlib at its v4.19.0 revision](https://github.com/leanprover-community/mathlib4/tree/c44e0c8ee63ca166450922a373c7409c5d26b00b). Set `archive` to the absolute path of this repository and run these commands in that mathlib checkout.
+
+```sh
+lake exe cache get Mathlib/Analysis/Complex/Polynomial/Basic.lean Mathlib/Tactic/ComputeDegree.lean
+lake env python3 -B "$archive/scripts/replay_recovered.py" --version 4.19.0 --output "$(mktemp -d)"
+```
+
+The replay verifies each source digest, compiles the file and inspects the axioms of each named declaration. For #168 the original source uses three anonymous examples, which Lean checks during compilation. For #454 the original source defines the model and a new companion file repeats the 24 finite checks described in the research notes. [GitHub Actions replays](https://github.com/muhammadsqlan/math-with-ai/actions/workflows/recovered-lean.yml)
+
 ## Rebuild the November Lean project
 
 The pinned project uses Lean 4.24.0 and its standard library. The original build receipt records each module and its digest. Some finite decisions use Lean’s native compiler. To reproduce the build with that toolchain installed, run

@@ -10,6 +10,12 @@ Open Math 1060 · Games
 - [sources.txt](research/sources.txt)
 - [All research files](research)
 
+## Lean source
+
+In the fixed four-weighing model with no known genuine padding coins, Lean constructs a balanced schedule for thirteen candidates and proves every decodable balanced schedule has at most thirteen.
+
+- [FourWeighings.lean](lean/FourWeighings.lean)
+
 ## References
 
 - [DOI 10.2478/rmm-2025-0005](https://doi.org/10.2478/rmm-2025-0005)
