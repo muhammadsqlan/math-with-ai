@@ -8,7 +8,8 @@
     "reading": "results/64/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "156",
@@ -19,7 +20,8 @@
     "reading": "results/156/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "168",
@@ -30,7 +32,8 @@
     "reading": "results/168/research/proof-168.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "178",
@@ -41,7 +44,8 @@
     "reading": "results/178/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "202",
@@ -54,7 +58,10 @@
     "lean_files": [
       "results/202/research/proof.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The recurrence from the midpoint seating model implies separated doubling subsequences and failure of the Cauchy criterion. The identification of this recurrence with the seating process is in the notes.",
+    "lean_evidence": "results/202/research/proof.lean"
   },
   {
     "id": "266",
@@ -68,7 +75,10 @@
       "results/266/research/GapTwoCatalan266.lean",
       "results/266/research/GapTwoCatalan266Full.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The gap-two and gap-three inequalities hold with the stated endpoint coprimality assumptions. The full module proves the polynomial formulation.",
+    "lean_evidence": "results/266/research/GapTwoCatalan266Full.lean"
   },
   {
     "id": "308",
@@ -81,7 +91,10 @@
     "lean_files": [
       "results/308/research/PetersenFour308.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The construction gives seven induced matchings in P(n,4) for every n ≥ 9.",
+    "lean_evidence": "results/308/research/PetersenFour308.lean"
   },
   {
     "id": "312",
@@ -92,7 +105,8 @@
     "reading": "results/312/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "386",
@@ -107,7 +121,10 @@
       "results/386/research/proof/ConnectedSubtraction386.lean",
       "results/386/research/proof/finite-386.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The connected-subset move classification gives the Grundy sequences and their least eventual periods before and after attachment.",
+    "lean_evidence": "results/386/audit/bundle/ConnectedSubtraction386.lean"
   },
   {
     "id": "407",
@@ -120,7 +137,10 @@
     "lean_files": [
       "results/407/research/certificate.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The terminal graph counts, the numerical core bound and the strict gap are checked. The structural reduction to these cases is in the written argument.",
+    "lean_evidence": "results/407/research/certificate.lean"
   },
   {
     "id": "443",
@@ -133,7 +153,10 @@
     "lean_files": [
       "results/443/research/reference/443.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "Exhaustion of the six-card permutations gives the four witness counts and the failure of the equivalence.",
+    "lean_evidence": "results/443/research/reference/443.lean"
   },
   {
     "id": "450",
@@ -146,7 +169,10 @@
     "lean_files": [
       "results/450/research/proof/450.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The tree involution exchanges the two pattern predicates and restricts to a bijection of the avoidance classes.",
+    "lean_evidence": "results/450/research/proof/450.lean"
   },
   {
     "id": "453",
@@ -157,7 +183,8 @@
     "reading": "results/453/research/reviewed-result.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "454",
@@ -168,7 +195,8 @@
     "reading": "results/454/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "460",
@@ -181,7 +209,10 @@
     "lean_files": [
       "results/460/research/reference/Caterpillar460.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The certificate computes both edge-cover polynomials and the degree obstruction for the two seven-vertex trees.",
+    "lean_evidence": "results/460/research/reference/Caterpillar460.lean"
   },
   {
     "id": "472",
@@ -194,7 +225,10 @@
     "lean_files": [
       "results/472/research/source/Ballot31.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The explicit legal firing sequence reaches a terminal configuration and violates the root order-statistic inequality.",
+    "lean_evidence": "results/472/research/source/Ballot31.lean"
   },
   {
     "id": "487",
@@ -205,7 +239,8 @@
     "reading": "results/487/research/proof.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "507",
@@ -218,7 +253,10 @@
     "lean_files": [
       "results/507/research/math/Chat507.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The two-trial decision criterion gives the strict rational counterexample in the stated three-trial chain.",
+    "lean_evidence": "results/507/research/math/Chat507.lean"
   },
   {
     "id": "512",
@@ -231,7 +269,10 @@
     "lean_files": [
       "results/512/research/evidence/Rotundus.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The scalar continuant calculation and determinant base case are checked. The all-size determinant expansion is given in writing.",
+    "lean_evidence": "results/512/research/evidence/Rotundus.lean"
   },
   {
     "id": "552",
@@ -242,7 +283,8 @@
     "reading": "results/552/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "593",
@@ -257,7 +299,10 @@
     ],
     "checks": [
       "results/593/research/check_math.py"
-    ]
+    ],
+    "lean_status": "partial",
+    "lean_scope": "The embedded chain gives the two-update probability 2503/61712 and its strict comparison with 1/28. The continuous-time interpretation is supplied in writing.",
+    "lean_evidence": "results/593/research/Voter593.lean"
   },
   {
     "id": "624",
@@ -270,7 +315,10 @@
     "lean_files": [
       "results/624/research/Cube624.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The finite-sum formula reverses the proposed inequality at offset 7/10, using the stated upper bound on the threshold. The section-volume interpretation uses the published formula.",
+    "lean_evidence": "results/624/research/Cube624.lean"
   },
   {
     "id": "638",
@@ -281,7 +329,8 @@
     "reading": "results/638/research/proof.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "659",
@@ -292,7 +341,8 @@
     "reading": "results/659/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "665",
@@ -305,7 +355,10 @@
     "lean_files": [
       "results/665/research/665.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The ordered-tree calculation proves strict positivity from the covariance expression. The probabilistic limit theorem comes from the cited paper.",
+    "lean_evidence": "results/665/research/665.lean"
   },
   {
     "id": "688",
@@ -318,7 +371,10 @@
     "lean_files": [
       "results/688/research/Colless688.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The least-symmetry formula, its attainment and the rooted-isomorphism test are checked. The enumeration of the three attaining shapes is in the written classification.",
+    "lean_evidence": "results/688/research/Colless688.lean"
   },
   {
     "id": "697",
@@ -331,7 +387,10 @@
     "lean_files": [
       "results/697/research/proof/Penney697.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The nonexistence of matched finite partitions is proved for sums of word weights. The note identifies these weights with Bernoulli cylinder probabilities.",
+    "lean_evidence": "results/697/research/proof/Penney697.lean"
   },
   {
     "id": "752",
@@ -344,7 +403,10 @@
     "lean_files": [
       "results/752/research/evidence/Luck752.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The formal recurrence has limits on the two specified doubling rays, with the stated strict separation.",
+    "lean_evidence": "results/752/research/evidence/Luck752.lean"
   },
   {
     "id": "780",
@@ -357,7 +419,10 @@
     "lean_files": [
       "results/780/audit/CubeShadow780.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The normalized sphere moment and its relation to a Gaussian expectation are checked. The geometric shadow identification and use of the published value are in the report.",
+    "lean_evidence": "results/780/audit/CubeShadow780.lean"
   },
   {
     "id": "787",
@@ -370,7 +435,10 @@
     "lean_files": [
       "results/787/audit/GoodSlopes787.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The odd-prime theorem counts actual permutations using their unique parameters and determines their good slopes.",
+    "lean_evidence": "results/787/audit/GoodSlopes787.lean"
   },
   {
     "id": "794",
@@ -383,7 +451,10 @@
     "lean_files": [
       "results/794/audit/Audit794.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The projected-law and circle calculations prove the registered inequality conditional on the geometric circle-cubic inequality.",
+    "lean_evidence": "results/794/audit/Audit794.lean"
   },
   {
     "id": "797",
@@ -394,7 +465,8 @@
     "reading": "results/797/research/proof-and-sources.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "822",
@@ -405,7 +477,8 @@
     "reading": "results/822/research/proof-and-sources.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "825",
@@ -419,7 +492,10 @@
       "results/825/audit/Verify825.lean",
       "results/825/audit/bundle/Verify825.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The Eulerian coefficient inequality is proved for all lengths. The transfer to actual stack-sorted counts takes a cited identity or real-rootedness result as input.",
+    "lean_evidence": "results/825/audit/Verify825.lean"
   },
   {
     "id": "851",
@@ -430,7 +506,8 @@
     "reading": "results/851/research/proof.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "861",
@@ -441,7 +518,8 @@
     "reading": "results/861/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "872",
@@ -455,7 +533,10 @@
       "results/872/audit/Audit872.lean",
       "results/872/audit/bundle/Audit872.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The registered coverage and sharpness theorems establish the worst-case value 19/20 in the stated binomial model.",
+    "lean_evidence": "results/872/audit/Audit872.lean"
   },
   {
     "id": "892",
@@ -468,7 +549,10 @@
     "lean_files": [
       "results/892/audit/bundle/Audit892.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The finite matching, allocation and welfare lemmas are checked. The construction of the evidence joining the cases is written.",
+    "lean_evidence": "results/892/audit/bundle/Audit892.lean"
   },
   {
     "id": "898",
@@ -482,7 +566,10 @@
       "results/898/audit/Parity898.lean",
       "results/898/audit/bundle/Parity898.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "For binary words the formal classification covers every finite defect bound, including the registered bound of one.",
+    "lean_evidence": "results/898/audit/Parity898.lean"
   },
   {
     "id": "906",
@@ -495,7 +582,10 @@
     "lean_files": [
       "results/906/research/ActualTernary27.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The exact terminal maximum theorem proves the upper bound of seven and gives a reachable terminal word attaining it.",
+    "lean_evidence": "results/906/research/ActualTernary27.lean"
   },
   {
     "id": "908",
@@ -508,7 +598,10 @@
     "lean_files": [
       "results/908/audit/Math908.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The quantitative convergence and series estimates take the two finite game-value comparisons as hypotheses. The report proves those transfers.",
+    "lean_evidence": "results/908/audit/Math908.lean"
   },
   {
     "id": "909",
@@ -521,7 +614,10 @@
     "lean_files": [
       "results/909/research/Bell909.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The certificate checks the paths and covers every unordered starting-vacancy pair on the specified board.",
+    "lean_evidence": "results/909/research/Bell909.lean"
   },
   {
     "id": "911",
@@ -534,7 +630,10 @@
     "lean_files": [
       "results/911/research/Mint911.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The nine-mint certificate checks that all subsets give distinct outcomes with the 187-coin design.",
+    "lean_evidence": "results/911/research/Mint911.lean"
   },
   {
     "id": "921",
@@ -547,7 +646,10 @@
     "lean_files": [
       "results/921/research/Cylinder11.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "For every n ≥ 4 the exact maximum is proved for the column-mask predicate. The equivalence with graph distance on the cylinder is the written bridge.",
+    "lean_evidence": "results/921/research/Cylinder11.lean"
   },
   {
     "id": "932",
@@ -560,7 +662,10 @@
     "lean_files": [
       "results/932/research/Chocolate932.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The game classification and the semilinear description cover the stated even-parameter height-two losing positions.",
+    "lean_evidence": "results/932/research/Chocolate932.lean"
   },
   {
     "id": "934",
@@ -571,7 +676,8 @@
     "reading": "results/934/research/proof-and-sources.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "946",
@@ -584,7 +690,10 @@
     "lean_files": [
       "results/946/research/Die946.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The rolling-strip model proves uniqueness of the edge set from the outer rows under the registered tour hypotheses.",
+    "lean_evidence": "results/946/research/Die946.lean"
   },
   {
     "id": "950",
@@ -597,7 +706,10 @@
     "lean_files": [
       "results/950/research/Windmill950.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The explicit labeling is bijective on vertices and realizes every required edge weight for the indicated windmills.",
+    "lean_evidence": "results/950/research/Windmill950.lean"
   },
   {
     "id": "1003",
@@ -611,7 +723,10 @@
       "results/1003/audit/bundle/Pentahex597.lean",
       "results/1003/research/SectorMinima.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The 597-cell construction and finite sector minima are certified. The upper bound uses the geometric reduction documented in the audit.",
+    "lean_evidence": "results/1003/audit/bundle/Pentahex597.lean"
   },
   {
     "id": "1007",
@@ -627,7 +742,10 @@
       "results/1007/research/proof/reviewed-evidence/Gap1007.lean",
       "results/1007/research/proof/reviewed-evidence/OriginalComparisons.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The quantified six-mark ruler inequality and the analytic comparison yielding the improved bound are checked.",
+    "lean_evidence": "results/1007/audit/bundle/Gap1007.lean"
   },
   {
     "id": "1011",
@@ -638,7 +756,8 @@
     "reading": "results/1011/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1030",
@@ -651,7 +770,10 @@
     "lean_files": [
       "results/1030/audit/HeightThree.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "For each proposed number of spares the height-three theorem produces a balanced starting arrangement that cannot be sorted.",
+    "lean_evidence": "results/1030/audit/HeightThree.lean"
   },
   {
     "id": "1047",
@@ -664,7 +786,10 @@
     "lean_files": [
       "results/1047/research/Radio1047.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The radio-labeling theorem gives a feasible labeling and a matching lower bound for every q ≥ 4.",
+    "lean_evidence": "results/1047/research/Radio1047.lean"
   },
   {
     "id": "1053",
@@ -677,7 +802,10 @@
     "lean_files": [
       "results/1053/research/Heptagonal.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The seven-sided prism construction is a bijection. The certificate checks both families of edges and extends them by the 72-row period.",
+    "lean_evidence": "results/1053/research/Heptagonal.lean"
   },
   {
     "id": "1055",
@@ -690,7 +818,10 @@
     "lean_files": [
       "results/1055/audit/Math1055.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The finite tree, its load and the matching-schedule counterexample through the eighteen-day horizon are formalized.",
+    "lean_evidence": "results/1055/audit/Math1055.lean"
   },
   {
     "id": "1056",
@@ -704,7 +835,10 @@
       "results/1056/audit/bundle/Coalescent1056.lean",
       "results/1056/research/Coalescent1056-audit/Coalescent1056.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The profile calculations, finite cases and conditional global implication are checked. The all-size structural argument is written.",
+    "lean_evidence": "results/1056/audit/bundle/Coalescent1056.lean"
   },
   {
     "id": "1060",
@@ -715,7 +849,8 @@
     "reading": "results/1060/research/math-notes.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1063",
@@ -728,7 +863,10 @@
     "lean_files": [
       "results/1063/research/Floridian1063.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The four-move theorem restricts the largest pile under explicit local hypotheses. The argument extending it across a periodic orbit is written.",
+    "lean_evidence": "results/1063/research/Floridian1063.lean"
   },
   {
     "id": "1087",
@@ -750,7 +888,10 @@
       "results/1087/research/evidence/SixBoxes1087-FullLean/RelabelCorners.lean",
       "results/1087/research/evidence/SixBoxes1087-FullLean/SixBoxes1087.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The later full project proves normalization and then six_box_sharp for partitions into six bricks. It closes the hypothesis in the earlier audit.",
+    "lean_evidence": "results/1087/research/evidence/SixBoxes1087-FullLean/FullSharpness.lean"
   },
   {
     "id": "1107",
@@ -761,7 +902,8 @@
     "reading": "results/1107/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1109",
@@ -786,7 +928,10 @@
       "results/1109/research/audit/IndependentFence1109Global/WeakTransfer1109.lean",
       "results/1109/research/audit/lowerLinearFactor.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The global bridge identifies the polynomial with literal weak fillings for each fence and proves the adjacent ratio bound. The chain case realizes equality.",
+    "lean_evidence": "results/1109/research/audit/IndependentFence1109Global/GlobalBridge1109.lean"
   },
   {
     "id": "1117",
@@ -799,7 +944,8 @@
     "lean_files": [],
     "checks": [
       "results/1117/research/math_check.py"
-    ]
+    ],
+    "lean_status": "none"
   },
   {
     "id": "1118",
@@ -810,7 +956,8 @@
     "reading": "results/1118/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1127",
@@ -824,7 +971,10 @@
       "results/1127/audit/SquarePeg1127.lean",
       "results/1127/research/source/proof/SquarePeg1127.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The module proves existence with the stated half-gap bound and the sharpness of the coefficient over the specified graph pairs.",
+    "lean_evidence": "results/1127/audit/SquarePeg1127.lean"
   },
   {
     "id": "1128",
@@ -835,7 +985,8 @@
     "reading": "results/1128/research/proof.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1178",
@@ -846,7 +997,8 @@
     "reading": "results/1178/research/Proof-and-sources.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1180",
@@ -857,7 +1009,8 @@
     "reading": "results/1180/research/proof-notes.txt",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1181",
@@ -868,7 +1021,8 @@
     "reading": "results/1181/research/interface-certificate.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1183",
@@ -879,7 +1033,8 @@
     "reading": "results/1183/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1185",
@@ -890,7 +1045,8 @@
     "reading": "results/1185/research/proof-and-sources.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1186",
@@ -901,7 +1057,8 @@
     "reading": "results/1186/research/proof-and-sources.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1189",
@@ -912,7 +1069,8 @@
     "reading": "results/1189/research/Proof.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1190",
@@ -923,7 +1081,8 @@
     "reading": "results/1190/research/proof.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1282",
@@ -934,7 +1093,8 @@
     "reading": "results/1282/research/Proof-notes.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1342",
@@ -947,7 +1107,8 @@
     "lean_files": [],
     "checks": [
       "results/1342/research/mathdata.py"
-    ]
+    ],
+    "lean_status": "none"
   },
   {
     "id": "1348",
@@ -958,7 +1119,8 @@
     "reading": "results/1348/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1354",
@@ -971,7 +1133,10 @@
     "lean_files": [
       "results/1354/research/Examples.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The published Examples module checks orders 17, 26 and 35 and the arithmetic obstruction. The archived report describes additional structural modules.",
+    "lean_evidence": "results/1354/research/Examples.lean"
   },
   {
     "id": "1365",
@@ -984,7 +1149,10 @@
     "lean_files": [
       "results/1365/research/reviewed/Zebra1365-FullLean/ExactZebra.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The no_open_tour theorem proves the Hamiltonian-path obstruction for the (2,3)-knight on the 15-by-9 board.",
+    "lean_evidence": "results/1365/research/reviewed/Zebra1365-FullLean/ExactZebra.lean"
   },
   {
     "id": "1381",
@@ -997,7 +1165,8 @@
     "lean_files": [],
     "checks": [
       "results/1381/research/check_math.py"
-    ]
+    ],
+    "lean_status": "none"
   },
   {
     "id": "1384",
@@ -1008,7 +1177,8 @@
     "reading": "results/1384/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1386",
@@ -1023,7 +1193,10 @@
     ],
     "checks": [
       "results/1386/research/witness.py"
-    ]
+    ],
+    "lean_status": "full",
+    "lean_scope": "The five-by-nine witness has admissible entries, weight eighteen and the required neighbor sum at every zero. This label covers the finite witness.",
+    "lean_evidence": "results/1386/research/Witness1386.lean"
   },
   {
     "id": "1464",
@@ -1036,7 +1209,8 @@
     "lean_files": [],
     "checks": [
       "results/1464/research/source/proof.py"
-    ]
+    ],
+    "lean_status": "none"
   },
   {
     "id": "1471",
@@ -1047,7 +1221,8 @@
     "reading": "results/1471/research/mathematics.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1485",
@@ -1069,7 +1244,10 @@
       "results/1485/research/proof/SquareOctagon1485-FullLean/PatchIdentification.lean",
       "results/1485/research/proof/SquareOctagon1485-FullLean/PeriodCount.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "In the formal square-octagon lattice model, exact_density_3_2 proves that 1/6 is the least feasible density.",
+    "lean_evidence": "results/1485/research/proof/SquareOctagon1485-FullLean/FullDensity.lean"
   },
   {
     "id": "1486",
@@ -1083,7 +1261,10 @@
       "results/1486/research/proof/Circulant1486.lean",
       "results/1486/research/proof/CirculantSAT.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The two small orders and the infinite family are combined in exact1486 for the exact-neighbor-sum model and every k ≥ 2.",
+    "lean_evidence": "results/1486/research/proof/CirculantSAT.lean"
   },
   {
     "id": "1487",
@@ -1094,7 +1275,8 @@
     "reading": "results/1487/research/proof-notes.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1493",
@@ -1105,7 +1287,8 @@
     "reading": "results/1493/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1497",
@@ -1116,7 +1299,8 @@
     "reading": "results/1497/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1498",
@@ -1127,7 +1311,8 @@
     "reading": "results/1498/research/math-notes.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1499",
@@ -1142,7 +1327,10 @@
     ],
     "checks": [
       "results/1499/research/verify.py"
-    ]
+    ],
+    "lean_status": "partial",
+    "lean_scope": "The published arithmetic module checks the parity rule and numerical comparison used in the odd-torus bound.",
+    "lean_evidence": "results/1499/research/Arithmetic.lean"
   },
   {
     "id": "1500",
@@ -1169,7 +1357,10 @@
       "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/TwoDoubledWitnesses.lean",
       "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/Upper.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "full",
+    "lean_scope": "The exactTwo theorem combines the bounds for the five orders and allows the two copies of a doubled pair to have different colors.",
+    "lean_evidence": "results/1500/research/evidence/CompleteGraphDoubling1500-FullLean/Exact.lean"
   },
   {
     "id": "1501",
@@ -1180,7 +1371,8 @@
     "reading": "results/1501/EXPOSITION.md",
     "evidence": "Exposition",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1502",
@@ -1191,7 +1383,8 @@
     "reading": "results/1502/research/proof-notes.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "1503",
@@ -1202,7 +1395,8 @@
     "reading": "results/1503/research/Mathematical proof.md",
     "evidence": "Written notes",
     "lean_files": [],
-    "checks": []
+    "checks": [],
+    "lean_status": "none"
   },
   {
     "id": "wild-number",
@@ -1217,7 +1411,10 @@
       "lean/november-2026/RoundRobin.lean",
       "lean/november-2026/WildLift.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The nine-point matching certificate and lifting lemmas compile. The passage from every minimum coloring of K₁₃ and K₁₄ to the finite criterion is written.",
+    "lean_evidence": "lean/november-2026/NinePoint.lean"
   },
   {
     "id": "circular-edge-coloring",
@@ -1231,7 +1428,10 @@
       "lean/november-2026/Circular.lean",
       "lean/november-2026/SixWindows.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The repeated-cycle construction certifies the exact circular ratio for q > 2. A separate finite check covers the restricted search considered for simple graphs.",
+    "lean_evidence": "lean/november-2026/Circular.lean"
   },
   {
     "id": "ladder-posets",
@@ -1245,6 +1445,9 @@
       "lean/november-2026/LadderCensus.lean",
       "lean/november-2026/WitnessCounts.lean"
     ],
-    "checks": []
+    "checks": [],
+    "lean_status": "partial",
+    "lean_scope": "The modules compute the one- and two-point census and witness counts. The interpretation of the exhaustive enumeration as extensions of the fixed ladder is given in the accompanying argument.",
+    "lean_evidence": "lean/november-2026/LadderCensus.lean"
   }
 ]

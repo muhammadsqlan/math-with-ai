@@ -4,6 +4,8 @@ Browse a topic below or use Find on this page. The record numbers follow the ori
 
 [Verification guide](docs/verification.md) · [Machine-readable catalog](catalog.json)
 
+[Search the collection](https://muhammadsqlan.github.io/math-with-ai/) · [Lean status](docs/lean-status.md) · [History](HISTORY.md)
+
 [Algebra and number theory](#algebra-and-number-theory) · [Combinatorics](#combinatorics) · [Games](#games) · [Geometry](#geometry) · [Graphs](#graphs) · [Probability and analysis](#probability-and-analysis)
 
 ## Algebra and number theory
@@ -132,3 +134,7 @@ Browse a topic below or use Find on this page. The record numbers follow the ori
 | 822 | [Log-concavity of a noncentral chi radius distribution](results/822/README.md) | [Written notes](results/822/research/proof-and-sources.md) | — |
 | 872 | [Worst-case coverage of a melded binomial bound](results/872/README.md) | [Audit](results/872/audit/report.md) | [Included](results/872/audit/Audit872.lean) |
 | 908 | [A limit for adaptive yes/no card guessing](results/908/README.md) | [Audit](results/908/audit/report.md) | [Included](results/908/audit/Math908.lean) |
+
+## Primary sources
+
+Each numbered result page lists the original papers and problem statements identified in its notes. The [November source project](lean/november-2026/README.md) documents the three earlier studies and the scope of their formal verification.
